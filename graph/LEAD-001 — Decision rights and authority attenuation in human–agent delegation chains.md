@@ -1,0 +1,87 @@
+---
+source_file: "notes/01_LEADS_MATRIX.md"
+type: "document"
+community: "Decision rights and authority"
+location: "B. Article leads (line 98)"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Decision_rights_and_authority
+---
+
+# LEAD-001 — Decision rights and authority attenuation in human–agent delegation chains
+
+## Connections
+- [[ART-017 — AI agents and agentic systems a multi-expert analysis]] - `references` [EXTRACTED]
+- [[ART-018 — When an AI 'Agentforce' enters the workforce employment relations]] - `references` [EXTRACTED]
+- [[ART-022 — Who May Overrule the Agent Evidence-gated authority]] - `references` [EXTRACTED]
+- [[ART-023 — Authorization propagation in Agent2Agent systems]] - `references` [EXTRACTED]
+- [[ART-027 — guardscope which actions runtime controls check]] - `references` [EXTRACTED]
+- [[ART-040 — Coding with the enemy detecting AI agent sabotage]] - `references` [EXTRACTED]
+- [[ART-051 — When AI becomes an agent of the firm (agency theory)]] - `references` [EXTRACTED]
+- [[ART-052 — Governing AI-enabled decision making delegation, autonomy, control]] - `references` [EXTRACTED]
+- [[ART-053 — Agentic loafing an AI decision delegation risk]] - `references` [EXTRACTED]
+- [[ART-054 — Delegated agentic governance framework]] - `references` [EXTRACTED]
+- [[ART-055 — Separating capability from permission agentic AI autonomy levels]] - `references` [EXTRACTED]
+- [[ART-072 — Trust responsive runtime authorization (TRAP) for agentic AI]] - `references` [EXTRACTED]
+- [[ART-073 — Signed but not safe requirement integrity in multi-agent handoffs]] - `references` [EXTRACTED]
+- [[ART-074 — Read and ignore self-directed LLM agents in public service scenarios]] - `references` [EXTRACTED]
+- [[ART-077 — Open challenges in human-agent systems]] - `references` [EXTRACTED]
+- [[ART-083 — ALIGN negotiating control and accountability in high-risk AI]] - `references` [EXTRACTED]
+- [[ART-085 — Agent security meets regulatory reality (regulated finance)]] - `references` [EXTRACTED]
+- [[ART-087 — Provable Authority protocol for agentic transactions]] - `references` [EXTRACTED]
+- [[ART-093 — Oversight structures for agentic AI in public-sector organizations]] - `references` [EXTRACTED]
+- [[ART-112 — From tool to agent worker needs across agentic roles of workplace AI]] - `references` [EXTRACTED]
+- [[ART-114 — Governance by design architecting agentic AI for organizational learning and scalable autonomy]] - `references` [EXTRACTED]
+- [[ART-115 — Agentic AI in industry adoption level and deployment barriers]] - `references` [EXTRACTED]
+- [[ART-116 — Let the agent do it Practitioner permission decisions in agentic AI assistants]] - `references` [EXTRACTED]
+- [[ART-117 — Measuring agentic AI adoption and control frameworks in finance]] - `references` [EXTRACTED]
+- [[ART-118 — Maturity model and success factors for AI agents in Russian companies]] - `references` [EXTRACTED]
+- [[ART-121 — Capability framework for evaluating agentic AI platforms in regulated enterprises]] - `references` [EXTRACTED]
+- [[ART-122 — Law at the speed of AI Autonomy Under Law Architecture (AULA)]] - `references` [EXTRACTED]
+- [[ART-127 — Executive judgement in AI-mediated decision making formation, qualification attrition, authorisation]] - `references` [EXTRACTED]
+- [[ART-129 — Agentic Business Process Management a research manifesto]] - `references` [EXTRACTED]
+- [[ART-139 — Beyond stuck in the middle automated leadership role integration]] - `references` [EXTRACTED]
+- [[ART-141 — Managing with artificial intelligence an integrative framework]] - `references` [EXTRACTED]
+- [[ART-158 — Open strategy and AI a new actor in the strategy process]] - `references` [EXTRACTED]
+- [[ART-163 — When AI Makes Final Decisions HR decision authority and reputation]] - `references` [EXTRACTED]
+- [[ART-231 — Managers' asymmetric algorithm use in performance evaluation (process vs output adjustment)]] - `references` [EXTRACTED]
+- [[ART-249 — Handoff at frontier AI companies]] - `references` [EXTRACTED]
+- [[ART-282 — Designing for oversight of interdependent AI teammates]] - `references` [EXTRACTED]
+- [[ART-286 — When officials disagree with AI public legitimacy of bureaucratic discretion]] - `references` [EXTRACTED]
+- [[ART-287 — Biased by design Case managers' preferences for algorithmic decision support design]] - `references` [EXTRACTED]
+- [[ART-297 — Rejected applicant reactions to AI vs human-manager recruitment]] - `references` [EXTRACTED]
+- [[ART-306 — When bots evaluate humans delegation and the reshaping of authority]] - `references` [EXTRACTED]
+- [[ART-311 — Human-in-control model of AI delegation]] - `references` [EXTRACTED]
+- [[ART-312 — Homo agenticus agency loops, power displacement, circulation of responsibility]] - `references` [EXTRACTED]
+- [[ART-327 — Cost salience and control in GenAI delegated search]] - `references` [EXTRACTED]
+- [[ART-346 — BankGateBench regulation-grounded human escalation benchmark for banking agents]] - `references` [EXTRACTED]
+- [[ART-348 — Silent instruction overrides across 15 LLMs in enterprise workflows]] - `references` [EXTRACTED]
+- [[Accountability]] - `conceptually_related_to` [EXTRACTED]
+- [[Agent authority]] - `conceptually_related_to` [EXTRACTED]
+- [[Agent interoperability protocols]] - `conceptually_related_to` [EXTRACTED]
+- [[Agent permissions]] - `conceptually_related_to` [INFERRED]
+- [[Authority attenuation]] - `conceptually_related_to` [EXTRACTED]
+- [[Bounded autonomy]] - `conceptually_related_to` [INFERRED]
+- [[Central matrix — Signals and article leads]] - `references` [EXTRACTED]
+- [[Delegation of decision rights]] - `conceptually_related_to` [INFERRED]
+- [[Employee voice]] - `conceptually_related_to` [INFERRED]
+- [[Is control theory]] - `conceptually_related_to` [EXTRACTED]
+- [[LEAD-001 boundary condition — authority that can be encoded vs authority that must be interpreted]] - `references` [EXTRACTED]
+- [[LEAD-015 — Managing agents as staff HR-like control instruments for AI agents]] - `conceptually_related_to` [INFERRED]
+- [[Open strategy]] - `conceptually_related_to` [INFERRED]
+- [[Principal agent theory]] - `conceptually_related_to` [EXTRACTED]
+- [[Role theory]] - `conceptually_related_to` [EXTRACTED]
+- [[SIG-001 — OpenAI expands monitoring of agent misalignment]] - `references` [EXTRACTED]
+- [[SIG-003 — OpenAI autonomous pipeline finds, exploits and patches 948 Linux privilege-escalation flaws]] - `references` [EXTRACTED]
+- [[SIG-005 — ChatGPT Wallet agents pay on users' behalf with per-purchase approval]] - `references` [EXTRACTED]
+- [[SIG-028 — Hong Kong financial services from assistance to autonomy (HKIMR report)]] - `references` [EXTRACTED]
+- [[SIG-032 — Microsoft-led AI Transparency Initiative for models and agents]] - `references` [EXTRACTED]
+- [[SIG-050 — Bank of England  FCA survey AI in UK financial services 2026]] - `references` [EXTRACTED]
+- [[SIG-051 — FCA Our approach to agentic AI]] - `references` [EXTRACTED]
+- [[SIG-055 — Colorado SB 26-189 and California CPPA ADMT employment rules (1 Jan 2027)]] - `references` [EXTRACTED]
+- [[SIG-064 — METR independent assessment of AI R&D acceleration at Anthropic]] - `references` [EXTRACTED]
+- [[SIG-077 — Amodei 'Pace the Frontier Part 2' training delay, 14-day rule, legal waiting period]] - `references` [EXTRACTED]
+- [[Signalling theory]] - `conceptually_related_to` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Decision_rights_and_authority

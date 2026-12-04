@@ -1,0 +1,12 @@
+{
+  "userIgnoreFilters": [
+    "_archive/",
+    "methods/",
+    ".claude/",
+    "graphify-out/"
+  ],
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notes",
+  "attachmentFolderPath": "sources",
+  "alwaysUpdateLinks": true
+}

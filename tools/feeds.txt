@@ -1,0 +1,113 @@
+# RSS feeds for the research watch — one per line:
+# strand | name | url | optional keyword filter (comma-separated, case-insensitive; empty = keep all)
+# Strands: technology, organizations, science. Checked 1 November 2026; sources below the Horizon line added 13 November 2026.
+# Note: arXiv feeds are empty on weekends; that is normal.
+
+technology | OpenAI News | https://openai.com/news/rss.xml |
+technology | Google DeepMind Blog | https://deepmind.google/blog/rss.xml |
+technology | Google AI Blog | https://blog.google/technology/ai/rss/ |
+technology | Microsoft Research | https://www.microsoft.com/en-us/research/feed/ |
+technology | Hugging Face Blog | https://huggingface.co/blog/feed.xml |
+technology | Import AI (newsletter) | https://importai.substack.com/feed |
+technology | arXiv cs.AI | https://rss.arxiv.org/rss/cs.AI | organization,organizational,enterprise,firm,management,manager,workplace,worker,decision,delegation,governance,accountability,adoption,agentic,multi-agent,human-ai,collaboration
+technology | arXiv cs.MA (multi-agent) | https://rss.arxiv.org/rss/cs.MA | organization,enterprise,firm,workflow,coordination,human,governance,delegation
+organizations | arXiv cs.HC (human-computer) | https://rss.arxiv.org/rss/cs.HC | ai,llm,agent,automation,decision,work,worker,organization,trust,reliance
+organizations | arXiv cs.CY (computers and society) | https://rss.arxiv.org/rss/cs.CY | ai,llm,agent,labor,work,organization,governance,regulation,adoption
+organizations | MIT Sloan Management Review | https://sloanreview.mit.edu/feed/ |
+organizations | EU AI Act newsletter | https://artificialintelligenceact.substack.com/feed |
+science | MIS Quarterly (AIS eLibrary) | https://aisel.aisnet.org/misq/recent.rss |
+science | JAIS (AIS eLibrary) | https://aisel.aisnet.org/jais/recent.rss |
+science | Information Systems Research | https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=isre |
+science | Journal of Management Information Systems | https://www.tandfonline.com/feed/rss/mmis20 |
+science | European Journal of Information Systems | https://www.tandfonline.com/feed/rss/tjis20 |
+science | Information Systems Journal | https://onlinelibrary.wiley.com/feed/13652575/most-recent |
+science | Journal of Information Technology | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=jina&type=etoc&feed=rss |
+science | Journal of Strategic Information Systems | https://rss.sciencedirect.com/publication/science/09638687 |
+science | Information & Management | https://rss.sciencedirect.com/publication/science/03787206 |
+science | Organization Science | https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=orsc |
+science | Management Science | https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=mnsc | ai,artificial intelligence,algorithm,machine learning,llm,automation,platform,digital,information system
+science | Academy of Management Journal | https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=amj |
+
+# --- Community, news and release sources (idea borrowed from Horizon, 13 November 2026) ---
+# Google News: one search per theme, last 7 days. Edit the q= part to change the theme.
+organizations | Google News: AI agents at work | https://news.google.com/rss/search?q=%22AI+agents%22+(enterprise+OR+workplace+OR+employees)+when:7d&hl=en-US&gl=US&ceid=US:en |
+organizations | Google News: AI governance in firms | https://news.google.com/rss/search?q=%22AI+governance%22+(company+OR+board+OR+regulation)+when:7d&hl=en-US&gl=US&ceid=US:en |
+organizations | Google News: GenAI adoption and productivity | https://news.google.com/rss/search?q=%22generative+AI%22+(adoption+OR+survey+OR+productivity)+when:7d&hl=en-US&gl=US&ceid=US:en |
+organizations | Google News: AI, managers and jobs | https://news.google.com/rss/search?q=AI+(%22middle+managers%22+OR+%22org+chart%22+OR+layoffs+OR+%22digital+workers%22)+when:7d&hl=en-US&gl=US&ceid=US:en |
+# GitHub releases: technology momentum (release cadence). Only the agent protocol spec; SDK feeds are mostly patch releases.
+technology | GitHub releases: Model Context Protocol spec | https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom |
+# Community discussion (what practitioners debate). Keyword filters drop off-topic posts. hnrss search was down on 13 Nov, so the best/front feeds are filtered here.
+technology | Hacker News: best | https://hnrss.org/best | agent,llm,gpt,claude,openai,anthropic,gemini,artificial intelligence,ai,automation,copilot
+technology | Hacker News: front page | https://news.ycombinator.com/rss | agent,llm,gpt,claude,openai,anthropic,gemini,artificial intelligence,ai,automation,copilot
+technology | Reddit r/MachineLearning (top of week) | https://www.reddit.com/r/MachineLearning/top/.rss?t=week | agent,llm,enterprise,deployment,evaluation,benchmark,industry
+technology | Reddit r/artificial (top of week) | https://www.reddit.com/r/artificial/top/.rss?t=week | agent,enterprise,company,companies,work,job,manager,governance,regulation
+
+# Management research journals — added 20 November 2026 (plan v3.1, "Three disciplines"); keyword filter keeps AI / digital items only.
+science | Administrative Science Quarterly | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=asqa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Academy of Management Review | https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=amr | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Academy of Management Annals | https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=annals | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Academy of Management Discoveries | https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=amd | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Strategic Management Journal | https://onlinelibrary.wiley.com/feed/10970266/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Management | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=joma&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Management Studies | https://onlinelibrary.wiley.com/feed/14676486/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Organization Studies | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=ossa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Human Relations | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=huma&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Strategic Organization | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=soqa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Research Policy | https://rss.sciencedirect.com/publication/science/00487333 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Long Range Planning | https://rss.sciencedirect.com/publication/science/00246301 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Organizational Behavior | https://onlinelibrary.wiley.com/feed/10991379/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Organizational Behavior and Human Decision Processes | https://rss.sciencedirect.com/publication/science/07495978 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Human Resource Management Journal | https://onlinelibrary.wiley.com/feed/17488583/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Human Resource Management | https://onlinelibrary.wiley.com/feed/1099050x/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+
+# --- Practitioner management, consulting and independent AI evaluation — added 21 November 2026 (all tested that day) ---
+organizations | Harvard Business Review | http://feeds.harvardbusiness.org/harvardbusiness/ | ai,artificial intelligence,algorithm,machine learning,llm,generative,genai,agent,automation,copilot,chatgpt,digital,data
+organizations | McKinsey Insights | https://www.mckinsey.com/insights/rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,genai,agent,automation,copilot,chatgpt,digital,data
+science | Business Horizons | https://rss.sciencedirect.com/publication/science/00076813 | ai,artificial intelligence,algorithm,machine learning,llm,generative,genai,agent,automation,copilot,chatgpt,digital,data
+organizations | One Useful Thing (Ethan Mollick) | https://www.oneusefulthing.org/feed |
+organizations | Google News: consulting reports on GenAI | https://news.google.com/rss/search?q=(McKinsey+OR+BCG+OR+Deloitte+OR+PwC+OR+Gartner)+%22generative+AI%22+(survey+OR+report)+when:7d&hl=en-US&gl=US&ceid=US:en |
+technology | MIT Technology Review (AI) | https://www.technologyreview.com/topic/artificial-intelligence/feed |
+technology | Epoch AI | https://epoch.ai/atom.xml |
+technology | METR (independent model evaluations) | https://metr.org/feed.xml |
+technology | Google News: independent AI evaluations | https://news.google.com/rss/search?q=(%22Epoch+AI%22+OR+%22AI+Index%22+OR+METR+OR+%22independent+evaluation%22)+AI+model+when:7d&hl=en-US&gl=US&ceid=US:en |
+# Not added: BCG (HTTP 403), Deloitte and California Management Review (no feed found), Stanford HAI (malformed feed) — BCG and Deloitte reports come through the Google News consulting search.
+
+# --- Widened management scope — added 21 November 2026 at the user's request (all tested that day); same AI / digital keyword filter ---
+# Entrepreneurship
+science | Journal of Business Venturing | https://rss.sciencedirect.com/publication/science/08839026 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Entrepreneurship Theory and Practice | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=etpa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Strategic Entrepreneurship Journal | https://onlinelibrary.wiley.com/feed/1932443x/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+# Finance
+science | Journal of Finance | https://onlinelibrary.wiley.com/feed/15406261/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Financial Economics | https://rss.sciencedirect.com/publication/science/0304405X | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Corporate Finance | https://rss.sciencedirect.com/publication/science/09291199 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+# Accounting
+science | Accounting, Organizations and Society | https://rss.sciencedirect.com/publication/science/03613682 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Accounting Research | https://onlinelibrary.wiley.com/feed/1475679x/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Accounting and Economics | https://rss.sciencedirect.com/publication/science/01654101 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+# Marketing
+science | Journal of Marketing | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=jmxa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Journal of Marketing Research | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=mrja&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Marketing Science | https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=mksc | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+# Operations and supply chain
+science | Journal of Operations Management | https://onlinelibrary.wiley.com/feed/18731317/most-recent | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Manufacturing & Service Operations Management | https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=msom | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | Production and Operations Management | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=paoa&type=etoc&feed=rss | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+science | International Journal of Production Economics | https://rss.sciencedirect.com/publication/science/09255273 | ai,artificial intelligence,algorithm,machine learning,llm,generative,automation,robot,digital,platform,data,technolog,information system,agentic
+# Not added (no usable feed on 2026-11-21): Small Business Economics and Journal of the Academy of Marketing Science (Springer feed malformed), Review of Financial Studies (no feed found).
+
+# --- Robotics and embodied AI — added 21 November 2026 at the user's request (all tested that day; arXiv is empty on weekends) ---
+technology | arXiv cs.RO (robotics) | https://rss.arxiv.org/rss/cs.RO | human-robot,collaborat,cobot,worker,workplace,warehouse,factory,manufactur,logistic,deploy,adoption,organization,organizational,enterprise,firm,labor,labour,job,operator,team,trust,safety,llm,foundation model,humanoid
+technology | IEEE Spectrum Robotics | https://spectrum.ieee.org/feeds/topic/robotics.rss |
+organizations | The Robot Report | https://www.therobotreport.com/feed/ |
+organizations | Google News: robots at work | https://news.google.com/rss/search?q=(robots+OR+robotics+OR+humanoid)+(workplace+OR+warehouse+OR+factory+OR+workers+OR+employees)+when:7d&hl=en-US&gl=US&ceid=US:en |
+organizations | Google News: humanoids and embodied AI deployment | https://news.google.com/rss/search?q=(%22humanoid+robot%22+OR+%22embodied+AI%22)+(deployment+OR+pilot+OR+company)+when:7d&hl=en-US&gl=US&ceid=US:en |
+science | Science Robotics | https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=scirobotics | human,collaborat,worker,workplace,social,trust,safety,deploy,society,ethic,labor,labour,llm,foundation model,humanoid
+science | Robotics and Computer-Integrated Manufacturing | https://rss.sciencedirect.com/publication/science/07365845 | human-robot,collaborat,cobot,worker,operator,workforce,organization,organizational,adoption,management,decision,ai,artificial intelligence,llm,digital twin,industry 5.0
+# Not added: International Federation of Robotics (no feed; its World Robotics figures come through Google News), IEEE Robotics and Automation Letters and Robohub (mostly technical or podcasts).
+
+# --- Agent skills (added 2026-11-21 at the user's request; use by domain is measured weekly by tools/skills_tracker.py) ---
+technology | arXiv: agent skills (abstract search) | https://export.arxiv.org/api/query?search_query=abs:%22agent+skills%22+OR+abs:%22SKILL.md%22+OR+abs:%22AGENTS.md%22&sortBy=submittedDate&sortOrder=descending&max_results=30 |
+technology | Agent Skills specification releases (AAIF) | https://github.com/agentskills/agentskills/releases.atom |
+organizations | Google News: agent skills in organizations | https://news.google.com/rss/search?q=(%22agent+skills%22+OR+%22Claude+skills%22+OR+%22SKILL.md%22)+(company+OR+enterprise+OR+employees+OR+workflow+OR+governance)+when:7d&hl=en-US&gl=US&ceid=US:en |
+organizations | Google News: skills security and supply chain | https://news.google.com/rss/search?q=(%22agent+skills%22+OR+%22SKILL.md%22)+(malicious+OR+security+OR+vulnerability+OR+registry)+when:7d&hl=en-US&gl=US&ceid=US:en |

@@ -1,0 +1,112 @@
+date,source,domain,value
+2026-11-21,github,software engineering,16733
+2026-11-21,news,software engineering,19
+2026-11-21,github,finance,235
+2026-11-21,news,finance,2
+2026-11-21,github,accounting and audit,443
+2026-11-21,news,accounting and audit,5
+2026-11-21,github,legal and compliance,189
+2026-11-21,news,legal and compliance,8
+2026-11-21,github,marketing,638
+2026-11-21,news,marketing,12
+2026-11-21,github,sales,242
+2026-11-21,news,sales,6
+2026-11-21,github,customer support,394
+2026-11-21,news,customer support,2
+2026-11-21,github,human resources,47
+2026-11-21,news,human resources,3
+2026-11-21,github,healthcare,57
+2026-11-21,news,healthcare,2
+2026-11-21,github,education,479
+2026-11-21,news,education,5
+2026-11-21,github,research and science,2181
+2026-11-21,news,research and science,11
+2026-11-21,github,design,2528
+2026-11-21,news,design,13
+2026-11-21,github,cybersecurity,1549
+2026-11-21,news,cybersecurity,17
+2026-11-21,github,data analysis,1331
+2026-11-21,news,data analysis,6
+2026-11-21,github,operations and supply chain,236
+2026-11-21,news,operations and supply chain,8
+2026-11-21,github,ALL agent-skills topic,46200
+2026-11-21,github,ALL claude-skills topic,17151
+2026-11-21,openalex,ALL,3552
+2026-11-21,openalex,Computer Science,2636
+2026-11-21,openalex,Engineering,210
+2026-11-21,openalex,Decision Sciences,141
+2026-11-21,openalex,Social Sciences,124
+2026-11-21,openalex,"Business, Management and Accounting",92
+2026-11-21,openalex,Medicine,66
+2026-11-21,openalex,Materials Science,51
+2026-11-21,openalex,"Biochemistry, Genetics and Molecular Biology",35
+2026-11-21,openalex,Psychology,32
+2026-11-21,openalex,Arts and Humanities,28
+2026-11-21,openalex,"Economics, Econometrics and Finance",25
+2026-11-21,openalex,Physics and Astronomy,25
+2026-11-21,openalex,"Pharmacology, Toxicology and Pharmaceutics",16
+2026-11-21,openalex,Environmental Science,13
+2026-11-21,openalex,Mathematics,13
+2026-11-21,openalex,Neuroscience,13
+2026-11-21,openalex,Agricultural and Biological Sciences,10
+2026-11-21,openalex,Earth and Planetary Sciences,10
+2026-11-21,openalex,Health Professions,6
+2026-11-21,openalex,Chemistry,2
+2026-11-21,openalex,Nursing,1
+2026-11-21,arxiv,ALL,415
+2026-11-28,github,software engineering,17892
+2026-11-28,news,software engineering,15
+2026-11-28,github,finance,246
+2026-11-28,news,finance,7
+2026-11-28,github,accounting and audit,472
+2026-11-28,news,accounting and audit,2
+2026-11-28,github,legal and compliance,198
+2026-11-28,news,legal and compliance,2
+2026-11-28,github,marketing,684
+2026-11-28,news,marketing,6
+2026-11-28,github,sales,275
+2026-11-28,news,sales,4
+2026-11-28,github,customer support,415
+2026-11-28,news,customer support,1
+2026-11-28,github,human resources,52
+2026-11-28,news,human resources,1
+2026-11-28,github,healthcare,61
+2026-11-28,news,healthcare,1
+2026-11-28,github,education,525
+2026-11-28,news,education,2
+2026-11-28,github,research and science,2305
+2026-11-28,news,research and science,18
+2026-11-28,github,design,2717
+2026-11-28,news,design,8
+2026-11-28,github,cybersecurity,1674
+2026-11-28,news,cybersecurity,12
+2026-11-28,github,data analysis,1456
+2026-11-28,news,data analysis,10
+2026-11-28,github,operations and supply chain,245
+2026-11-28,news,operations and supply chain,2
+2026-11-28,github,ALL agent-skills topic,49184
+2026-11-28,github,ALL claude-skills topic,18535
+2026-11-28,openalex,ALL,3788
+2026-11-28,openalex,Computer Science,2768
+2026-11-28,openalex,Engineering,232
+2026-11-28,openalex,Decision Sciences,153
+2026-11-28,openalex,Social Sciences,136
+2026-11-28,openalex,"Business, Management and Accounting",96
+2026-11-28,openalex,Medicine,72
+2026-11-28,openalex,Materials Science,51
+2026-11-28,openalex,Physics and Astronomy,40
+2026-11-28,openalex,"Biochemistry, Genetics and Molecular Biology",38
+2026-11-28,openalex,Psychology,36
+2026-11-28,openalex,Arts and Humanities,32
+2026-11-28,openalex,"Economics, Econometrics and Finance",32
+2026-11-28,openalex,"Pharmacology, Toxicology and Pharmaceutics",18
+2026-11-28,openalex,Agricultural and Biological Sciences,17
+2026-11-28,openalex,Mathematics,16
+2026-11-28,openalex,Environmental Science,15
+2026-11-28,openalex,Neuroscience,13
+2026-11-28,openalex,Earth and Planetary Sciences,11
+2026-11-28,openalex,Health Professions,7
+2026-11-28,openalex,Chemistry,2
+2026-11-28,openalex,Chemical Engineering,1
+2026-11-28,openalex,Nursing,1
+2026-11-28,arxiv,ALL,424

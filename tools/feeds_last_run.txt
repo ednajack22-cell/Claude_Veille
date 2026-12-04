@@ -1,0 +1,89 @@
+- OpenAI News: 1445 in feed, 1 new, 1 kept
+- Google DeepMind Blog: 100 in feed, 0 new, 0 kept
+- Google AI Blog: 20 in feed, 0 new, 0 kept
+- Microsoft Research: 10 in feed, 0 new, 0 kept
+- Hugging Face Blog: 928 in feed, 1 new, 1 kept
+- Import AI (newsletter): 20 in feed, 0 new, 0 kept
+- arXiv cs.AI: 419 in feed, 0 new, 0 kept
+- arXiv cs.MA (multi-agent): 22 in feed, 0 new, 0 kept
+- arXiv cs.HC (human-computer): 33 in feed, 0 new, 0 kept
+- arXiv cs.CY (computers and society): 33 in feed, 0 new, 0 kept
+- MIT Sloan Management Review: 20 in feed, 0 new, 0 kept
+- EU AI Act newsletter: 20 in feed, 0 new, 0 kept
+- MIS Quarterly (AIS eLibrary): 20 in feed, 0 new, 0 kept
+- JAIS (AIS eLibrary): 20 in feed, 0 new, 0 kept
+- Information Systems Research: 146 in feed, 0 new, 0 kept
+- Journal of Management Information Systems: 12 in feed, 0 new, 0 kept
+- European Journal of Information Systems: 33 in feed, 0 new, 0 kept
+- Information Systems Journal: 31 in feed, 0 new, 0 kept
+- Journal of Information Technology: 19 in feed, 0 new, 0 kept
+- Journal of Strategic Information Systems: 19 in feed, 0 new, 0 kept
+- Information & Management: 34 in feed, 0 new, 0 kept
+- Organization Science: 34 in feed, 1 new, 1 kept
+- Management Science: 323 in feed, 0 new, 0 kept
+- Academy of Management Journal: 9 in feed, 0 new, 0 kept
+- Google News: AI agents at work: 74 in feed, 21 new, 15 kept
+- Google News: AI governance in firms: 59 in feed, 5 new, 5 kept
+- Google News: GenAI adoption and productivity: 59 in feed, 3 new, 3 kept
+- Google News: AI, managers and jobs: 87 in feed, 11 new, 11 kept
+- GitHub releases: Model Context Protocol spec: 9 in feed, 0 new, 0 kept
+- Hacker News: best: 30 in feed, 4 new, 4 kept
+- Hacker News: front page: 30 in feed, 4 new, 4 kept
+- Reddit r/MachineLearning (top of week): ERROR HTTPError: HTTP Error 404: Not Found
+- Reddit r/artificial (top of week): ERROR HTTPError: HTTP Error 429: Too Many Requests
+- Administrative Science Quarterly: 27 in feed, 0 new, 0 kept
+- Academy of Management Review: 22 in feed, 0 new, 0 kept
+- Academy of Management Annals: 9 in feed, 0 new, 0 kept
+- Academy of Management Discoveries: 9 in feed, 0 new, 0 kept
+- Strategic Management Journal: 46 in feed, 0 new, 0 kept
+- Journal of Management: 106 in feed, 0 new, 0 kept
+- Journal of Management Studies: 82 in feed, 0 new, 0 kept
+- Organization Studies: 54 in feed, 0 new, 0 kept
+- Human Relations: 51 in feed, 0 new, 0 kept
+- Strategic Organization: 52 in feed, 0 new, 0 kept
+- Research Policy: 30 in feed, 0 new, 0 kept
+- Long Range Planning: 35 in feed, 0 new, 0 kept
+- Journal of Organizational Behavior: 62 in feed, 0 new, 0 kept
+- Organizational Behavior and Human Decision Processes: 14 in feed, 0 new, 0 kept
+- Human Resource Management Journal: 34 in feed, 0 new, 0 kept
+- Human Resource Management: 32 in feed, 0 new, 0 kept
+- Harvard Business Review: 100 in feed, 0 new, 0 kept
+- McKinsey Insights: 50 in feed, 0 new, 0 kept
+- Business Horizons: 59 in feed, 0 new, 0 kept
+- One Useful Thing (Ethan Mollick): 20 in feed, 0 new, 0 kept
+- Google News: consulting reports on GenAI: 0 in feed, 0 new, 0 kept
+- MIT Technology Review (AI): 10 in feed, 0 new, 0 kept
+- Epoch AI: 50 in feed, 0 new, 0 kept
+- METR (independent model evaluations): 107 in feed, 0 new, 0 kept
+- Google News: independent AI evaluations: 57 in feed, 13 new, 13 kept
+- Journal of Business Venturing: 20 in feed, 0 new, 0 kept
+- Entrepreneurship Theory and Practice: 45 in feed, 0 new, 0 kept
+- Strategic Entrepreneurship Journal: 63 in feed, 0 new, 0 kept
+- Journal of Finance: 33 in feed, 0 new, 0 kept
+- Journal of Financial Economics: 22 in feed, 0 new, 0 kept
+- Journal of Corporate Finance: 35 in feed, 0 new, 0 kept
+- Accounting, Organizations and Society: 23 in feed, 0 new, 0 kept
+- Journal of Accounting Research: 38 in feed, 0 new, 0 kept
+- Journal of Accounting and Economics: 61 in feed, 0 new, 0 kept
+- Journal of Marketing: 71 in feed, 0 new, 0 kept
+- Journal of Marketing Research: 24 in feed, 0 new, 0 kept
+- Marketing Science: 36 in feed, 0 new, 0 kept
+- Journal of Operations Management: 9 in feed, 0 new, 0 kept
+- Manufacturing & Service Operations Management: 91 in feed, 0 new, 0 kept
+- Production and Operations Management: 156 in feed, 0 new, 0 kept
+- International Journal of Production Economics: 74 in feed, 0 new, 0 kept
+- arXiv cs.RO (robotics): 175 in feed, 0 new, 0 kept
+- IEEE Spectrum Robotics: 30 in feed, 1 new, 1 kept
+- The Robot Report: 15 in feed, 1 new, 1 kept
+- Google News: robots at work: 0 in feed, 0 new, 0 kept
+- Google News: humanoids and embodied AI deployment: 40 in feed, 3 new, 3 kept
+- Science Robotics: 3 in feed, 0 new, 0 kept
+- Robotics and Computer-Integrated Manufacturing: 51 in feed, 0 new, 0 kept
+- arXiv: agent skills (abstract search): 30 in feed, 0 new, 0 kept
+- Agent Skills specification releases (AAIF): 0 in feed, 0 new, 0 kept
+- Google News: agent skills in organizations: 34 in feed, 1 new, 1 kept
+- Google News: skills security and supply chain: 19 in feed, 0 new, 0 kept
+- PERSISTENT FAILURES (3+ runs in a row; check the address in tools/feeds.txt): Reddit r/MachineLearning (top of week) (17 runs); Reddit r/artificial (top of week) (17 runs)
+Total new items kept: 63
+Digest: D:\Claude_Veille\sources\feeds\2026-12-04-3.md
+skills tracker: not due (weekly)

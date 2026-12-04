@@ -1,0 +1,708 @@
+{
+  "capture_path": "D:\\Claude_Veille\\sources\\web\\rea_litmaps_tools\\connectedpapers\\capture.json",
+  "capture_sha256": "022e3fee8be2576a99dcfa3f83a5a1df7243fdd242bdcb38464ece1de376a331",
+  "capture_kind": "browser-scenario",
+  "source_evidence_id": "ev_101ec4357efc98431e1158b22a7237815738eb9d50fb938d810980eca2280df0",
+  "capture_completeness": {
+    "status": "incomplete",
+    "equality_eligible": false,
+    "missing_sections": [
+      "events"
+    ],
+    "truncated_sections": []
+  },
+  "output_directory": "D:\\Claude_Veille\\sources\\web\\rea_litmaps_tools\\connectedpapers\\scripts",
+  "analysis_input": {
+    "input_path": "D:\\Claude_Veille\\sources\\web\\rea_litmaps_tools\\connectedpapers\\scripts\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-3",
+        "request_sequence": 4,
+        "response_sequence": 14,
+        "status": 200
+      },
+      "url": "https://www.connectedpapers.com/assets/index-DcBynCAl.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/23874bbe0a5c0175f0c87a31e0af60feea5f662a92f70a6b0a698aef845619c5/assets/index-DcBynCAl.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c8e84d1f6334039077595e047c494634b4f2f8729d52dc33e32e848daf86b0a4",
+        "bytes": 2761244,
+        "media_type": "text/javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-14",
+        "request_sequence": 25,
+        "response_sequence": 78,
+        "status": 200
+      },
+      "url": "https://testimonial.to/js/iframeResizer.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/efacffa271eb49e1771a6548210be9657ad5ecd9a71ec9299b049b0b9c8f9599/js/iframeResizer.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0287f8519590033b0ebaf2991a68fb12dc5d78b89cfe1710c5d8157c1f6ced8a",
+        "bytes": 13845,
+        "media_type": "text/javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-21",
+        "request_sequence": 37,
+        "response_sequence": 82,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-26BZFXQMBM",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-3-b59a23b16a3149b70f4454a26f2dbefb8936fe7b2e44685a14c1b34929ed2e10.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "55ac2a618cc4fa137d33b14e691626c25370e7003951ae71e361d1d968555f2d",
+        "bytes": 499909,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-27",
+        "request_sequence": 100,
+        "response_sequence": 135,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/js/iframeResizer.contentWindow.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/js/iframeResizer.contentWindow.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "99d56a00637037ce98752d8a0a78d660da5aa5cce5b3f29018b7ebf5f5f4a145",
+        "bytes": 25228,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-71",
+        "request_sequence": 232,
+        "response_sequence": 288,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-29b69dcc.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-29b69dcc.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ad0be173a7dde8f147494661b654cbbe96c5d64cdfbb88161badf13ac656ff44",
+        "bytes": 1738,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-72",
+        "request_sequence": 233,
+        "response_sequence": 315,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-9d670a16.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-9d670a16.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "df7eb349ff723e1a0e8964ef19e8aa69fbec89e42f1e85d94e629be5cd9df0be",
+        "bytes": 521779,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-73",
+        "request_sequence": 234,
+        "response_sequence": 296,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-d90e7850.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-d90e7850.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "71bbe4d2d2475002370d1b4f66e7fee45004f733fbfaf81d35d429d04f563d69",
+        "bytes": 312,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-74",
+        "request_sequence": 235,
+        "response_sequence": 308,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-1e45c460.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-1e45c460.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d756ed4c65902ec9681ead3a47be0d0b8ddbbec3c7273483ecabc52bfe41d2a2",
+        "bytes": 3937,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-75",
+        "request_sequence": 236,
+        "response_sequence": 299,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-0fb98d67.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-0fb98d67.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1fb40c72a59d7ac6d69ee69d327843bc9aa5f174c0f530c35599f0f0fe880ca5",
+        "bytes": 9234,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-76",
+        "request_sequence": 237,
+        "response_sequence": 377,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-cedcdabb.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-cedcdabb.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "763c79ffec3b672fa49f3ef4c2fc63211028d80b1e51bb79b0eee5f48db8f6cf",
+        "bytes": 4993,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-77",
+        "request_sequence": 238,
+        "response_sequence": 374,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-497fa0b5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-497fa0b5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "97fd05115057865b121abe09b8c1f740f3ffe4150a7bf51ddd20660a24475b92",
+        "bytes": 700,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-78",
+        "request_sequence": 290,
+        "response_sequence": 327,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-f0c77329.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-f0c77329.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "09c6a525f35f211e2e1ddce7ff9ecc1644b995a82acc09e286b715fce09160e2",
+        "bytes": 44862,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-79",
+        "request_sequence": 291,
+        "response_sequence": 318,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-3f0d9691.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-3f0d9691.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0cdcd3e954fe19e2c8abc6b726e732282a70e9a2dab98ad0d60b58fa25329808",
+        "bytes": 1554,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-80",
+        "request_sequence": 292,
+        "response_sequence": 321,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-78e906fd.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-78e906fd.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "65a674de850515f7c3a9e80baa8c5f1b2fd2f43b2168b9575020e0a70201fe12",
+        "bytes": 570,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-81",
+        "request_sequence": 293,
+        "response_sequence": 357,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-a35a8d68.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-a35a8d68.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d6ff4071c45d4e6e9b882021d46569c004898831345be4144315b00a3ae2deac",
+        "bytes": 536,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-82",
+        "request_sequence": 294,
+        "response_sequence": 324,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-1cb7a07b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-1cb7a07b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "97fcf39b3c61f15bb03deadf68ef0ae74a464c4f37bcd449128bf573e7fe59ee",
+        "bytes": 590,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-83",
+        "request_sequence": 298,
+        "response_sequence": 330,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-bc34910c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-bc34910c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "253e978f6600503e690e9b6f91a2141c79f52cdb3d00e6d2448a6b9bb1252a50",
+        "bytes": 423,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-84",
+        "request_sequence": 301,
+        "response_sequence": 348,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-96b35c50.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-96b35c50.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7a893b593671f47b7b25c1237caa993772906ae0ab5f8b4370a34d96bef9f7ce",
+        "bytes": 715,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-85",
+        "request_sequence": 302,
+        "response_sequence": 337,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-e7801e6b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-e7801e6b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e69e58f123555bf27dcfafa92ddf694ba7cf44474472e2e64416e33e787479ec",
+        "bytes": 2226,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-86",
+        "request_sequence": 303,
+        "response_sequence": 352,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-36497edf.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-36497edf.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "96994978da64830b29eaa08051cef1c421c7c6337261047f1ebb1c538f39e9c7",
+        "bytes": 1880,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-87",
+        "request_sequence": 304,
+        "response_sequence": 384,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-b0f5f676.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-b0f5f676.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2ed319227620094faedd06d27a0eddcda9f8980582dfed8061e2b04b987624c8",
+        "bytes": 2640,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-88",
+        "request_sequence": 305,
+        "response_sequence": 335,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-fa9aa0ce.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-fa9aa0ce.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7301a813bb8e70f731c521a74e4e10172611fb5213b08358cc72e0abb513b453",
+        "bytes": 6772,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-89",
+        "request_sequence": 306,
+        "response_sequence": 350,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-022158ff.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-022158ff.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "300522f8a76f349b8579706105bada0a9e783f6b5c110703cb77d3556d9afca5",
+        "bytes": 598,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-90",
+        "request_sequence": 310,
+        "response_sequence": 340,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-059976d1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-059976d1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5590d624210853f9cf0be2c04ecc8405db6bcf24471e0aec9b3d0930dd708750",
+        "bytes": 240,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-91",
+        "request_sequence": 311,
+        "response_sequence": 345,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-3ff6332f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-3ff6332f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "76f21cf7d4f19fcc7d1e91b48b944bad66eb7891127a145253f6809396fd9fb2",
+        "bytes": 387,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-92",
+        "request_sequence": 312,
+        "response_sequence": 390,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-93b7f188.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-93b7f188.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "43d9c350a9a2fa1b9098e4ad58281228da08d7a9d331ddd2447359e08a2ade81",
+        "bytes": 35863,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-93",
+        "request_sequence": 332,
+        "response_sequence": 364,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-f24cbe87.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-f24cbe87.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "50c23933a527c79c5aa607e1a5dc7c63fd76a9a0ca38fa08069af5395f6d954e",
+        "bytes": 3258,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-94",
+        "request_sequence": 333,
+        "response_sequence": 362,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-03e12eb1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-03e12eb1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "56f372b9803d6eb86071639a587071e3fe17627ac242440fb737e2a090117713",
+        "bytes": 276,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-95",
+        "request_sequence": 339,
+        "response_sequence": 368,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-b8fde359.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-b8fde359.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ca245681dd50d44a8aa5fd2280b87028e874ca975ea72c2d67da781e15a79067",
+        "bytes": 19692,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-96",
+        "request_sequence": 359,
+        "response_sequence": 371,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-83378088.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-83378088.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "04da31a6514e71642d0ef9cf34e378571d8e1880c57087decee79c6d29c2cad4",
+        "bytes": 702,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-97",
+        "request_sequence": 360,
+        "response_sequence": 381,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-dc74248e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-dc74248e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4bd47eedc962400ca76d26aa9f96dde468e35fce66177edf5c051a69b7d2418a",
+        "bytes": 957,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-98",
+        "request_sequence": 379,
+        "response_sequence": 387,
+        "status": 200
+      },
+      "url": "https://embed-v2.testimonial.to/build/q-f01f5711.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a01a50aa74fdbdcf7e62037ac519e3a3e2ffc0b22f57238153de0b52904816c0/build/q-f01f5711.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8758915ed472e65db72b9e8da3b2cfbc4bcb7cd90a9f3c9759be7165acce2cd4",
+        "bytes": 425,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    }
+  ],
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+    "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Some selected network content was unavailable; per-transaction content states retain the reason.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

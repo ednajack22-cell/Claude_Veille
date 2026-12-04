@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "date": "2026-11-20T23:16:54.892861+00:00",
+      "input_tokens": 886230,
+      "output_tokens": 0,
+      "files": 162,
+      "note": "subagent total tokens recorded as input (in/out split not reported)"
+    },
+    {
+      "date": "2026-11-21T08:05:53.364620+00:00",
+      "input_tokens": 314505,
+      "output_tokens": 0,
+      "files": 41,
+      "note": "--update after batch 4; subagent total tokens"
+    },
+    {
+      "date": "2026-11-21T09:32:35.775460+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 39,
+      "note": "update after phase 2; 2 Claude subagents, about 264k subagent tokens (not split in/out)"
+    },
+    {
+      "date": "2026-12-04T18:46:02.304294+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 203,
+      "note": "cycle 2 update; 18 Claude subagent runs (12 chunks, 6 retried after a usage-limit stop), about 1.6M subagent tokens"
+    }
+  ],
+  "total_input_tokens": 1200735,
+  "total_output_tokens": 0
+}

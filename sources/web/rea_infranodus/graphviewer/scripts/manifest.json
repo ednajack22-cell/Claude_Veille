@@ -1,0 +1,180 @@
+{
+  "capture_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\graphviewer\\capture.json",
+  "capture_sha256": "5eda6c5f697ad2ea3a7118ebe3d4d2322550e9fd642aed96cf26a2e1a71e923c",
+  "capture_kind": "browser-scenario",
+  "source_evidence_id": "ev_dfebf25ce6e105ffef9d875a05364456b45276953a290d8730537ecd5d0d74c0",
+  "capture_completeness": {
+    "status": "complete",
+    "equality_eligible": true,
+    "missing_sections": [],
+    "truncated_sections": []
+  },
+  "output_directory": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\graphviewer\\scripts",
+  "analysis_input": {
+    "input_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\graphviewer\\scripts\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-2",
+        "request_sequence": 3,
+        "response_sequence": 10,
+        "status": 200
+      },
+      "url": "https://graph.infranodus.com/assets/index-DxEcVT5x.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/79101eb624123897558dabec8c5d3f840df1f39025477db2c3affddff93a830a/assets/index-DxEcVT5x.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9e5270184d62dbd4d38b8750ffed80f208fd66f0ba2140578511d4d745f8ae73",
+        "bytes": 2042170,
+        "media_type": "application/javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-4",
+        "request_sequence": 12,
+        "response_sequence": 15,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/array/phc_Acy5Z9BZh1LPfoEwE8laOXb1T1CvEEte8AK9v4SSFlb/config.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/array/phc_Acy5Z9BZh1LPfoEwE8laOXb1T1CvEEte8AK9v4SSFlb/config.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1294bb129b97fffdd0a1c009c16245f5ef614e735a1e687d0842a17e12dfd2a1",
+        "bytes": 1252,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-5",
+        "request_sequence": 17,
+        "response_sequence": 31,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/posthog-recorder.js?v=1.372.5",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-3-02d6960e13e717809535d46404ff0b20eccca24e9503297050bacbd7a0bccc9f.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "790f86a53192da5555f7f6bad7aa56d19b0f40092ec19168a050f798f2920852",
+        "bytes": 236814,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-6",
+        "request_sequence": 18,
+        "response_sequence": 28,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/surveys.js?v=1.372.5",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-4-a183204feb2bac40cb3616b02221bea3ada3a949d2a90c1087f602cda33b851a.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "8894cc88c2b770dfd51b83ee42e245d145a66f397753d564331e56d015fb392d",
+        "bytes": 150067,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-7",
+        "request_sequence": 19,
+        "response_sequence": 25,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/dead-clicks-autocapture.js?v=1.372.5",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-5-fdc8eac198e844c90892973fac0e0f63edf91c9985f05f015104c5f27bf9e378.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "99ccb2603c4ef07478743a85761297485d56957952761ce61187c1facd2da736",
+        "bytes": 24266,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-8",
+        "request_sequence": 20,
+        "response_sequence": 22,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/web-vitals.js?v=1.372.5",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-6-f40e7c73294566917cec8b570dd4e54a57756f23a84236a8ed07c691b0bca4f4.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "3c6ab8a4e21f4d7c63d523109e480930845952e816dd27d4a0bbf215865f107e",
+        "bytes": 11042,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-9",
+        "request_sequence": 33,
+        "response_sequence": 35,
+        "status": 200
+      },
+      "url": "blob:https://graph.infranodus.com/9f8e9a2f-3bd5-4b8a-973b-1eb5617f8de7",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-7-9707978b0c44be13890018368765a1f26d366045e859c05055cd6a021e7a0afc.js",
+        "layout": "isolated",
+        "layout_reason": "Source URL scheme has no local module layout mapping.",
+        "sha256": "76315aa5568c0c5ee21030f060c3e2bc05e7f69d790d62698ee613d1b0a9e0bf",
+        "bytes": 4783,
+        "media_type": "text/javascript;charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    }
+  ],
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+    "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

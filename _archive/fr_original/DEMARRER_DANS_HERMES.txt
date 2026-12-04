@@ -1,0 +1,11 @@
+Hermes, commence maintenant une veille croisée scientifique et technologique pour découvrir des pistes d'articles à l'intersection systèmes d'information, management et IA.
+
+Le dossier que je t'indique contient notes/00_PLAN_DE_VEILLE_ET_TENDANCES.md, notes/01_MATRICE_DES_PISTES.md, notes/01_MODELE_MATRICE_DE_RECHERCHE.md, notes/02_JOURNAL_DE_RECHERCHE.md et notes/04_ETAT_DE_VEILLE.md. Lis-les et exécute le premier cycle défini dans le plan. Si tu ne peux pas localiser ce dossier, demande uniquement son chemin réel.
+
+Ne présélectionne pas la délégation ou la gouvernance comme sujet unique. Explore les six axes du plan et croise capacités technologiques, usages organisationnels et recherches scientifiques. Ne limite pas la veille à ma thèse, au Maroc, à l'enseignement supérieur ou aux agents IA.
+
+Utilise les trois skills scientifiques/recherche cités dans le plan s'ils sont disponibles, sinon lis leurs instructions accessibles dans D:\Hermes\ECC\skills. Utilise tes outils réellement disponibles ; ne modifie pas ma configuration et n'installe rien. Si un outil ou une source manque, utilise les alternatives possibles et documente la limite. Si aucun accès aux sources actuelles n'est possible, signale-le et ne fabrique pas de veille.
+
+Exécute la recherche maintenant, par lots successifs dans le budget défini par le plan, avec sauvegarde après chaque lot et reprise à partir des fichiers si la session est interrompue. Complète et enregistre progressivement les deux matrices, le journal et les fiches. Les signaux SIG, publications ART et pistes PIS doivent être reliés. Vérifie les références, les preuves et les contre-preuves ; distingue annonce, capacité démontrée et usage réel, puis lacune candidate et lacune soutenue dans le corpus.
+
+Produis notes/03_SYNTHESE_ET_PISTES.md en visant 10 à 15 pistes distinctes et en approfondissant les 3 à 5 plus prometteuses, sans quota artificiel. Chaque piste doit préciser la question, l'apport théorique possible, les études proches, la faisabilité et les incertitudes. Mets à jour notes/04_ETAT_DE_VEILLE.md. Termine avec les chemins des fichiers et les comptes réels de sources examinées et de textes intégraux lus. Ne t'arrête pas à proposer un plan. Ne programme pas de tâche récurrente à ce stade.

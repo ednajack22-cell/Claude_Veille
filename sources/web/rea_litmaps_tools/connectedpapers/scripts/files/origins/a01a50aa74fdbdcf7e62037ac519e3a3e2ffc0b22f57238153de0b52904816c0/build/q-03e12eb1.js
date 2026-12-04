@@ -1,0 +1,1 @@
+import{h as s}from"./q-f0c77329.js";import{y as g}from"./q-f0c77329.js";const p=({track:f})=>{const[o,e]=s();if(f(()=>o.pageInfo),o.pageInfo){const{pageInfo:t}=o;e.topOffset=Math.max(0,t.scrollTop-t.offsetTop),e.maxHeight=t.windowHeight}};export{g as _hW,p as s_3zAs7Sf9Bjw};

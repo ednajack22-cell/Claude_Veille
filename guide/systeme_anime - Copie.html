@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Claude_Veille — le système en animation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root { --bg:#0f1420; --panel:#171e2e; --line:#2a3550; --txt:#e7ecf5; --mut:#93a0b8;
+  --net:#8a94a6; --auto:#3fb37f; --claude:#a78bfa; --file:#4ea1ff; --read:#f59e42; --you:#ffd166; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--txt); }
+header { display:flex; align-items:center; gap:14px; padding:10px 16px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+header h1 { font-size:17px; margin:0 12px 0 0; font-weight:600; }
+select, button, input[type=range] { font:inherit; }
+select { background:var(--panel); color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:5px 8px; }
+.ctrl { display:flex; gap:6px; align-items:center; }
+button { background:var(--panel); color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:5px 10px; cursor:pointer; min-width:36px; }
+button:hover { border-color:#4b5d86; }
+button.on { background:#2b3b63; border-color:#6b85c9; }
+label.sp { color:var(--mut); font-size:13px; display:flex; gap:6px; align-items:center; }
+main { display:grid; grid-template-columns: minmax(0,1fr) 360px; gap:0; height:calc(100vh - 106px); min-height:560px; }
+#stage { position:relative; overflow:hidden; }
+svg { width:100%; height:100%; display:block; }
+aside { border-left:1px solid var(--line); padding:14px 16px; overflow:auto; background:#121827; }
+aside h2 { font-size:15px; margin:0 0 4px; }
+aside .meta { color:var(--mut); font-size:12.5px; margin-bottom:10px; }
+aside p { font-size:13.5px; line-height:1.5; margin:6px 0; }
+aside table { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:8px; }
+aside td { border-top:1px solid var(--line); padding:5px 4px; vertical-align:top; }
+aside td:first-child { color:var(--mut); width:34%; }
+code { font-family:Consolas,monospace; background:#0b1019; border:1px solid var(--line); border-radius:4px; padding:0 4px; font-size:12px; }
+.box rect { rx:9; stroke-width:1.6; fill:#182034; transition: opacity .35s, stroke-width .35s, fill .35s; }
+.box text { font-size:13px; fill:var(--txt); pointer-events:none; }
+.box text.sub { font-size:10.5px; fill:var(--mut); }
+.box { cursor:pointer; transition: opacity .35s; }
+.dim { opacity:.22; }
+.box.act rect { stroke-width:3.2; fill:#22305a; }
+.col-title { font-size:12px; fill:var(--mut); letter-spacing:.06em; text-transform:uppercase; }
+.edge { fill:none; stroke:#3a4870; stroke-width:1.6; opacity:0; transition:opacity .3s; }
+.edge.show { opacity:.9; }
+.dot { r:6; }
+footer { display:flex; align-items:center; gap:10px; padding:8px 16px; border-top:1px solid var(--line); }
+#bar { flex:1; display:flex; gap:4px; }
+#bar i { flex:1; height:9px; border-radius:5px; background:#26314b; cursor:pointer; }
+#bar i.done { background:#4b6cb7; } #bar i.cur { background:var(--you); }
+#count { color:var(--mut); font-size:13px; min-width:90px; text-align:right; }
+.legend { display:flex; gap:12px; font-size:12px; color:var(--mut); flex-wrap:wrap; }
+.legend span::before { content:''; display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:5px; vertical-align:-1px; background:var(--c); }
+.state { margin-top:14px; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#0f1524; }
+.state h3 { font-size:13px; margin:0 0 6px; color:var(--you); }
+.state p { font-size:12.5px; margin:3px 0; }
+.tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; border:1px solid var(--line); margin-right:4px; color:var(--mut); }
+.hint { color:var(--mut); font-size:12px; margin-top:12px; }
+@media (max-width: 980px) { main { grid-template-columns:1fr; height:auto; } #stage { height:62vh; } aside { border-left:0; border-top:1px solid var(--line); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Claude_Veille — comment le système fonctionne</h1>
+  <label class="sp">Parcours
+    <select id="scen" aria-label="Choisir un parcours"></select>
+  </label>
+  <div class="ctrl">
+    <button id="restart" title="Recommencer (Début)" aria-label="Recommencer">⏮</button>
+    <button id="prev" title="Étape précédente (←)" aria-label="Étape précédente">◀</button>
+    <button id="play" title="Lecture / pause (Espace)" aria-label="Lecture ou pause">▶</button>
+    <button id="next" title="Étape suivante (→)" aria-label="Étape suivante">▶▶</button>
+  </div>
+  <label class="sp">Vitesse <input id="speed" type="range" min="0.5" max="2" step="0.25" value="1" aria-label="Vitesse"> <span id="spv">1×</span></label>
+  <label class="sp"><input id="auto" type="checkbox" checked> enchaîner les étapes</label>
+  <label class="sp"><input id="all" type="checkbox"> tout afficher</label>
+  <div class="legend">
+    <span style="--c:var(--you)">Vous</span><span style="--c:var(--net)">Internet</span><span style="--c:var(--auto)">Automatique, 0 token</span>
+    <span style="--c:var(--claude)">Claude</span><span style="--c:var(--file)">Fichiers (la mémoire)</span><span style="--c:var(--read)">Ce que vous lisez</span>
+  </div>
+</header>
+<main>
+  <div id="stage"><svg id="svg" viewBox="0 0 1200 700" role="img" aria-label="Schéma du système"></svg></div>
+  <aside id="side" aria-live="polite"></aside>
+</main>
+<footer><div id="bar"></div><div id="count"></div></footer>
+
+<script>
+const C = { you:'var(--you)', net:'var(--net)', auto:'var(--auto)', claude:'var(--claude)', file:'var(--file)', read:'var(--read)' };
+const COLS = [[95,'Internet'],[335,'Automatique'],[590,'Claude Code'],[850,'Fichiers'],[1095,'Ce que vous lisez']];
+// id: [x, y, column kind, label, sub, description, where, how]
+const N = {
+ rss:[95,95,'net','Flux RSS','85 flux','Revues (MISQ, AMJ, SMJ…), arXiv, blogs d\'éditeurs, Google News, Hacker News. Ce sont des pistes à vérifier, jamais des preuves.','tools/feeds.txt (la liste)','Ajouter un flux : une ligne « volet | nom | url | mots-clés »'],
+ openalex:[95,175,'net','OpenAlex','base bibliographique','Comptages par année (tendances), recherches par mots, voisinage de citations (qui cite, ce qui est cité). Utilisé sans adresse e-mail.','api.openalex.org','Par les sous-agents de Claude'],
+ crossref:[95,255,'net','Crossref / DataCite','vérification des DOI','Vérifie auteurs, titre, année et DOI avant toute fiche ART. DataCite sert pour les prépublications arXiv et Zenodo.','api.crossref.org, api.datacite.org','Automatique dans les scripts de Claude'],
+ consensus:[95,335,'net','Consensus','forfait Pro','Recherche d\'articles évalués par les pairs, jusqu\'à 300 résultats, filtre management (domain = bus). Utilisé à chaque lot et pour chaque recherche de contre-preuves.','outil MCP Consensus','Par Claude ou ses sous-agents'],
+ web:[95,415,'net','Web, arXiv, sites','sources primaires','Annonces, rapports, régulation, pages d\'éditeurs : la source primaire d\'un signal. Lu par des sous-agents qui renvoient un résumé.','WebSearch, WebFetch, curl','Par les sous-agents'],
+ github:[95,495,'net','GitHub, Google News','comptages','Nombre de dépôts, d\'articles de presse et de publications sur les skills d\'agents, par domaine.','API GitHub, flux Google News','Par skills_tracker.py, chaque semaine'],
+ task:[335,95,'auto','Tâche Windows 21h','Claude_Veille_RSS','Lance chaque soir tools/run_feeds.bat. Si le PC est éteint, au démarrage suivant. Aucune IA.','Planificateur de tâches Windows','Vérifier : tools/feeds_runs.log (une ligne OK par soir)'],
+ fetch:[335,175,'auto','fetch_feeds.py','récupère les nouveautés','Télécharge les flux et n\'écrit que les éléments jamais vus. Plusieurs lancements le même jour donnent -2, -3… sans rien écraser.','tools/fetch_feeds.py','python tools/fetch_feeds.py (--days 7, --dry-run)'],
+ tracker:[335,255,'auto','skills_tracker.py','hebdomadaire','Mesure l\'usage des skills d\'agents par domaine. Série « news_title » depuis le 4 décembre 2026 (le nom de l\'éditeur n\'est plus compté).','tools/skills_tracker.py','python tools/skills_tracker.py --force'],
+ viz:[335,415,'auto','make_graph3d.py, gaps.py','carte et trous','Construit la carte 3D à partir du graphe, et calcule l\'influence des sujets et les trous structurels (style InfraNodus).','tools/viz/','python tools/viz/make_graph3d.py ; python tools/viz/gaps.py'],
+ versions:[335,575,'auto','versions.py','après chaque réponse','Enregistre une version de tout le dossier à la fin de chaque réponse de Claude (crochet Stop). Restaurer ne détruit rien.','tools/versions.py → .versions/','python tools/versions.py list, puis restore N'],
+ you:[590,60,'you','Vous','décidez et lisez','Vous tapez les commandes, choisissez la piste, lisez les textes intégraux et signez l\'article. Claude ne publie rien seul.','—','Tout commence dans Claude Code ouvert sur D:\\Claude_Veille'],
+ cc:[590,160,'claude','Claude Code','la session','La conversation où vous tapez /research-watch ou /watch-library. Elle lit d\'abord notes/04_WATCH_STATE.md, puis seulement ce dont l\'étape a besoin.','Application de bureau, onglet Code','Une phase = une session ; /compact si c\'est long'],
+ rw:[590,250,'claude','/research-watch','collect · ideas · synthesize · status','Le skill qui applique le protocole (notes/00_WATCH_PLAN.md) : phase 1 collecte, carte d\'idées, phase 2 synthèse.','.claude/skills/research-watch/SKILL.md','/research-watch status (ne modifie rien)'],
+ wl:[590,330,'claude','/watch-library','ask · refresh · export · review','Le skill qui réutilise la matière déjà collectée : répondre avec citations, voir ce qui a vieilli, préparer le dossier d\'une piste, rédiger une revue de littérature.','.claude/skills/watch-library/SKILL.md','/watch-library export LEAD-020'],
+ graphify:[590,415,'claude','Graphify','graphe des notes','Transforme les fiches en réseau de concepts. Seuls les fichiers nouveaux sont réanalysés (cache). Toujours par Claude, jamais par un autre modèle.','graphify-out/, .graphifyignore','Lancé par /research-watch ideas ; graphify query "…" (0 token)'],
+ agents:[590,505,'claude','Sous-agents Claude','lecture lourde','Lisent les pages, PDF et longues listes de résultats, et renvoient un résumé court. Ils n\'écrivent rien : la session principale déduplique et écrit.','—','Lancés par Claude ; leur coût en tokens est noté dans le journal'],
+ digest:[850,70,'file','Digests de flux','sources/feeds/','Un fichier par soir. Triés au prochain collect (note de 0 à 10), puis rangés dans sources/feeds/screened/.','sources/feeds/AAAA-MM-JJ.md','À lire si vous voulez : rien à faire'],
+ sig:[850,133,'file','Signaux SIG','sources/web/SIG-nnn.md','Une nouveauté technologique ou organisationnelle, avec son niveau de preuve (annonce → démonstration → évaluation indépendante → usage documenté). 87 signaux.','sources/web/, matrice section A','Lien Obsidian [[SIG-087]]'],
+ art:[850,196,'file','Articles ART','notes/papers/ART-nnn.md','Une fiche par article dont le DOI est vérifié : contexte, théorie, méthode, résultat, limites. 403 fiches, résumés seulement.','notes/papers/, notes/01_PUBLICATIONS_MATRIX.md','Lien Obsidian [[ART-384]]'],
+ mat:[850,259,'file','Matrice des pistes','notes/01_LEADS_MATRIX.md','Signaux (A), pistes LEAD (B), vérifications (C), historique (D). 21 pistes, dont 15 actives.','notes/01_LEADS_MATRIX.md','Section B : une ligne par piste'],
+ log:[850,322,'file','Journal QRY','notes/02_SEARCH_LOG.md','Chaque requête : outil, texte exact, résultats. C\'est la méthode de recherche, réutilisable dans un article de revue.','notes/02_SEARCH_LOG.md','186 requêtes'],
+ state:[850,385,'file','État de la veille','notes/04_WATCH_STATE.md','Où on en est, derniers identifiants, et la ligne « Next action ». Claude commence toujours par là.','notes/04_WATCH_STATE.md','À lire en revenant d\'une pause'],
+ imap:[850,448,'file','Carte d\'idées','notes/05_IDEA_MAP.md + graphify-out/','Les communautés, les trous vérifiés (sections 10 et 11), les idées candidates et les décisions. Le graphe : 1 568 nœuds, 119 sujets.','notes/05_IDEA_MAP.md, graphify-out/graph.json','graphify explain "…"'],
+ trend:[850,511,'file','Suivi des skills','sources/trends/','Le tableau hebdomadaire par domaine ; une hausse trois semaines de suite devient un signal à vérifier.','sources/trends/SKILLS_TRACKER.md','—'],
+ bib:[850,574,'file','BibTeX des pistes','sources/leads/LEAD-nnn.bib','Les références clés des pistes approfondies, DOI vérifiés, à importer dans Zotero, Research Rabbit ou Litmaps.','sources/leads/','LEAD-020, 016, 017, 018 (cycle 2)'],
+ vers:[850,637,'file','Historique','.versions/','Toutes les versions du dossier. Ne jamais supprimer.','.versions/','python tools/versions.py list'],
+ synth:[1095,140,'read','Synthèse et pistes','notes/03_SYNTHESIS_AND_LEADS.md','LE fichier à lire : classement des pistes (§3), pistes approfondies (§4), ajouts datés (§7). Tenu à jour à chaque changement de piste.','notes/03_SYNTHESIS_AND_LEADS.md','À ouvrir dans Obsidian'],
+ map3d:[1095,265,'read','Carte 3D','graphify-out/graph3d.html','Trois étapes : explorer les sujets, repérer un trou, vérifier une piste. Double-clic, marche hors ligne.','graphify-out/graph3d.html','Mode d\'emploi : guide, sections 7 à 13'],
+ obs:[1095,390,'read','Obsidian','le coffre D:\\Claude_Veille','Lire les notes et suivre les liens [[ART-nnn]], [[LEAD-nnn]] ; le graphe Obsidian montre les liens en direct.','D:\\Claude_Veille','—'],
+ pack:[1095,515,'read','Dossier d\'écriture','pack + revue de littérature','Produits par /watch-library export et review : sources clés, convergences, contradictions, brouillon de revue cité.','sources/leads/LEAD-nnn_pack.md, library/','/watch-library export LEAD-nnn'],
+ paper:[1095,630,'read','Votre article','vous signez','Étude, rédaction, choix de la revue en dernier, soumission. Claude aide ; vous décidez du contenu.','—','Guide, section 15'],
+};
+
+const S = {
+ overview: { name:'Vue d\'ensemble : un cycle complet', steps:[
+  ['Tout part de vous', 'Vous ouvrez Claude Code sur le dossier D:\\Claude_Veille. Les fichiers du dossier sont la mémoire de la veille : chaque session repart d\'eux, pas de la conversation.', ['you','cc'], [['you','cc']], 'Vous', '0'],
+  ['Chaque soir à 21h, sans vous', 'La tâche Windows lance fetch_feeds.py : les 85 flux sont lus et les nouveautés écrites dans un digest. Aucune IA, aucun token.', ['task','fetch','rss','digest'], [['task','fetch'],['rss','fetch'],['fetch','digest']], 'Automatique', '0'],
+  ['Chaque semaine, le suivi des skills', 'skills_tracker.py compte les dépôts, articles et publications sur les skills d\'agents par domaine.', ['tracker','github','trend'], [['github','tracker'],['tracker','trend']], 'Automatique', '0'],
+  ['Phase 1 : /research-watch collect', 'Claude lit l\'état de la veille, trie tous les digests en attente (note de 0 à 10), puis lance des recherches ciblées : 24 requêtes et 60 références au plus par lot, 3 lots par cycle.', ['you','cc','rw','state','digest'], [['you','cc'],['cc','rw'],['state','rw'],['digest','rw']], 'Claude', 'moyen'],
+  ['Les sous-agents cherchent', 'Les sous-agents interrogent OpenAlex, Consensus, Crossref et le web, puis renvoient un résumé court. Rien n\'est inventé : chaque DOI est vérifié.', ['agents','openalex','consensus','crossref','web'], [['rw','agents'],['openalex','agents'],['consensus','agents'],['crossref','agents'],['web','agents']], 'Claude (sous-agents)', 'moyen'],
+  ['Claude écrit la mémoire', 'Signaux SIG, fiches ART, pistes provisoires LEAD dans la matrice, chaque requête dans le journal, et l\'état mis à jour.', ['cc','sig','art','mat','log','state'], [['agents','cc'],['cc','sig'],['cc','art'],['cc','mat'],['cc','log'],['cc','state']], 'Claude', '—'],
+  ['Carte d\'idées : /research-watch ideas', 'Graphify relit les fiches nouvelles et construit le réseau de concepts. make_graph3d.py et gaps.py dessinent la carte et trouvent les trous entre sujets.', ['rw','graphify','sig','art','mat','imap','viz','map3d'], [['sig','graphify'],['art','graphify'],['mat','graphify'],['graphify','imap'],['imap','viz'],['viz','map3d']], 'Claude + automatique', 'élevé la 1re fois'],
+  ['Chaque idée est vérifiée', 'Pour chaque trou ou connexion surprenante, Claude formule une question, la vérifie dans la littérature, puis la rejette, la fusionne dans une piste ou crée une nouvelle piste.', ['agents','consensus','openalex','imap','mat','synth'], [['consensus','agents'],['openalex','agents'],['agents','imap'],['imap','mat'],['mat','synth']], 'Claude', 'moyen'],
+  ['Phase 2 : /research-watch synthesize', 'Pour 3 à 5 pistes : qui cite les articles clés, ce qu\'ils citent, contre-preuves, apport théorique, données accessibles. Puis le classement argumenté.', ['rw','agents','openalex','consensus','art','bib','synth'], [['openalex','agents'],['consensus','agents'],['agents','art'],['art','bib'],['art','synth']], 'Claude', 'élevé'],
+  ['Une version après chaque réponse', 'À la fin de chaque réponse, versions.py enregistre tout le dossier. On peut revenir à n\'importe quel état.', ['versions','vers'], [['versions','vers']], 'Automatique', '0'],
+  ['Vous lisez et vous choisissez', 'Vous lisez la synthèse (§3 classement, §4 pistes approfondies), explorez la carte 3D et suivez les liens dans Obsidian. Puis vous choisissez UNE piste.', ['synth','map3d','obs','you'], [['synth','obs'],['map3d','obs'],['obs','you']], 'Vous', '0'],
+  ['De la piste à l\'article', '/watch-library export prépare le dossier d\'écriture et le BibTeX ; vous lisez les textes intégraux ; /watch-library review rédige le brouillon de revue de littérature ; vous menez l\'étude et signez.', ['you','wl','art','bib','pack','paper'], [['you','wl'],['art','wl'],['bib','wl'],['wl','pack'],['pack','paper']], 'Vous + Claude', 'moyen'],
+ ]},
+ daily: { name:'Chaque soir et chaque semaine (0 token)', steps:[
+  ['21h : la tâche se lance', 'La tâche Windows Claude_Veille_RSS lance tools/run_feeds.bat. Si le PC est éteint, elle se lance au démarrage suivant.', ['task'], [], 'Automatique', '0'],
+  ['Lecture des 85 flux', 'fetch_feeds.py lit chaque flux et ne garde que les éléments jamais vus (mémoire tools/.feeds_state.json, à ne pas toucher).', ['fetch','rss'], [['task','fetch'],['rss','fetch']], 'Automatique', '0'],
+  ['Le digest du soir', 'Les nouveautés vont dans sources/feeds/AAAA-MM-JJ.md. Un deuxième lancement le même jour donne -2 : rien n\'est écrasé. Une ligne OK s\'ajoute à tools/feeds_runs.log.', ['digest'], [['fetch','digest']], 'Automatique', '0'],
+  ['Une fois par semaine', 'skills_tracker.py mesure l\'usage des skills d\'agents par domaine et met à jour le tableau.', ['tracker','github','trend'], [['github','tracker'],['tracker','trend']], 'Automatique', '0'],
+  ['Les digests attendent', 'Lancer les flux ne lance pas la veille : les digests restent en attente jusqu\'au prochain /research-watch collect, qui les trie tous, du plus ancien au plus récent.', ['digest','rw'], [['digest','rw']], '—', '0'],
+ ]},
+ collect: { name:'Phase 1 : /research-watch collect', steps:[
+  ['Vous tapez la commande', 'Dans Claude Code ouvert sur D:\\Claude_Veille : /research-watch collect (effort medium).', ['you','cc','rw'], [['you','cc'],['cc','rw']], 'Vous', '—'],
+  ['Claude lit l\'état, et seulement l\'état', 'notes/04_WATCH_STATE.md donne la phase, les derniers identifiants et la prochaine action. Claude ne relit jamais tout le corpus.', ['state','rw'], [['state','rw']], 'Claude', 'faible'],
+  ['Les flux d\'abord', 'Claude relance fetch_feeds.py, puis trie chaque digest en attente : doublons fusionnés par événement, note de 0 à 10 par volet, 7 ou plus = candidat. Les digests triés vont dans screened/.', ['fetch','digest','rw'], [['rw','fetch'],['fetch','digest'],['digest','rw']], 'Claude', 'moyen'],
+  ['Le suivi des skills', 'Claude lit le tableau hebdomadaire : une hausse durable devient un signal candidat, à confirmer à la source.', ['trend','rw'], [['trend','rw']], 'Claude', 'faible'],
+  ['Les recherches ciblées', 'Un tiers technologie, un tiers organisations, un tiers science ; dans la science, au moins un tiers management et un tiers SI. Des requêtes sont réservées aux contre-preuves.', ['agents','openalex','consensus','web','crossref'], [['rw','agents'],['openalex','agents'],['consensus','agents'],['web','agents'],['crossref','agents']], 'Sous-agents', 'moyen'],
+  ['Les fiches', 'Chaque signal retenu a sa fiche SIG (source, niveau de preuve) ; chaque article sa fiche ART (DOI vérifié, résumé seulement en général). Le DOI est d\'abord cherché dans la matrice pour éviter les doublons.', ['sig','art','cc'], [['agents','cc'],['cc','sig'],['cc','art']], 'Claude', '—'],
+  ['Matrice, journal, état', 'Les pistes provisoires dans la matrice, chaque requête dans le journal, le bilan du lot et l\'équilibre des disciplines dans l\'état. Si une piste change, la synthèse §7 est mise à jour.', ['mat','log','state','synth'], [['cc','mat'],['cc','log'],['cc','state'],['mat','synth']], 'Claude', '—'],
+  ['Fin du lot', 'Claude donne un bilan en trois lignes. Au plus 3 lots par cycle ; à la fin : « phase 1 done », classement provisoire, prochaine action /research-watch ideas.', ['you','state'], [['state','you']], 'Claude → vous', '—'],
+ ]},
+ ideas: { name:'Carte d\'idées : /research-watch ideas', steps:[
+  ['Mise à jour du graphe', 'Graphify détecte les fichiers nouveaux ou modifiés depuis la dernière carte (cache) ; .graphifyignore exclut ce qui n\'est pas de la veille.', ['graphify','sig','art','mat'], [['sig','graphify'],['art','graphify'],['mat','graphify']], 'Claude', 'élevé la 1re fois'],
+  ['Extraction par morceaux', 'Des sous-agents lisent chaque fichier jusqu\'à la dernière ligne et en tirent concepts et liens. Un morceau en échec est relancé seul ; les synonymes sont fusionnés.', ['graphify','agents'], [['graphify','agents'],['agents','graphify']], 'Sous-agents', 'élevé'],
+  ['Le graphe et ses sujets', 'Fusion, communautés (sujets), nœuds les plus connectés, connexions surprenantes. Les liens devinés (INFERRED, AMBIGUOUS) sont des hypothèses, jamais des preuves.', ['graphify','imap'], [['graphify','imap']], 'Claude', '—'],
+  ['La carte et les trous', 'make_graph3d.py redessine la carte ; gaps.py trouve les trous : deux sujets influents presque sans lien direct. Les trous déjà vérifiés (sections 10 et 11) ne sont pas revérifiés.', ['viz','imap','map3d'], [['imap','viz'],['viz','map3d']], 'Automatique', '0'],
+  ['Des questions candidates', 'Chaque trou ou lien surprenant devient une question (hypothèse de la veille). Elle est vérifiée par 2 ou 3 requêtes.', ['agents','consensus','openalex'], [['consensus','agents'],['openalex','agents']], 'Sous-agents', 'moyen'],
+  ['La décision', 'Rejeter, fusionner dans une piste existante, ou créer une piste « to verify » d\'origine « idea map » (ainsi LEAD-021 au cycle 2). Tout va dans 05_IDEA_MAP, la matrice et la synthèse §7.', ['imap','mat','synth','state'], [['agents','imap'],['imap','mat'],['mat','synth'],['imap','state']], 'Claude', '—'],
+ ]},
+ synth: { name:'Phase 2 : /research-watch synthesize', steps:[
+  ['Réévaluer toutes les pistes', 'Claude reprend chaque piste contre le corpus et la carte d\'idées ; fusionne les reformulations (au cycle 2 : LEAD-003, 006, 010) ; garde les pistes abandonnées visibles.', ['rw','mat','imap'], [['mat','rw'],['imap','rw']], 'Claude', 'moyen'],
+  ['Voisinage de citations', 'Pour 2 à 4 articles clés de chaque piste à approfondir : qui les cite, ce qu\'ils citent (OpenAlex). Les études qui répondent déjà ou contredisent sont repérées.', ['agents','openalex','art'], [['art','agents'],['openalex','agents']], 'Sous-agents', 'élevé'],
+  ['Contre-preuves avec Consensus', 'Au moins une recherche Consensus par piste approfondie, formulée pour trouver ce qui invaliderait l\'écart.', ['agents','consensus'], [['consensus','agents']], 'Sous-agents', 'moyen'],
+  ['Nouvelles fiches et BibTeX', 'Les études pertinentes deviennent des fiches ART (métadonnées vérifiées) ; un BibTeX par piste approfondie est récupéré depuis doi.org.', ['cc','art','bib','log'], [['agents','cc'],['cc','art'],['cc','log'],['art','bib']], 'Claude', '—'],
+  ['La synthèse', 'Développements par volet, contradictions, 10 à 15 pistes classées critère par critère, 3 à 5 pistes approfondies : phénomène, mécanisme, question, études proches, apport, données, risques, ce qui l\'invaliderait.', ['synth','mat','state'], [['art','synth'],['mat','synth'],['synth','state']], 'Claude', 'élevé'],
+  ['Cycle terminé', 'L\'état dit « cycle N complete ». La prochaine étape est la vôtre : choisir une piste.', ['state','you'], [['state','you']], '→ vous', '—'],
+ ]},
+ write: { name:'De la piste à l\'article (watch-library)', steps:[
+  ['Choisir une piste', 'Synthèse §3 et §4 : écart, apport, données que vous pouvez vraiment obtenir, risque d\'être devancé.', ['you','synth'], [['synth','you']], 'Vous', '0'],
+  ['/watch-library export LEAD-nnn', 'Le dossier d\'écriture : sources clés, convergences, contradictions, et le BibTeX vérifié.', ['you','wl','art','bib','pack'], [['you','wl'],['art','wl'],['bib','wl'],['wl','pack']], 'Claude', 'moyen'],
+  ['Lire les textes intégraux', 'Déposez les PDF des 5 à 8 articles clés dans sources/ ; demandez « lis ART-nnn et complète sa fiche » : la fiche gagne page, section, tableau.', ['you','art','cc'], [['you','cc'],['cc','art']], 'Vous + Claude', 'moyen'],
+  ['/watch-library review', 'Un brouillon de revue de littérature organisé par mécanisme, chaque phrase citée, avec un paragraphe Méthode tiré du journal des requêtes.', ['wl','art','log','pack'], [['art','wl'],['log','wl'],['wl','pack']], 'Claude, relu par vous', 'élevé'],
+  ['L\'étude et l\'article', 'Protocole, données, analyse, rédaction ; la revue se choisit à la fin. Après la soumission, demandez à Claude de noter le statut de la piste.', ['pack','paper','you','mat'], [['pack','paper'],['you','paper'],['paper','mat']], 'Vous + Claude', '—'],
+ ]},
+ resume: { name:'Je reviens après une pause', steps:[
+  ['Lire la synthèse', 'notes/03_SYNTHESIS_AND_LEADS.md : §3, §4 et §7 (les ajouts récents).', ['synth','you'], [['synth','you']], 'Vous', '0'],
+  ['Les flux ont-ils tourné ?', 'tools/feeds_runs.log : les dernières lignes doivent dire OK.', ['task','fetch'], [['task','fetch']], 'Vous', '0'],
+  ['Où en est la veille ?', 'notes/04_WATCH_STATE.md, ligne Next action ; ou /research-watch status, qui ne modifie rien.', ['state','you','cc','rw'], [['state','you'],['you','cc'],['cc','rw'],['rw','state']], 'Vous', 'très faible'],
+  ['Une erreur ? On revient en arrière', 'python tools/versions.py list, puis restore N (tout le dossier) ou restore N fichier. L\'état d\'avant est enregistré d\'abord.', ['versions','vers'], [['vers','versions']], 'Vous', '0'],
+ ]},
+};
+
+const svg = document.getElementById('svg'), NS = 'http://www.w3.org/2000/svg';
+const W = 178, H = 46;
+function el(t, a, p) { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); (p || svg).appendChild(e); return e; }
+COLS.forEach(([x, t]) => el('text', { x, y: 22, 'text-anchor': 'middle', class: 'col-title' }).textContent = t);
+const gEdges = el('g', {}), gBoxes = el('g', {}), gDots = el('g', {});
+const boxes = {};
+for (const id in N) {
+  const [x, y, k, lab, sub] = N[id];
+  const g = el('g', { class: 'box', tabindex: 0, role: 'button', 'aria-label': lab }, gBoxes);
+  el('rect', { x: x - W / 2, y: y - H / 2, width: W, height: H, stroke: C[k] }, g);
+  el('text', { x, y: y - 3, 'text-anchor': 'middle' }, g).textContent = lab;
+  el('text', { x, y: y + 13, 'text-anchor': 'middle', class: 'sub' }, g).textContent = sub;
+  g.addEventListener('click', () => info(id));
+  g.addEventListener('keydown', e => { if (e.key === 'Enter') info(id); });
+  boxes[id] = g;
+}
+function pathD(a, b) {
+  const [x1, y1] = N[a], [x2, y2] = N[b];
+  if (Math.abs(x1 - x2) < 5) { const sx = x1 + W / 2, ex = x2 + W / 2, dx = 46; return `M${sx},${y1} C${sx + dx},${y1} ${ex + dx},${y2} ${ex},${y2}`; }
+  const dir = x2 > x1 ? 1 : -1, sx = x1 + dir * W / 2, ex = x2 - dir * W / 2, m = (sx + ex) / 2;
+  return `M${sx},${y1} C${m},${y1} ${m},${y2} ${ex},${y2}`;
+}
+
+let scen = 'overview', step = 0, playing = false, timer = null, anims = [];
+const sel = document.getElementById('scen');
+for (const k in S) { const o = document.createElement('option'); o.value = k; o.textContent = S[k].name; sel.appendChild(o); }
+const speed = () => +document.getElementById('speed').value;
+
+function draw() {
+  const st = S[scen].steps[step], showAll = document.getElementById('all').checked;
+  const [title, desc, on, flows, who, cost] = st;
+  for (const id in boxes) { boxes[id].classList.toggle('dim', !showAll && !on.includes(id)); boxes[id].classList.toggle('act', on.includes(id)); }
+  gEdges.innerHTML = ''; gDots.innerHTML = ''; anims.forEach(cancelAnimationFrame); anims = [];
+  flows.forEach(([a, b], i) => {
+    const p = el('path', { d: pathD(a, b), class: 'edge' }, gEdges);
+    requestAnimationFrame(() => p.classList.add('show'));
+    const dot = el('circle', { class: 'dot', fill: C[N[a][2]] }, gDots);
+    const len = p.getTotalLength(), dur = 1700 / speed(), delay = i * 260 / speed();
+    let t0 = null;
+    const tick = ts => { if (t0 === null) t0 = ts; const u = ((ts - t0 - delay) % dur + dur) % dur / dur;
+      const q = p.getPointAtLength(len * (ts - t0 < delay ? 0 : u)); dot.setAttribute('cx', q.x); dot.setAttribute('cy', q.y);
+      anims[i] = requestAnimationFrame(tick); };
+    anims[i] = requestAnimationFrame(tick);
+  });
+  const n = S[scen].steps.length;
+  document.getElementById('side').innerHTML =
+    `<h2>${step + 1}. ${title}</h2><div class="meta"><span class="tag">${who}</span><span class="tag">coût en tokens : ${cost}</span></div><p>${desc}</p>` +
+    `<p class="hint">Cliquez une boîte du schéma pour savoir ce qu'elle est, où elle se trouve et comment l'utiliser.</p>` + stateBox();
+  const bar = document.getElementById('bar'); bar.innerHTML = '';
+  for (let i = 0; i < n; i++) { const b = document.createElement('i'); b.className = i < step ? 'done' : i === step ? 'cur' : ''; b.title = `${i + 1}. ${S[scen].steps[i][0]}`; b.onclick = () => go(i); bar.appendChild(b); }
+  document.getElementById('count').textContent = `étape ${step + 1} / ${n}`;
+}
+function stateBox() {
+  return `<div class="state"><h3>Où en est la veille (4 décembre 2026)</h3>
+  <p>Cycle 2 terminé : collecte, carte d'idées et synthèse.</p>
+  <p>87 signaux · 403 articles · 21 pistes (15 actives) · 186 requêtes · carte de 1 568 nœuds.</p>
+  <p>Pistes approfondies : LEAD-020, LEAD-016, LEAD-018, LEAD-017.</p>
+  <p><b>Prochaine étape : la vôtre</b> — choisir une piste, puis <code>/watch-library export LEAD-nnn</code>.</p></div>`;
+}
+function info(id) {
+  const [, , k, lab, sub, desc, where, how] = N[id];
+  pause();
+  document.getElementById('side').innerHTML = `<h2>${lab}</h2><div class="meta">${sub}</div><p>${desc}</p>
+   <table><tr><td>Où</td><td><code>${where}</code></td></tr><tr><td>Comment</td><td>${how}</td></tr></table>
+   <p class="hint"><button id="back">Revenir à l'étape ${step + 1}</button></p>` + stateBox();
+  for (const i in boxes) boxes[i].classList.toggle('act', i === id);
+  document.getElementById('back').onclick = draw;
+}
+function go(i) { const n = S[scen].steps.length; step = Math.max(0, Math.min(n - 1, i)); draw(); if (playing) schedule(); }
+function schedule() { clearTimeout(timer); if (!playing || !document.getElementById('auto').checked) return;
+  timer = setTimeout(() => { if (step < S[scen].steps.length - 1) go(step + 1); else pause(); }, 6500 / speed()); }
+function play() { playing = true; document.getElementById('play').textContent = '⏸'; document.getElementById('play').classList.add('on');
+  if (step >= S[scen].steps.length - 1) step = 0; draw(); schedule(); }
+function pause() { playing = false; clearTimeout(timer); document.getElementById('play').textContent = '▶'; document.getElementById('play').classList.remove('on'); }
+document.getElementById('play').onclick = () => playing ? pause() : play();
+document.getElementById('next').onclick = () => go(step + 1);
+document.getElementById('prev').onclick = () => go(step - 1);
+document.getElementById('restart').onclick = () => go(0);
+document.getElementById('speed').oninput = e => { document.getElementById('spv').textContent = e.target.value + '×'; draw(); schedule(); };
+document.getElementById('auto').onchange = schedule;
+document.getElementById('all').onchange = draw;
+sel.onchange = () => { scen = sel.value; step = 0; draw(); if (playing) schedule(); };
+document.addEventListener('keydown', e => { if (e.target.tagName === 'SELECT') return;
+  if (e.key === ' ') { e.preventDefault(); playing ? pause() : play(); } else if (e.key === 'ArrowRight') go(step + 1); else if (e.key === 'ArrowLeft') go(step - 1); else if (e.key === 'Home') go(0); });
+const hs = location.hash.slice(1).split('/');  // #scenario/step, used by the guide captures
+if (S[hs[0]]) { scen = hs[0]; sel.value = scen; step = Math.max(0, (+hs[1] || 1) - 1); }
+draw();
+</script>
+</body>
+</html>

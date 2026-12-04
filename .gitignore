@@ -1,0 +1,21 @@
+# Historique local de versions.py (ne pas pousser sur GitHub)
+.versions/
+versions_export/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Obsidian cache / workspace local
+.obsidian/workspace*
+.obsidian/cache
+
+# Claude local settings
+.claude/settings.local.json
+
+# Fichiers temporaires / OS
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

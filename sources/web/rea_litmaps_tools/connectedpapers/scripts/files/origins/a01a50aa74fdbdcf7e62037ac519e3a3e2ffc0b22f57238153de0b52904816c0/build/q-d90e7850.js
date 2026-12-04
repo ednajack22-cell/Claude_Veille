@@ -1,0 +1,1 @@
+import{h as r}from"./q-f0c77329.js";import{y as p}from"./q-f0c77329.js";import{g as a}from"./q-bc34910c.js";const f=({cleanup:s})=>{const[t]=r(),e=n=>{const o=a(n.data);o&&(t.pageInfo=o)};window.addEventListener("message",e),s(()=>{window.removeEventListener("message",e)})};export{p as _hW,f as s_zFD80axMNi8};

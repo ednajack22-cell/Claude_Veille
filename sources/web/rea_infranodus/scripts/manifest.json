@@ -1,0 +1,1333 @@
+{
+  "capture_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\capture.json",
+  "capture_sha256": "177e48d2e3bbae34cb9863ab14f8b8d609c312719e042e02476a647b6aa01d8d",
+  "capture_kind": "browser-scenario",
+  "source_evidence_id": "ev_f39034af5a650866e85ef3ca5d5034e55de2589336e2f07d5961e9a18dd7e910",
+  "capture_completeness": {
+    "status": "incomplete",
+    "equality_eligible": false,
+    "missing_sections": [
+      "events"
+    ],
+    "truncated_sections": []
+  },
+  "output_directory": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\scripts",
+  "analysis_input": {
+    "input_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\scripts\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-2",
+        "request_sequence": 3,
+        "response_sequence": 82,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f284353a7cc4d97f6fe20a5155131bd43587a0f1c98a56eeaf52cff72910f47d",
+        "bytes": 83615,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-3",
+        "request_sequence": 4,
+        "response_sequence": 55,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/eventemitter.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/eventemitter.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "503b331992d637e019855f1b32af57f27907936293bdf9dd812bc5cc478815a8",
+        "bytes": 846,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-5",
+        "request_sequence": 6,
+        "response_sequence": 182,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/bundle-stemmer.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-14",
+        "request_sequence": 15,
+        "response_sequence": 84,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/bootstrap-tour-standalone.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/bootstrap-tour-standalone.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cb0da0c4203c6a3cc56904f733a38095cfa3faeea5a2eb84f7515d09ce958218",
+        "bytes": 31959,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-15",
+        "request_sequence": 16,
+        "response_sequence": 112,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/sigma.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/sigma.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4ea4e0f27f15b004ddc8edaa8f55a7aadcdf731c2d0995c30a11684af7d2b16d",
+        "bytes": 115431,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-16",
+        "request_sequence": 17,
+        "response_sequence": 90,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.parsers.json.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.parsers.json.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "21ccb89ab533f7ebcbce44ab6ff9bb4a5ac6b0d01391a9cec1019c4c25c42faf",
+        "bytes": 1531,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-17",
+        "request_sequence": 18,
+        "response_sequence": 108,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.layout.forceAtlas2.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.layout.forceAtlas2.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "caebe6199291c9010c6c7efe4a99dfd2d2229261809cde6699b76a7f0cc15677",
+        "bytes": 11573,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-18",
+        "request_sequence": 19,
+        "response_sequence": 80,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.animate.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.animate.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0fae6e4abeaaa77191c423ebc0f84151a5d716c2a816a06dc88c31caca47ae1a",
+        "bytes": 1982,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-19",
+        "request_sequence": 20,
+        "response_sequence": 115,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.dragNodes.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.dragNodes.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1ac0aa997c3cd61e4d83e6acb0867856132e8fa936f275066e81932ff3076905",
+        "bytes": 3196,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-20",
+        "request_sequence": 21,
+        "response_sequence": 121,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.renderers.customShapes.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.renderers.customShapes.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "21a283ea1411e2bb10c3678309280c6ac1a7d4e13bb551638a8e61b0361de9c5",
+        "bytes": 5477,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-21",
+        "request_sequence": 22,
+        "response_sequence": 124,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/distinct-colors.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/distinct-colors.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "34202640ee9683ff906548ef6ac18937926e4cb6b08aba71a089f5c070f79f20",
+        "bytes": 39615,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-22",
+        "request_sequence": 23,
+        "response_sequence": 88,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.filter.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.filter.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ce76c016525e0aeb95622031d8dd8ef859316874310e99ce1735649bb4c2c247",
+        "bytes": 4601,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-23",
+        "request_sequence": 24,
+        "response_sequence": 86,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.exporters.svg.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.exporters.svg.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3a35b1df3ad2afe6dfca3a46ed969d9f67c25e047df7a70e1995ea4095880954",
+        "bytes": 5880,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-24",
+        "request_sequence": 25,
+        "response_sequence": 127,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.canvas.edges.curve.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.canvas.edges.curve.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a0c30955bb1ae98c71366b78e7cea948668f6ee66a7f46a37d59e33c2aefb20d",
+        "bytes": 1960,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-25",
+        "request_sequence": 26,
+        "response_sequence": 146,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery-ui.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery-ui.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3eaa399446877cfdfc164da66018bfe1095f1ac333f68ef6633cbea99046526b",
+        "bytes": 67430,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-26",
+        "request_sequence": 27,
+        "response_sequence": 132,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/string.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/string.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3f097b6ed9d0bb7314d6544432e38738d664fc9f7e9c851bcc968475a1d2c7e4",
+        "bytes": 12384,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-27",
+        "request_sequence": 28,
+        "response_sequence": 96,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/underscore-min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/underscore-min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "296ad2761c3dc989d8f95615c233bfa63b0b319b1e2d290c499ed9c886dcd84a",
+        "bytes": 18043,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-28",
+        "request_sequence": 29,
+        "response_sequence": 130,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.textcomplete.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.textcomplete.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9e5cb60ea7fc050279cf595c3040d3abdeae71233909f2e8023cedd196a715a6",
+        "bytes": 15538,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-29",
+        "request_sequence": 30,
+        "response_sequence": 150,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.autosize.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.autosize.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "15c53497de956532663cab352cf08959dec3b4b0c217953d28eef970d5111814",
+        "bytes": 8186,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-30",
+        "request_sequence": 31,
+        "response_sequence": 138,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.mobile-events.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.mobile-events.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3f37f65c55536eaa5b1abe64bb98c1a141186d2ce3722a04de711d8392d2183b",
+        "bytes": 14274,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-31",
+        "request_sequence": 32,
+        "response_sequence": 134,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.highlight-4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.highlight-4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7843555b0c42ec3f70f57aab67ae12be13f89940007e9e9e563ca6c0fc9b94b9",
+        "bytes": 1365,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-32",
+        "request_sequence": 33,
+        "response_sequence": 140,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/nouislider.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/nouislider.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "884c82ac0fece23730b46c277c2624b4d098dd27b74e8ce66a171b82a6b298b6",
+        "bytes": 24747,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-33",
+        "request_sequence": 34,
+        "response_sequence": 98,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.taghandler.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.taghandler.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5988c90e26cdc4cccfff5feecd7045e1ae4df094d46bedd3097a6a2411023696",
+        "bytes": 29049,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-34",
+        "request_sequence": 35,
+        "response_sequence": 136,
+        "status": 200
+      },
+      "url": "https://infranodus.com/socket.io/socket.io.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/socket.io/socket.io.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6b0e1b2a58b31c81112c8312779f4543fa065c8fa004363db05e7a8d76f12673",
+        "bytes": 62783,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-35",
+        "request_sequence": 36,
+        "response_sequence": 144,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/moment.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/moment.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4b5dcd8c4de34bf3e2bbbb1499ef55172ca6a8c7124c5aaa04cc6ea48a084b8b",
+        "bytes": 34171,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-36",
+        "request_sequence": 37,
+        "response_sequence": 142,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.tooltipster.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.tooltipster.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "95e9e3ea5a0771d7eeead1503d41cde92d8eec6da0bfbc97fcff4e9d173c967a",
+        "bytes": 17523,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-37",
+        "request_sequence": 38,
+        "response_sequence": 179,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/cytoscape.min.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-38",
+        "request_sequence": 39,
+        "response_sequence": 165,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jsnetworkx.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jsnetworkx.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "42d2da0c96a158016d5b62d75baf4ef9fdcf626aa03563ba5d5e32ee45c7a0ff",
+        "bytes": 247296,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-39",
+        "request_sequence": 40,
+        "response_sequence": 157,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/graphology.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/graphology.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "641ea047e2f414dead999769d62567ce3c6f1ddc334f1e728bd5edb19d337977",
+        "bytes": 74221,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-40",
+        "request_sequence": 41,
+        "response_sequence": 154,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/graphology-library.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/graphology-library.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c59e83c5d7f74fb30e1150082b049ce9f543075f99635cb3fb0e897b09958c61",
+        "bytes": 169858,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-41",
+        "request_sequence": 42,
+        "response_sequence": 148,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/excellentexport.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/excellentexport.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e8012a135d1cceb39b39df86f4f9fe18567313723ee7fd8a8ca2d8791aba1904",
+        "bytes": 2372,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-42",
+        "request_sequence": 43,
+        "response_sequence": 106,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jenks.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jenks.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8300bf839951d439e769cd72fe08f0d6691946edc497ba37159c1e7747834e33",
+        "bytes": 723,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-43",
+        "request_sequence": 44,
+        "response_sequence": 177,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/chart.min.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-44",
+        "request_sequence": 45,
+        "response_sequence": 152,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jerzy.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jerzy.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "221eb1d738804d9c03c633e6fe14353863511b6daf6c3f207a1162f851e17427",
+        "bytes": 8973,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-45",
+        "request_sequence": 46,
+        "response_sequence": 159,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/dfa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/dfa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "10648ed61c7951b4020ea453f99f61c38a92a8a11371fad3699e5a0996a8106f",
+        "bytes": 15621,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-46",
+        "request_sequence": 47,
+        "response_sequence": 232,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-V8SCV8RZT6",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-47",
+        "request_sequence": 48,
+        "response_sequence": 238,
+        "status": 200
+      },
+      "url": "https://infranodus.com/index.js?v=1795213605000",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-48",
+        "request_sequence": 49,
+        "response_sequence": 117,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/ui.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/ui.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "04b43a0a9c492217e6f9867b43e85ca37ba60b6750da563b28943c56df20d3c4",
+        "bytes": 937,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-49",
+        "request_sequence": 187,
+        "response_sequence": 236,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NTJCSNB",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-50",
+        "request_sequence": 188,
+        "response_sequence": 228,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/array.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-52",
+        "request_sequence": 190,
+        "response_sequence": 321,
+        "status": 200
+      },
+      "url": "https://static.hotjar.com/c/hotjar-956189.js?sv=6",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-59",
+        "request_sequence": 197,
+        "response_sequence": 234,
+        "status": 200
+      },
+      "url": "https://static.ads-twitter.com/uwt.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c2718ed74b9ba1cd2f31a027962fc15aeb55750c1aac2b5f627cf971fd649365/uwt.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1086fa166d8726eabc6051cf089648038ecb7460282ceb8b11ce3fc4972d2d6b",
+        "bytes": 62052,
+        "media_type": "application/javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-64",
+        "request_sequence": 240,
+        "response_sequence": 262,
+        "status": 200
+      },
+      "url": "https://infranodus.com/667.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-65",
+        "request_sequence": 241,
+        "response_sequence": 277,
+        "status": 200
+      },
+      "url": "https://infranodus.com/307.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-66",
+        "request_sequence": 242,
+        "response_sequence": 268,
+        "status": 200
+      },
+      "url": "https://infranodus.com/41.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-67",
+        "request_sequence": 243,
+        "response_sequence": 260,
+        "status": 200
+      },
+      "url": "https://infranodus.com/148.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/148.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "196323f3fc2ea9052f52756dbec3f96499284db9fc80c9b7909f1c67d9faaebc",
+        "bytes": 1048,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-68",
+        "request_sequence": 244,
+        "response_sequence": 309,
+        "status": 200
+      },
+      "url": "https://infranodus.com/980.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-72",
+        "request_sequence": 254,
+        "response_sequence": 306,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/surveys.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-73",
+        "request_sequence": 255,
+        "response_sequence": 319,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/posthog-recorder.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-74",
+        "request_sequence": 256,
+        "response_sequence": 300,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/dead-clicks-autocapture.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-75",
+        "request_sequence": 257,
+        "response_sequence": 303,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/web-vitals-with-attribution.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-82",
+        "request_sequence": 279,
+        "response_sequence": 314,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-1072657518&cx=c&gtm=4e6bh1",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-83",
+        "request_sequence": 280,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://www.google-analytics.com/analytics.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-84",
+        "request_sequence": 281,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://www.redditstatic.com/ads/pixel.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-85",
+        "request_sequence": 282,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-86",
+        "request_sequence": 283,
+        "response_sequence": 323,
+        "status": 200
+      },
+      "url": "https://cdn.mxpnl.com/libs/mixpanel-js-wrapper.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-87",
+        "request_sequence": 284,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-88",
+        "request_sequence": 285,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://public.profitwell.com/js/profitwell.js?auth=f5780883112de6722f6e14ba5ea5dc64",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-93",
+        "request_sequence": 311,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://eu-assets.i.posthog.com/array/phc_Acy5Z9BZh1LPfoEwE8laOXb1T1CvEEte8AK9v4SSFlb/config.js",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-94",
+        "request_sequence": 326,
+        "response_sequence": null,
+        "status": null
+      },
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1072657518/?random=1795470573697&cv=11&fst=1795470573697&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v9201226952za20ozb812249721zd812249721xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&u_w=1528&u_h=800&url=https%3A%2F%2Finfranodus.com%2Fdemo%2Finfranodus_home_page%3Fbackground%3Ddark%26maxnodes%3D120%26demo%3D1%26showcategories%3D1%26showanalytics%3D1&rcb=9&frm=0&tiba=InfraNodus%20-%20infranodus_home_page%20by%20demo%20-%20Text%20Network%20Graph&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=652105283.1795470573&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.36%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.36&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+      "content": {
+        "state": "unavailable",
+        "reason": "response-content-not-retained",
+        "message": "No selected, completed script response bytes were retained for this request."
+      }
+    }
+  ],
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+    "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Some selected network content was unavailable; per-transaction content states retain the reason.",
+    "Network request metadata was omitted for request-96 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-78 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-91 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-92 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-97 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-98 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-79 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-79 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-99 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-89 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-76 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-85 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-85 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-81 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-98 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-98 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-88 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-88 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-76 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-100 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-81 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-101 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-93 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-93 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-87 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-87 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-102 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-103 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-104 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-90 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-77 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-77 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-83 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-83 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-95 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-96 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-84 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-84 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-90 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-102 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-102 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-105 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-95 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-96 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-106 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-107 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-97 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-97 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-108 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-99 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-99 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-105 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-105 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-94 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-94 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-109 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-110 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-103 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-103 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-108 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-111 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-112 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-108 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-109 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-109 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-100 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-100 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-113 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-110 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-110 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-114 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-101 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-106 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-106 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-113 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-113 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-115 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-116 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-104 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-104 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-101 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-112 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-112 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-117 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-111 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-111 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-107 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-118 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-116 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-116 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-115 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-115 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-119 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-114 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-114 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-107 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-117 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-118 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-118 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-120 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-117 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-119 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-119 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-120 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-120 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-121 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-122 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-121 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-121 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-122 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-122 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-123 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-123 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-123 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-124 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-124 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-124 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-125 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-126 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-125 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-125 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-126 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-126 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-127 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-127 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-127 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-128 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-128 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-128 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-129 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request metadata was omitted for request-130 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-130 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-130 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network response metadata was omitted for request-129 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-finished metadata was omitted for request-129 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-76 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-77 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-79 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-81 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-83 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-84 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-85 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-87 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-88 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-89 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-90 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-91 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-92 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-93 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-94 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-95 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-96 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-97 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-98 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-99 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-100 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-101 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-102 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-103 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-104 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-105 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-106 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-107 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-108 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-109 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-110 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-111 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-112 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-113 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-114 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-115 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-116 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-117 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-118 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-119 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-120 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-121 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-122 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-123 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-124 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-125 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-126 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-127 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-128 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-129 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Network request-unfinished metadata was omitted for request-130 because max-total-event-allocation-bytes was reached; network coverage is incomplete.",
+    "Browser event collection reached a selected resource budget; per-kind omissions and affected network transaction IDs are listed in events.omissions, and event coverage is incomplete.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

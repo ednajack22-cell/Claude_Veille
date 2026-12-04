@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Carte d'idées — veille SI × management × IA</title>
+<!-- Template of graphify-out/graph3d.html, filled by tools/viz/make_graph3d.py (redesign B, 2026-11-24). -->
+<style>
+ :root{--bg:#0f1115;--panel:#151922;--panel2:#1b202a;--line:#262b36;--text:#e6e6e6;--muted:#9aa3b2;--faint:#6b7383;--accent:#5b7cfa;--accentbg:#1d2647;--accenttx:#c7d2ff;--warn:#f0b64a;--warnbg:#3a2d10}
+ html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+ button,select,input{font:inherit;color:inherit}
+ header{height:50px;display:flex;align-items:center;gap:12px;padding:0 14px;border-bottom:1px solid var(--line);background:var(--panel);box-sizing:border-box}
+ .brand{display:flex;flex-direction:column;line-height:1.15}
+ .brand b{font-size:14px;font-weight:600} .brand span{color:var(--muted);font-size:11.5px}
+ .steps{display:flex;align-items:center;gap:2px;margin:0 auto}
+ .step{border:0;background:none;color:var(--muted);padding:7px 12px;border-radius:7px;cursor:pointer}
+ .step:hover{background:var(--panel2)} .step.on{background:var(--accentbg);color:var(--accenttx)}
+ .step i{font-style:normal;display:inline-block;width:18px;height:18px;line-height:18px;text-align:center;border-radius:50%;background:#262c3a;margin-right:7px;font-size:11px}
+ .step.on i{background:var(--accent);color:#fff}
+ .sep{color:var(--faint);font-size:12px}
+ #search{position:relative}
+ #q{width:230px;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 10px}
+ #q:focus{outline:none;border-color:var(--accent)}
+ #qres{position:absolute;top:38px;right:0;width:360px;background:var(--panel);border:1px solid var(--line);border-radius:9px;display:none;z-index:40;max-height:420px;overflow:auto;padding:4px}
+ .gear{background:none;border:1px solid var(--line);color:var(--muted);border-radius:7px;padding:6px 10px;cursor:pointer}
+ .gear:hover,.gear.on{color:var(--text);border-color:#3a4150}
+ main{position:absolute;top:50px;left:0;right:0;bottom:0;display:flex}
+ #stage{position:relative;flex:1;min-width:0;overflow:hidden}
+ #graph{position:absolute;inset:0}
+ #labels{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+ #labels div{position:absolute;white-space:nowrap;transform:translate(-50%,-50%);text-shadow:0 0 3px #000,0 0 3px #000,0 0 2px #000}
+ #labels div.nl{transform:translate(-50%,-160%);color:#dfe3ea}
+ .seg{position:absolute;top:12px;left:12px;display:flex;gap:8px;z-index:3}
+ .seg div{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden}
+ .seg button{background:none;border:0;color:var(--muted);padding:6px 12px;cursor:pointer}
+ .seg button.on{background:var(--accentbg);color:var(--accenttx)}
+ #legend{position:absolute;left:12px;bottom:10px;z-index:3;color:var(--muted);font-size:12px;background:rgba(15,17,21,.8);padding:5px 9px;border-radius:7px;max-width:calc(100% - 40px)}
+ #hint{position:absolute;left:50%;transform:translateX(-50%);top:14px;z-index:3;color:var(--muted);font-size:12px;background:rgba(15,17,21,.8);padding:5px 10px;border-radius:7px}
+ aside{width:370px;flex:none;border-left:1px solid var(--line);background:var(--panel);overflow:auto;padding:16px 18px;box-sizing:border-box}
+ aside h2{font-size:16px;margin:0 0 4px;font-weight:600;line-height:1.3}
+ aside .meta{color:var(--muted);font-size:12px;margin-bottom:10px}
+ aside h3{font-size:11.5px;color:var(--faint);font-weight:600;margin:16px 0 6px}
+ aside p{margin:4px 0 8px;color:var(--muted);font-size:12.5px}
+ .row{display:flex;align-items:center;gap:9px;padding:6px 8px;margin:0 -8px;border-radius:7px;cursor:pointer}
+ .row:hover{background:var(--panel2)}
+ .row .grow{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .row .two{flex:1;min-width:0} .row .two div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .row .two .s{color:var(--faint);font-size:11.5px}
+ .sw{width:10px;height:10px;border-radius:3px;flex:none}
+ .bar{height:4px;background:#2a3040;border-radius:2px;width:54px;flex:none;position:relative;overflow:hidden}
+ .bar b{position:absolute;left:0;top:0;bottom:0;background:var(--accent)}
+ .num{color:var(--faint);font-size:12px;flex:none}
+ .chip{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11.5px;margin:2px 4px 2px 0;cursor:pointer;white-space:nowrap}
+ .chip.lead{background:var(--warnbg);color:var(--warn)} .chip.todo{background:var(--accentbg);color:var(--accenttx)}
+ .chip.topic{background:#232836;color:var(--text)} .chip.plain{cursor:default}
+ .back{color:var(--muted);cursor:pointer;font-size:12px;margin-bottom:10px;display:inline-block}
+ .back:hover{color:var(--text)}
+ .box{background:#11151c;border:1px solid var(--line);border-radius:8px;padding:9px 11px;margin:8px 0;font-size:12.5px}
+ .box.done{border-color:#4a3a17}
+ .rec{display:block;padding:3px 0;color:var(--accenttx);cursor:pointer;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .rec:hover{text-decoration:underline}
+ .btn{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:6px 11px;cursor:pointer;margin:4px 6px 4px 0}
+ .btn:hover{border-color:#3a4150}
+ .path{font-size:12px;color:var(--muted);margin:1px 0 9px}
+ .path .hyp{color:#e57373}
+ a{color:#8ab4ff}
+ #settings{position:absolute;top:56px;right:12px;width:310px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:none;z-index:50}
+ #settings h3{margin:0 0 6px;font-size:13px}
+ #settings label{display:flex;justify-content:space-between;align-items:center;margin:9px 0;gap:10px}
+ #settings select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+ #settings small{color:var(--faint);display:block;margin-top:8px}
+</style></head><body>
+<header>
+ <div class="brand"><b>Carte d'idées</b><span>Veille SI · management · IA</span></div>
+ <nav class="steps" id="steps">
+  <button class="step" data-step="1"><i>1</i>Explorer les sujets</button><span class="sep">›</span>
+  <button class="step" data-step="2"><i>2</i>Repérer un trou <span class="num" id="ngaps"></span></button><span class="sep">›</span>
+  <button class="step" data-step="3"><i>3</i>Vérifier une piste <span class="num" id="nleads"></span></button>
+ </nav>
+ <div id="search"><input id="q" placeholder="Chercher un sujet, une fiche, LEAD-004…" autocomplete="off"><div id="qres"></div></div>
+ <button class="gear" id="gear" title="Réglages">Réglages</button>
+</header>
+<main>
+ <div id="stage">
+  <div id="graph"></div><div id="labels"></div>
+  <div class="seg"><div><button data-view="topics">Vue sujets</button><button data-view="nodes">Vue nœuds</button></div>
+   <div><button data-dim="2d">2D</button><button data-dim="3d">3D</button></div></div>
+  <div id="hint"></div>
+  <div id="legend"></div>
+ </div>
+ <aside id="drawer"></aside>
+</main>
+<div id="settings">
+ <h3>Réglages d'affichage</h3>
+ <label>Noms sur le graphe <input type="checkbox" data-s="labels"></label>
+ <label>Nœuds affichés (vue nœuds) <select data-s="topN"></select></label>
+ <label>Liens devinés par graphify <input type="checkbox" data-s="inferred"></label>
+ <label>Triangles bleus (groupes de fiches) <input type="checkbox" data-s="groups"></label>
+ <label>Taille des nœuds <select data-s="size"><option value="d">nombre de liens</option><option value="b">rôle de passerelle</option></select></label>
+ <label>Couleur des nœuds <select data-s="color"><option value="c">sujet</option><option value="s">volet</option><option value="t">type de fiche</option></select></label>
+ <label>Disposition <select data-s="layout"><option value="free">libre</option><option value="inS">grands au centre</option><option value="outS">grands à l'extérieur</option></select></label>
+ <small>Les réglages sont gardés pour la prochaine ouverture. Carte Graphify d'origine : <a href="graph.html" target="_blank">graph.html</a>.</small>
+</div>
+<script src="../tools/viz/lib/force-graph.min.js"></script>
+<script src="../tools/viz/lib/3d-force-graph.min.js"></script>
+<script>
+const DATA = __DATA__;
+const VAULT = 'Claude_Veille';
+const PAL = ['#4e79a7','#f28e2b','#e15759','#76b7b2','#59a14f','#edc948','#b07aa1','#ff9da7','#9c755f','#bab0ac','#86bcb6','#d37295','#a0cbe8','#ffbe7d','#8cd17d','#f1ce63','#499894','#fabfd2','#d4a6c8','#79706e'];
+const STRAND = {technology:'#4e79a7', organizations:'#f28e2b', science:'#59a14f', other:'#9a9a9a'};
+const LEAD_COL = '#EF9F27', DIM = '#262b36', A_COL = '#ff8a3d', B_COL = '#3dd6ff';
+const esc = t => String(t ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+const cut = (t, k) => { t = String(t).replace(/\s+/g, ' '); return t.length > k ? t.slice(0, k-1) + '…' : t; };
+const fmt = v => String(v).replace('.', ',');
+const $ = id => document.getElementById(id);
+
+/* ---------- indexes ---------- */
+const byId = {}, deg = {}, adj = {};
+DATA.nodes.forEach(n => { byId[n.id] = n; });
+DATA.links.forEach(l => { deg[l.source] = (deg[l.source]||0) + 1; deg[l.target] = (deg[l.target]||0) + 1;
+  (adj[l.source] = adj[l.source] || []).push(l.target); (adj[l.target] = adj[l.target] || []).push(l.source); });
+const rankOrder = [...DATA.nodes].sort((a,b) => b.b - a.b); const bRank = {}; rankOrder.forEach((n,i) => bRank[n.id] = i+1);
+const types = [...new Set(DATA.nodes.map(n => n.t))];
+const comm = {};
+DATA.infl.forEach(d => comm[d.c] = {c: d.c, name: d.name, pct: d.pct, size: d.size, nodes: [], recs: [], leads: new Set()});
+DATA.nodes.forEach(n => { const k = comm[n.c]; if(!k) return; k.nodes.push(n.id); if(n.r && !n.L){ k.recs.push(n); (n.U||[]).forEach(u => k.leads.add(u)); } });
+Object.values(comm).forEach(k => k.recs.sort((a,b) => bRank[a.id] - bRank[b.id]));
+const MAIN = new Set(DATA.infl.slice(0, 4).map(d => d.c));
+const leadIds = Object.keys(DATA.leads).sort();
+const recNode = {}; DATA.nodes.forEach(n => { if(n.r && !n.L && (!recNode[n.r] || /^(SIG|ART)-\d+\s*[—–-]/.test(n.l))) recNode[n.r] = n; });
+const leadRecs = lid => { const want = new Set((DATA.leads[lid] || {}).recs || []);
+  return DATA.nodes.filter(n => n.r && !n.L && ((n.U||[]).includes(lid) || (want.has(n.r) && recNode[n.r] === n))).sort((a,b) => bRank[a.id] - bRank[b.id]); };
+const leadMissing = lid => ((DATA.leads[lid] || {}).recs || []).filter(r => !recNode[r]);
+const leadNode = lid => DATA.nodes.find(n => n.L && n.r === lid && /^LEAD-\d+\s*[—–-]/.test(n.l)) || DATA.nodes.find(n => n.L && n.r === lid);
+const topOrder = [...DATA.nodes].sort((a,b) => (deg[b.id]||0) - (deg[a.id]||0));
+const colOf = c => PAL[((c % PAL.length) + PAL.length) % PAL.length];
+const obsidian = f => `obsidian://open?vault=${encodeURIComponent(VAULT)}&file=${encodeURIComponent(f.replace(/\.md$/, ''))}`;
+
+/* ---------- state ---------- */
+const S = Object.assign({labels: true, topN: 150, inferred: true, groups: true, size: 'd', color: 'c', layout: 'free'},
+  (() => { try { return JSON.parse(localStorage.getItem('ideamap_v2') || '{}'); } catch(e) { return {}; } })());
+let view = localStorage.getItem('ideamap_view') || 'topics', dim = localStorage.getItem('ideamap_dim') || '2d';
+let step = 1, sel = null, curSel = null, selT = null, G = null, fitted = false, topSet = new Set(), lastClick = {id: null, t: 0};
+const save = () => { try { localStorage.setItem('ideamap_v2', JSON.stringify(S)); localStorage.setItem('ideamap_view', view); localStorage.setItem('ideamap_dim', dim); } catch(e) {} };
+
+/* ---------- graph data ---------- */
+const TN = DATA.infl.map(d => ({id: 't' + d.c, c: d.c, name: d.name, pct: d.pct, size: d.size}));
+const gapPair = {}; DATA.gaps.forEach((x, i) => { gapPair[Math.min(x.a, x.b) + '_' + Math.max(x.a, x.b)] = i; });
+const TL = DATA.tlinks.filter(l => l.w >= 2 || gapPair[l.a + '_' + l.b] !== undefined).map(l => ({source: 't' + l.a, target: 't' + l.b, w: l.w}));
+DATA.gaps.forEach((x, i) => TL.push({source: 't' + x.a, target: 't' + x.b, w: 0, gap: i}));
+function nodeData(){ const L = S.inferred ? DATA.links : DATA.links.filter(l => l.k === 'EXTRACTED');
+  return {nodes: DATA.nodes, links: L.map(l => ({source: l.source, target: l.target, k: l.k, r: l.r}))}; }
+const endId = e => e && e.id !== undefined ? e.id : e;
+
+/* ---------- selection ---------- */
+function selNodes(){ if(!sel) return null; const s = sel;
+  if(s.type === 'topic') return new Set(comm[s.id].nodes);
+  if(s.type === 'gap'){ const x = DATA.gaps[s.id]; return new Set([...comm[x.a].nodes, ...comm[x.b].nodes, ...(x.gateways||[]).map(w => w.id)]); }
+  if(s.type === 'lead'){ const ln = leadNode(s.id), ids = [...(ln ? [ln.id, ...(adj[ln.id]||[])] : []), ...leadRecs(s.id).map(n => n.id)]; return ids.length ? new Set(ids) : null; }
+  if(s.type === 'node') return new Set([s.id, ...(adj[s.id]||[])]);
+  if(s.type === 'group') return new Set(DATA.hyper[s.id].n);
+  return null; }
+function selTopics(){ if(!sel) return null; const s = sel;
+  if(s.type === 'topic') return new Set([s.id]);
+  if(s.type === 'gap'){ const x = DATA.gaps[s.id]; return new Set([x.a, x.b, ...(x.bridge ? [x.bridge.c] : [])]); }
+  const ids = selNodes(); return ids ? new Set([...ids].map(id => byId[id] && byId[id].c)) : null; }
+function select(s, opts = {}){
+  sel = s; curSel = selNodes(); selT = selTopics();
+  if(s){ if(s.type === 'gap') step = 2; else if(s.type === 'lead') step = 3; else if(s.type === 'topic' || s.type === 'group') step = 1; }
+  if(s && (s.type === 'node' || s.type === 'group') && view === 'topics' && !opts.keepView){ setView('nodes', true); }
+  paint(); renderDrawer(); renderSteps(); if(!opts.noZoom) zoomSel(); }
+function zoomSel(){ if(!G) return; setTimeout(() => {
+  if(view === 'topics'){ G.zoomToFit(600, 60, t => !selT || selT.has(t.c)); return; }
+  if(sel && sel.type === 'node'){ const n = byId[sel.id]; if(n && n.x !== undefined){
+      if(dim === '2d'){ G.centerAt(n.x, n.y, 600); G.zoom(2.5, 600); }
+      else { const r = 1 + 320 / Math.hypot(n.x, n.y, n.z || 1); G.cameraPosition({x: n.x*r, y: n.y*r, z: (n.z||0)*r + 1}, n, 800); } return; } }
+  G.zoomToFit(600, 50, n => visible(n) && (!curSel || curSel.has(n.id))); }, 60); }
+
+/* ---------- colours, sizes, visibility ---------- */
+const inGroup = new Set(DATA.hyper.flatMap(h => h.n));
+function visible(n){ return S.topN >= DATA.nodes.length || topSet.has(n.id) || (curSel && curSel.has(n.id)) || !!n.L || (S.groups && inGroup.has(n.id)); }
+function baseSize(n){ return S.size === 'b' ? 1 + 40*Math.sqrt(n.b || 0) : 1 + Math.sqrt(deg[n.id] || 0); }
+function nodeSize(n){ return n.L ? baseSize(n) * 1.8 : baseSize(n); }
+function nodeColor(n){
+  if(curSel && !curSel.has(n.id)) return DIM;
+  if(sel && sel.type === 'node' && n.id === sel.id) return '#ffffff';
+  if(sel && sel.type === 'gap'){ const x = DATA.gaps[sel.id]; if((x.gateways||[]).some(w => w.id === n.id)) return '#ffffff'; if(n.c === x.a) return A_COL; if(n.c === x.b) return B_COL; }
+  if(n.L) return LEAD_COL;
+  if(S.color === 's') return STRAND[n.s] || STRAND.other;
+  if(S.color === 't') return PAL[types.indexOf(n.t) % PAL.length];
+  return colOf(n.c); }
+function linkColor(l){ const a = endId(l.source), b = endId(l.target);
+  if(curSel) return curSel.has(a) && curSel.has(b) ? 'rgba(220,224,235,0.55)' : 'rgba(120,120,140,0.05)';
+  return l.k === 'EXTRACTED' ? 'rgba(170,175,195,0.28)' : 'rgba(229,115,115,0.30)'; }
+function topicColor(t){
+  if(sel && sel.type === 'gap'){ const x = DATA.gaps[sel.id]; if(t.c === x.a) return A_COL; if(t.c === x.b) return B_COL; if(x.bridge && t.c === x.bridge.c) return '#e6e6e6'; return DIM; }
+  if(selT && !selT.has(t.c)) return DIM; return colOf(t.c); }
+function topicLink(l){ if(l.gap !== undefined) return sel && sel.type === 'gap' && sel.id !== l.gap ? 'rgba(239,159,39,0.25)' : LEAD_COL;
+  const a = endId(l.source), b = endId(l.target), ca = +String(a.id || a).slice(1), cb = +String(b.id || b).slice(1);
+  if(selT) return selT.has(ca) && selT.has(cb) ? 'rgba(220,224,235,0.5)' : 'rgba(120,120,140,0.06)';
+  return 'rgba(170,175,195,0.22)'; }
+function paint(){ if(!G) return;
+  if(view === 'topics'){ G.nodeColor(topicColor).linkColor(topicLink); }
+  else { G.nodeColor(nodeColor).linkColor(linkColor).nodeVal(nodeSize).nodeVisibility(n => visible(n))
+    .linkVisibility(l => visible(byId[endId(l.source)]) && visible(byId[endId(l.target)])); updateGroups3d(); }
+  renderLegend(); }
+
+/* ---------- radial layouts (settings) ---------- */
+const RINGS = 5, tier = {};
+[...DATA.nodes].sort((a,b) => (deg[a.id]||0) - (deg[b.id]||0)).forEach((n, i, arr) => { tier[n.id] = Math.min(RINGS-1, Math.floor(i/arr.length*RINGS)); });
+function radialForce(){ let ns = [];
+  const f = a => { for(const n of ns){ const z = n.z || 0, d = Math.hypot(n.x, n.y, z) || 1e-3, k0 = tier[n.id];
+    const target = S.layout === 'inS' ? 60 + (RINGS-1-k0)*110 : 60 + k0*110, k = (target - d) / d * a;
+    n.vx += n.x*k; n.vy += n.y*k; if(n.vz !== undefined) n.vz += z*k; } };
+  f.initialize = x => { ns = x; }; return f; }
+
+function gravity(k){ let ns = []; const f = a => { for(const n of ns){ n.vx -= n.x*k*a; n.vy -= n.y*k*a; if(n.vz !== undefined) n.vz -= (n.z||0)*k*a; } };
+  f.initialize = x => { ns = x; }; return f; }
+function collide(rad){ let ns = []; const f = () => { for(let i = 0; i < ns.length; i++) for(let j = i+1; j < ns.length; j++){ const a = ns[i], b = ns[j];
+    const dx = b.x-a.x, dy = b.y-a.y, dz = (b.z||0)-(a.z||0), d = Math.hypot(dx, dy, dz) || 1, m = rad(a) + rad(b) + 8;
+    if(d < m){ const k = (m-d)/d*0.5; a.x -= dx*k; a.y -= dy*k; b.x += dx*k; b.y += dy*k; if(a.z !== undefined){ a.z -= dz*k; b.z += dz*k; } } } };
+  f.initialize = x => { ns = x; }; return f; }
+const tVal = t => 2 + t.pct*5, tRad = t => Math.sqrt(tVal(t)) * 4;
+
+/* ---------- blue group surfaces ("triangles bleus"), node view only ---------- */
+function shownGroups(){ if(view !== 'nodes') return []; if(sel && sel.type === 'group') return [sel.id]; return S.groups ? DATA.hyper.map((h, i) => i) : []; }
+const groupPts = i => DATA.hyper[i].n.map(id => byId[id]).filter(n => n && n.x !== undefined && visible(n));
+function hull(P){ const p = [...P].sort((a,b) => a.x - b.x || a.y - b.y), lo = [], up = [];
+  const cross = (o, a, b) => (a.x-o.x)*(b.y-o.y) - (a.y-o.y)*(b.x-o.x);
+  for(const q of p){ while(lo.length > 1 && cross(lo[lo.length-2], lo[lo.length-1], q) <= 0) lo.pop(); lo.push(q); }
+  for(const q of p.reverse()){ while(up.length > 1 && cross(up[up.length-2], up[up.length-1], q) <= 0) up.pop(); up.push(q); }
+  return lo.slice(0, -1).concat(up.slice(0, -1)); }
+function drawGroups2d(ctx){ const one = sel && sel.type === 'group';
+  for(const i of shownGroups()){ const P = groupPts(i); if(P.length < 3) continue;
+    ctx.beginPath(); hull(P).forEach((q, k) => k ? ctx.lineTo(q.x, q.y) : ctx.moveTo(q.x, q.y)); ctx.closePath();
+    ctx.fillStyle = one ? 'rgba(92,107,240,0.28)' : 'rgba(92,107,240,0.07)'; ctx.fill();
+    ctx.strokeStyle = one ? 'rgba(150,162,255,0.9)' : 'rgba(92,107,240,0.3)'; ctx.lineWidth = 1; ctx.stroke(); } }
+let T3 = null, gMeshes = [];
+function updateGroups3d(){ if(dim !== '3d' || !G || view !== 'nodes') return;
+  if(!T3){ const n = DATA.nodes.find(x => x.__threeObj && x.__threeObj.geometry); if(!n) return; const m = n.__threeObj;
+    // three.js classes borrowed from a node mesh: the bundled library does not expose THREE
+    T3 = {Mesh: m.constructor, Mat: m.material.constructor, Geo: Object.getPrototypeOf(m.geometry.constructor.prototype).constructor, Attr: m.geometry.attributes.position.constructor}; }
+  if(gMeshes.scene !== G.scene()){ gMeshes = DATA.hyper.map(h => { const k = h.n.length, geo = new T3.Geo();
+      geo.setAttribute('position', new T3.Attr(new Float32Array(k*(k-1)/2*9), 3));
+      const mesh = new T3.Mesh(geo, new T3.Mat({color: '#5c6bf0', transparent: true, opacity: 0.08, side: 2, depthWrite: false}));
+      mesh.renderOrder = -1; G.scene().add(mesh); return mesh; }); gMeshes.scene = G.scene(); }
+  const on = new Set(shownGroups()), one = sel && sel.type === 'group';
+  gMeshes.forEach((mesh, i) => { const P = on.has(i) ? groupPts(i) : []; mesh.visible = P.length >= 3; if(!mesh.visible) return;
+    mesh.material.opacity = one ? 0.3 : 0.06;
+    const k = P.length, cx = P.reduce((a,n) => a+n.x, 0)/k, cy = P.reduce((a,n) => a+n.y, 0)/k, cz = P.reduce((a,n) => a+(n.z||0), 0)/k;
+    const arr = mesh.geometry.attributes.position.array; let o = 0;
+    for(let a = 0; a < k; a++) for(let b = a+1; b < k; b++){ arr.set([cx, cy, cz, P[a].x, P[a].y, P[a].z||0, P[b].x, P[b].y, P[b].z||0], o); o += 9; }
+    arr.fill(0, o); mesh.geometry.attributes.position.needsUpdate = true; mesh.geometry.computeBoundingSphere(); }); }
+
+/* ---------- build the graph ---------- */
+const el = $('graph');
+function build(){
+  if(G && G._destructor) G._destructor(); el.innerHTML = ''; fitted = false;
+  const three = dim === '3d';
+  G = (three ? ForceGraph3D() : ForceGraph())(el).width(el.clientWidth).height(el.clientHeight).backgroundColor('#0f1115');
+  if(view === 'topics'){
+    G.graphData({nodes: TN, links: TL}).nodeId('id').nodeVal(tVal).nodeLabel(t => `${esc(t.name)} — ${t.size} nœuds, influence ${fmt(t.pct)} %`)
+     .linkWidth(l => l.gap !== undefined ? 2 : Math.min(7, 0.6 + Math.log2(1 + l.w)))
+     .onNodeClick(t => { const now = Date.now(), dbl = lastClick.id === t.id && now - lastClick.t < 450; lastClick = {id: t.id, t: now};
+       if(dbl) openTopic(t.c); else select({type: 'topic', id: t.c}); });
+    if(!three) G.nodeRelSize(4).linkLineDash(l => l.gap !== undefined ? [7, 5] : null);
+    G.d3Force('charge').strength(-120); G.d3Force('link').distance(l => l.gap !== undefined ? 140 : 70).strength(l => l.gap !== undefined ? 0.01 : 0.08);
+    G.d3Force('gravity', gravity(0.06)); G.d3Force('collide', collide(tRad));
+  } else {
+    G.graphData(nodeData()).nodeId('id').nodeLabel(n => esc(n.l)).onNodeClick(n => select({type: 'node', id: n.id}));
+    if(!three) G.nodeRelSize(3); else G.linkOpacity(0.6);
+    G.d3Force('radial', S.layout === 'free' ? null : radialForce()); G.d3Force('charge').strength(S.layout === 'free' ? (three ? -30 : -25) : -4);
+    G.d3Force('gravity', gravity(0.015));
+    if(three) G.onEngineTick(updateGroups3d); else G.onRenderFramePre(ctx => drawGroups2d(ctx));
+  }
+  G.onBackgroundClick(() => select(null, {noZoom: true}));
+  G.cooldownTime(5000).onEngineStop(() => { if(!fitted){ fitted = true; zoomSel(); } });
+  setTimeout(zoomSel, 1600);
+  paint();
+  document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === view));
+  document.querySelectorAll('[data-dim]').forEach(b => b.classList.toggle('on', b.dataset.dim === dim));
+  $('hint').textContent = view === 'topics' ? 'Clic = choisir un sujet · double-clic = voir ses nœuds' : 'Clic = ouvrir une fiche · clic dans le vide = tout réafficher';
+}
+function setView(v, noBuild){ view = v; save(); build(); }
+function openTopic(c){ view = 'nodes'; save(); build(); select({type: 'topic', id: c}); }
+
+/* ---------- labels drawn over the graph (2D and 3D) ---------- */
+const lab = $('labels');
+function drawLabels(){
+  if(!G || !S.labels){ if(lab.innerHTML) lab.innerHTML = ''; return; }
+  const three = dim === '3d', W = el.clientWidth, H = el.clientHeight, boxes = []; let html = '';
+  let front = () => true;
+  if(three){ const cp = G.camera().position, tg = G.controls().target, fx = tg.x-cp.x, fy = tg.y-cp.y, fz = tg.z-cp.z;
+    front = (x,y,z) => (x-cp.x)*fx + (y-cp.y)*fy + (z-cp.z)*fz > 0; }
+  const put = (x, y, z, txt, cls, size, col, weight) => { if(x === undefined || !front(x, y, z)) return;
+    const s = three ? G.graph2ScreenCoords(x, y, z) : G.graph2ScreenCoords(x, y); if(s.x < 0 || s.y < 0 || s.x > W || s.y > H) return;
+    const w = txt.length*size*0.54, h = size*1.3, bx = s.x - w/2, by = cls === 'nl' ? s.y - h*1.6 : s.y - h/2;
+    if(boxes.some(b => bx < b[0]+b[2] && b[0] < bx+w && by < b[1]+b[3] && b[1] < by+h)) return; boxes.push([bx, by, w, h]);
+    html += `<div class="${cls}" style="left:${s.x|0}px;top:${s.y|0}px;font-size:${size|0}px;color:${col};font-weight:${weight||400}">${esc(txt)}</div>`; };
+  if(view === 'topics'){
+    const mx = TN[0] ? TN[0].pct : 1;
+    for(const t of [...TN].sort((a,b) => b.pct - a.pct)){ const on = !selT || selT.has(t.c) || (sel && sel.type === 'gap');
+      const dimmed = sel && sel.type === 'gap' ? topicColor(t) === DIM : !on;
+      put(t.x, t.y, t.z || 0, cut(t.name, 36), 'tl', 11 + 7*Math.sqrt(t.pct/mx), dimmed ? '#5c6472' : '#eef1f6', 600); }
+  } else {
+    if(!sel){ for(const d of DATA.infl.slice(0, 10)){ const P = comm[d.c].nodes.map(id => byId[id]).filter(n => n.x !== undefined && visible(n)); if(!P.length) continue;
+      const k = P.length; put(P.reduce((a,n) => a+n.x, 0)/k, P.reduce((a,n) => a+n.y, 0)/k, P.reduce((a,n) => a+(n.z||0), 0)/k, d.name, 'tl', 15, colOf(d.c), 600); } }
+    if(sel && sel.type === 'node'){ const n = byId[sel.id]; if(n) put(n.x, n.y, n.z || 0, cut(n.l, 50), 'nl', 14, '#ffffff', 600); }
+    const pool = (curSel ? [...curSel].map(id => byId[id]) : DATA.nodes).filter(n => n && n.x !== undefined && visible(n));
+    const top = pool.sort((a,b) => baseSize(b) - baseSize(a)).slice(0, curSel ? 28 : 30), mxs = top.length ? baseSize(top[0]) : 1;
+    for(const n of top) put(n.x, n.y, n.z || 0, cut(n.l, 40), 'nl', 10 + 5*Math.sqrt(baseSize(n)/mxs), n.L ? '#f6c66e' : '#dfe3ea');
+  }
+  lab.innerHTML = html; }
+setInterval(drawLabels, 110);
+
+/* ---------- legend and steps ---------- */
+function renderLegend(){ const g = $('legend');
+  g.innerHTML = view === 'topics'
+    ? `Bulle = sujet · taille = influence · trait = liens entre sujets · <span style="color:${LEAD_COL}">pointillé orange = trou</span>`
+    : `Taille = ${S.size === 'b' ? 'rôle de passerelle' : 'nombre de liens'} · couleur = ${{c:'sujet', s:'volet', t:'type de fiche'}[S.color]} · <span style="color:${LEAD_COL}">●</span> piste` +
+      (S.inferred ? ' · <span style="color:#e57373">━</span> lien deviné' : '') + (shownGroups().length ? ' · <span style="color:#7f8cff">▲</span> surface bleue = groupe de fiches' : '') + (S.topN < DATA.nodes.length ? ` · ${S.topN} nœuds principaux sur ${DATA.nodes.length}` : ''); }
+function renderSteps(){ document.querySelectorAll('.step').forEach(b => b.classList.toggle('on', +b.dataset.step === step));
+  $('ngaps').textContent = `(${DATA.gaps.length})`; $('nleads').textContent = `(${leadIds.length})`; }
+
+/* ---------- drawer ---------- */
+const swatch = c => `<span class="sw" style="background:${colOf(c)}"></span>`;
+const leadChip = id => `<span class="chip lead" data-sel="lead:${id}">${id}</span>`;
+const topicChip = c => comm[c] ? `<span class="chip topic" data-sel="topic:${c}">${swatch(c).replace('class="sw"', 'class="sw" style="display:inline-block;margin-right:5px;vertical-align:-1px;background:' + colOf(c) + '"')}${esc(cut(comm[c].name, 34))}</span>` : '';
+const recLink = n => `<span class="rec" data-sel="node:${esc(n.id)}" title="${esc(n.l)}">${n.L ? '<span style="color:' + LEAD_COL + '">●</span> ' : ''}${esc(cut(n.l, 64))}</span>`;
+const recList = (arr, k) => arr.slice(0, k).map(recLink).join('') + (arr.length > k ? `<p>+ ${arr.length - k} autres</p>` : '');
+function topicRow(d){ const mx = DATA.infl[0].pct;
+  return `<div class="row" data-sel="topic:${d.c}">${swatch(d.c)}<span class="grow">${esc(d.name)}</span><span class="bar"><b style="width:${Math.round(100*d.pct/mx)}%"></b></span><span class="num">${fmt(d.pct)} %</span></div>`; }
+function gapStatus(x){ return x.done ? `<span class="chip lead plain">déjà traité</span>` : `<span class="chip todo plain">à examiner</span>`; }
+function pathHtml(p){ return p.n.map((m, i) => (i ? ` <span class="${p.e[i-1].k !== 'EXTRACTED' ? 'hyp' : ''}" title="${esc(p.e[i-1].r + ' · ' + p.e[i-1].f + (p.e[i-1].loc ? ' · ' + p.e[i-1].loc : ''))}">→</span> ` : '') +
+  `<span class="rec" style="display:inline" data-sel="node:${esc(m.id)}">${esc(cut(m.l, 30))}</span>`).join(''); }
+
+function drawerHome(){
+  if(step === 2) return `<h2>Repérer un trou</h2><p>Un trou relie deux sujets influents qui n'ont presque aucun lien direct : c'est là qu'un article peut naître. Les trous « déjà traités » ont été vérifiés par la veille ; partez de ceux « à examiner ».</p>` +
+    DATA.gaps.map((x, i) => `<div class="row" data-sel="gap:${i}"><span class="num">${i+1}</span><div class="two"><div>${esc(x.an)}</div><div class="s">↔ ${esc(x.bn)} · ${x.links} lien${x.links > 1 ? 's' : ''}</div></div>${gapStatus(x)}</div>`).join('');
+  if(step === 3) return `<h2>Vérifier une piste</h2><p>Les pistes d'article de la veille (matrice, section B), avec leur statut. Choisir une piste allume ses fiches sur la carte.</p>` +
+    leadIds.map(id => { const L = DATA.leads[id]; return `<div class="row" data-sel="lead:${id}"><span class="chip lead plain">${id}</span><div class="two"><div>${esc(L.t)}</div><div class="s">${esc(cut(L.st, 70))}</div></div></div>`; }).join('');
+  const main = DATA.infl.filter(d => MAIN.has(d.c)), lat = DATA.infl.filter(d => !MAIN.has(d.c) && d.size > 2);
+  return `<h2>Explorer les sujets</h2><p>${DATA.infl.length} sujets trouvés par la carte (${DATA.nodes.length} nœuds, construite le ${DATA.built}). L'influence est la part du rôle de passerelle tenue par le sujet.</p>` +
+    `<h3>Sujets principaux</h3>${main.map(topicRow).join('')}<h3>Autres sujets (${lat.length})</h3>${lat.map(topicRow).join('')}` +
+    `<h3>Groupes de fiches (${DATA.hyper.length})</h3>` + DATA.hyper.map((h, i) => [h, i]).sort((a, b) => a[0].l.localeCompare(b[0].l))
+      .map(([h, i]) => `<div class="row" data-sel="group:${i}"><span class="grow">${esc(h.l)}</span><span class="num">${h.n.length}</span></div>`).join(''); }
+
+function drawerTopic(c){ const k = comm[c], gapsHere = DATA.gaps.map((x, i) => [x, i]).filter(([x]) => x.a === c || x.b === c);
+  const concepts = k.nodes.map(id => byId[id]).filter(n => !n.r).sort((a,b) => (deg[b.id]||0) - (deg[a.id]||0)).slice(0, 8);
+  return `<span class="back" data-act="home">← Tous les sujets</span><h2>${swatch(c).replace('class="sw"', 'class="sw" style="display:inline-block;margin-right:8px;background:' + colOf(c) + '"')}${esc(k.name)}</h2>` +
+    `<div class="meta">${k.size} nœuds · influence ${fmt(k.pct)} % · ${MAIN.has(c) ? 'sujet principal' : 'sujet latent'}</div>` +
+    (view === 'topics' ? `<button class="btn" data-act="open:${c}">Voir ses nœuds</button>` : '') +
+    (k.leads.size ? `<h3>Pistes qui s'appuient sur ce sujet</h3>${[...k.leads].sort().map(leadChip).join('')}` : `<h3>Pistes</h3><p>Aucune piste ne s'appuie encore sur ce sujet.</p>`) +
+    (gapsHere.length ? `<h3>Trous qui le touchent</h3>` + gapsHere.map(([x, i]) => `<div class="row" data-sel="gap:${i}"><span class="num">${i+1}</span><span class="grow">↔ ${esc(x.a === c ? x.bn : x.an)}</span>${gapStatus(x)}</div>`).join('') : '') +
+    `<h3>Fiches (${k.recs.length})</h3>${recList(k.recs, 15)}` +
+    (concepts.length ? `<h3>Concepts principaux</h3>${concepts.map(n => `<span class="chip topic" data-sel="node:${esc(n.id)}">${esc(cut(n.l, 30))}</span>`).join('')}` : ''); }
+
+function drawerGap(i){ const x = DATA.gaps[i], d = x.done, ra = comm[x.a].recs, rb = comm[x.b].recs;
+  return `<span class="back" data-act="home">← Tous les trous</span><h2>Trou n° ${i+1}</h2>` +
+    `<div class="meta"><span style="color:${A_COL}">■</span> ${esc(x.an)}<br><span style="color:${B_COL}">■</span> ${esc(x.bn)}<br>${x.links} lien${x.links > 1 ? 's' : ''} direct${x.links > 1 ? 's' : ''} entre les deux (pistes de la veille exclues)</div>` +
+    (d ? `<div class="box done"><b>Déjà traité${d.date ? ' le ' + esc(d.date) : ''}</b> : ${esc(d.verdict)}.<br>${esc(cut(d.decision, 220))}<br>${d.leads.map(leadChip).join('')}</div>`
+       : `<div class="box"><b>À examiner</b> : ce trou n'a pas encore été vérifié par la veille. Il le sera au prochain <code>/research-watch ideas</code>.</div>`) +
+    (x.bridge ? `<h3>Sujet pont</h3>${topicChip(x.bridge.c)}<p>${x.bridge.la} liens vers A, ${x.bridge.lb} vers B.</p>` : '') +
+    ((x.gateways||[]).length ? `<h3>Fiches passerelles (en blanc sur la carte)</h3><p>Nœuds qui touchent déjà les deux sujets ; une flèche rouge est un lien deviné par graphify, à vérifier.</p>` +
+      x.gateways.map(w => `<span class="rec" data-sel="node:${esc(w.id)}">${esc(cut(w.l, 64))}</span><div class="path">${pathHtml(w.path)}</div>`).join('')
+      : (x.shortest ? `<h3>Plus court chemin de A à B</h3><div class="path">${pathHtml(x.shortest)}</div>` : '')) +
+    `<h3 style="color:${A_COL}">Fiches de A (${ra.length})</h3>${recList(ra, 8)}<h3 style="color:${B_COL}">Fiches de B (${rb.length})</h3>${recList(rb, 8)}` +
+    `<button class="btn" data-act="nextgap:${(i+1) % DATA.gaps.length}">Trou suivant ›</button>`; }
+
+function drawerLead(id){ const L = DATA.leads[id] || {t: '', st: ''}, recs = leadRecs(id), ln = leadNode(id);
+  const tc = {}; recs.forEach(n => tc[n.c] = (tc[n.c]||0) + 1);
+  return `<span class="back" data-act="home">← Toutes les pistes</span><h2><span class="chip lead plain">${id}</span> ${esc(L.t)}</h2>` +
+    `<div class="box">${esc(L.st)}</div>` +
+    `<h3>Sujets concernés</h3>${Object.entries(tc).sort((a,b) => b[1] - a[1]).slice(0, 8).map(([c, k]) => topicChip(+c) + `<span class="num">${k}</span> `).join('')}` +
+    `<h3>Fiches de la piste (${recs.length})</h3>${recList(recs, 25)}` +
+    (leadMissing(id).length ? `<p>Pas encore sur la carte (ajoutées après sa construction le ${DATA.built}) : ${leadMissing(id).join(', ')}. Elles y entreront au prochain <code>/research-watch ideas</code>.</p>` : '') +
+    `<h3>Ouvrir</h3><a href="${obsidian('notes/01_LEADS_MATRIX.md')}">Matrice des pistes dans Obsidian</a><br><a href="${obsidian('notes/03_SYNTHESIS_AND_LEADS.md')}">Synthèse et classement des pistes</a>` +
+    (ln ? `<br><span class="rec" data-sel="node:${esc(ln.id)}">Voir le nœud de la piste sur la carte</span>` : ''); }
+
+function drawerNode(id){ const n = byId[id]; if(!n) return drawerHome();
+  const nb = [...new Set(adj[id]||[])].map(m => byId[m]).filter(Boolean), recs = nb.filter(m => m.r).sort((a,b) => bRank[a.id] - bRank[b.id]);
+  const others = nb.filter(m => !m.r).sort((a,b) => (deg[b.id]||0) - (deg[a.id]||0)).slice(0, 12);
+  return `<span class="back" data-act="home">← Retour</span><h2>${n.L ? '<span style="color:' + LEAD_COL + '">●</span> ' : ''}${esc(n.l)}</h2>` +
+    `<div class="meta">${esc(n.t || 'nœud')} · ${deg[id] || 0} liens · rang de passerelle ${bRank[id]} sur ${DATA.nodes.length}</div>${topicChip(n.c)}` +
+    ((n.U||[]).length ? `<h3>Pistes qui utilisent cette fiche</h3>${n.U.map(leadChip).join('')}` : '') +
+    (n.f ? `<h3>Fichier</h3><a href="${obsidian(n.f)}">Ouvrir dans Obsidian</a> · <a href="../${esc(n.f)}" target="_blank">ouvrir le fichier</a><div class="meta" style="margin-top:4px">${esc(n.f)}</div>` : '') +
+    (recs.length ? `<h3>Fiches liées (${recs.length})</h3>${recList(recs, 20)}` : '') +
+    (others.length ? `<h3>Concepts liés</h3>${others.map(m => `<span class="chip topic" data-sel="node:${esc(m.id)}">${esc(cut(m.l, 30))}</span>`).join('')}` : ''); }
+
+function renderDrawer(){ const d = $('drawer');
+  d.innerHTML = !sel ? drawerHome() : sel.type === 'topic' ? drawerTopic(sel.id) : sel.type === 'gap' ? drawerGap(sel.id)
+    : sel.type === 'lead' ? drawerLead(sel.id) : sel.type === 'node' ? drawerNode(sel.id)
+    : `<span class="back" data-act="home">← Tous les sujets</span><h2>${esc(DATA.hyper[sel.id].l)}</h2><div class="meta">Groupe de ${DATA.hyper[sel.id].n.length} éléments</div>` + recList(DATA.hyper[sel.id].n.map(id => byId[id]).filter(Boolean), 40);
+  d.scrollTop = 0; }
+$('drawer').addEventListener('click', e => { const t = e.target.closest('[data-sel],[data-act]'); if(!t) return;
+  if(t.dataset.sel){ const [type, ...rest] = t.dataset.sel.split(':'); const id = rest.join(':'); select({type, id: type === 'node' || type === 'lead' ? id : +id}); return; }
+  const [act, arg] = t.dataset.act.split(':');
+  if(act === 'home') select(null, {noZoom: false});
+  else if(act === 'open') openTopic(+arg);
+  else if(act === 'nextgap') select({type: 'gap', id: +arg}); });
+
+/* ---------- header: steps, search, view switches, settings ---------- */
+$('steps').addEventListener('click', e => { const b = e.target.closest('.step'); if(!b) return; step = +b.dataset.step; select(null); });
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { if(view !== b.dataset.view) setView(b.dataset.view); });
+document.querySelectorAll('[data-dim]').forEach(b => b.onclick = () => { if(dim !== b.dataset.dim){ dim = b.dataset.dim; save(); build(); } });
+const q = $('q'), qres = $('qres');
+q.addEventListener('input', () => { const s = q.value.trim().toLowerCase(); if(!s){ qres.style.display = 'none'; return; }
+  const hits = [];
+  DATA.infl.forEach(d => { if(d.name.toLowerCase().includes(s)) hits.push([`topic:${d.c}`, swatch(d.c), d.name, 'sujet']); });
+  leadIds.forEach(id => { const L = DATA.leads[id]; if(id.toLowerCase().includes(s) || L.t.toLowerCase().includes(s)) hits.push([`lead:${id}`, '', `${id} — ${L.t}`, 'piste']); });
+  DATA.nodes.forEach(n => { if(hits.length < 40 && !n.L && n.l.toLowerCase().includes(s)) hits.push([`node:${n.id}`, '', n.l, n.r ? 'fiche' : 'concept']); });
+  qres.innerHTML = hits.slice(0, 14).map(h => `<div class="row" data-sel="${esc(h[0])}">${h[1]}<span class="grow">${esc(cut(h[2], 60))}</span><span class="num">${h[3]}</span></div>`).join('') || '<p style="padding:6px 8px">Aucun résultat</p>';
+  qres.style.display = 'block'; });
+qres.addEventListener('click', e => { const t = e.target.closest('[data-sel]'); if(!t) return; const [type, ...rest] = t.dataset.sel.split(':'); const id = rest.join(':');
+  qres.style.display = 'none'; q.value = ''; select({type, id: type === 'node' || type === 'lead' ? id : +id}); });
+document.addEventListener('click', e => { if(!e.target.closest('#search')) qres.style.display = 'none';
+  if(!e.target.closest('#settings') && !e.target.closest('#gear')){ $('settings').style.display = 'none'; $('gear').classList.remove('on'); } });
+$('gear').onclick = () => { const s = $('settings'), open = s.style.display !== 'block'; s.style.display = open ? 'block' : 'none'; $('gear').classList.toggle('on', open); };
+const topSel = document.querySelector('[data-s=topN]');
+topSel.innerHTML = [100, 150, 250, 500, DATA.nodes.length].map(v => `<option value="${v}">${v === DATA.nodes.length ? 'tous (' + v + ')' : v}</option>`).join('');
+document.querySelectorAll('[data-s]').forEach(c => { const k = c.dataset.s; if(c.type === 'checkbox') c.checked = !!S[k]; else c.value = String(S[k]);
+  c.onchange = () => { S[k] = c.type === 'checkbox' ? c.checked : (k === 'topN' ? +c.value : c.value); save();
+    topSet = new Set(topOrder.slice(0, S.topN).map(n => n.id));
+    if(k === 'inferred' || k === 'layout') build(); else { paint(); if(k === 'topN') zoomSel(); } }; });
+window.addEventListener('resize', () => { if(G) G.width(el.clientWidth).height(el.clientHeight); });
+
+topSet = new Set(topOrder.slice(0, S.topN).map(n => n.id));
+build(); renderDrawer(); renderSteps();
+</script></body></html>

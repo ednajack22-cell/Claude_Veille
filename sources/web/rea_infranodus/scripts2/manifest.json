@@ -1,0 +1,1443 @@
+{
+  "capture_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\capture2.json",
+  "capture_sha256": "80f53f23738e8b7b162be44492616322df437be2bb23139f5106ef9327ce0a6f",
+  "capture_kind": "browser-scenario",
+  "source_evidence_id": "ev_c066af081723e073146d02b9724b9af855a4df6cd21d7ec77ec67950a931a189",
+  "capture_completeness": {
+    "status": "incomplete",
+    "equality_eligible": false,
+    "missing_sections": [
+      "events"
+    ],
+    "truncated_sections": []
+  },
+  "output_directory": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\scripts2",
+  "analysis_input": {
+    "input_path": "D:\\Claude_Veille\\sources\\web\\rea_infranodus\\scripts2\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-2",
+        "request_sequence": 3,
+        "response_sequence": 71,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f284353a7cc4d97f6fe20a5155131bd43587a0f1c98a56eeaf52cff72910f47d",
+        "bytes": 83615,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-3",
+        "request_sequence": 4,
+        "response_sequence": 54,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/eventemitter.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/eventemitter.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "503b331992d637e019855f1b32af57f27907936293bdf9dd812bc5cc478815a8",
+        "bytes": 846,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-5",
+        "request_sequence": 6,
+        "response_sequence": 129,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/bundle-stemmer.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/bundle-stemmer.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5f2a017bf3ee73e90cd9c38b2765005265d0bae190b33a3fd2ce60af9f12efd7",
+        "bytes": 552063,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-14",
+        "request_sequence": 15,
+        "response_sequence": 101,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/bootstrap-tour-standalone.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/bootstrap-tour-standalone.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cb0da0c4203c6a3cc56904f733a38095cfa3faeea5a2eb84f7515d09ce958218",
+        "bytes": 31959,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-15",
+        "request_sequence": 16,
+        "response_sequence": 104,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/sigma.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/sigma.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4ea4e0f27f15b004ddc8edaa8f55a7aadcdf731c2d0995c30a11684af7d2b16d",
+        "bytes": 115431,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-16",
+        "request_sequence": 17,
+        "response_sequence": 75,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.parsers.json.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.parsers.json.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "21ccb89ab533f7ebcbce44ab6ff9bb4a5ac6b0d01391a9cec1019c4c25c42faf",
+        "bytes": 1531,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-17",
+        "request_sequence": 18,
+        "response_sequence": 77,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.layout.forceAtlas2.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.layout.forceAtlas2.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "caebe6199291c9010c6c7efe4a99dfd2d2229261809cde6699b76a7f0cc15677",
+        "bytes": 11573,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-18",
+        "request_sequence": 19,
+        "response_sequence": 79,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.animate.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.animate.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0fae6e4abeaaa77191c423ebc0f84151a5d716c2a816a06dc88c31caca47ae1a",
+        "bytes": 1982,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-19",
+        "request_sequence": 20,
+        "response_sequence": 85,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.dragNodes.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.dragNodes.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1ac0aa997c3cd61e4d83e6acb0867856132e8fa936f275066e81932ff3076905",
+        "bytes": 3196,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-20",
+        "request_sequence": 21,
+        "response_sequence": 106,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.renderers.customShapes.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.renderers.customShapes.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "21a283ea1411e2bb10c3678309280c6ac1a7d4e13bb551638a8e61b0361de9c5",
+        "bytes": 5477,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-21",
+        "request_sequence": 22,
+        "response_sequence": 118,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/distinct-colors.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/distinct-colors.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "34202640ee9683ff906548ef6ac18937926e4cb6b08aba71a089f5c070f79f20",
+        "bytes": 39615,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-22",
+        "request_sequence": 23,
+        "response_sequence": 115,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.plugins.filter.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.plugins.filter.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ce76c016525e0aeb95622031d8dd8ef859316874310e99ce1735649bb4c2c247",
+        "bytes": 4601,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-23",
+        "request_sequence": 24,
+        "response_sequence": 95,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.exporters.svg.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.exporters.svg.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3a35b1df3ad2afe6dfca3a46ed969d9f67c25e047df7a70e1995ea4095880954",
+        "bytes": 5880,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-24",
+        "request_sequence": 25,
+        "response_sequence": 121,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/sigma/plugins/sigma.canvas.edges.curve.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/sigma/plugins/sigma.canvas.edges.curve.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a0c30955bb1ae98c71366b78e7cea948668f6ee66a7f46a37d59e33c2aefb20d",
+        "bytes": 1960,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-25",
+        "request_sequence": 26,
+        "response_sequence": 135,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery-ui.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery-ui.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3eaa399446877cfdfc164da66018bfe1095f1ac333f68ef6633cbea99046526b",
+        "bytes": 67430,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-26",
+        "request_sequence": 27,
+        "response_sequence": 127,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/string.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/string.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3f097b6ed9d0bb7314d6544432e38738d664fc9f7e9c851bcc968475a1d2c7e4",
+        "bytes": 12384,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-27",
+        "request_sequence": 28,
+        "response_sequence": 133,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/underscore-min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/underscore-min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "296ad2761c3dc989d8f95615c233bfa63b0b319b1e2d290c499ed9c886dcd84a",
+        "bytes": 18043,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-28",
+        "request_sequence": 29,
+        "response_sequence": 137,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.textcomplete.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.textcomplete.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9e5cb60ea7fc050279cf595c3040d3abdeae71233909f2e8023cedd196a715a6",
+        "bytes": 15538,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-29",
+        "request_sequence": 30,
+        "response_sequence": 139,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.autosize.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.autosize.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "15c53497de956532663cab352cf08959dec3b4b0c217953d28eef970d5111814",
+        "bytes": 8186,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-30",
+        "request_sequence": 31,
+        "response_sequence": 141,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.mobile-events.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.mobile-events.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3f37f65c55536eaa5b1abe64bb98c1a141186d2ce3722a04de711d8392d2183b",
+        "bytes": 14274,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-31",
+        "request_sequence": 32,
+        "response_sequence": 149,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.highlight-4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.highlight-4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7843555b0c42ec3f70f57aab67ae12be13f89940007e9e9e563ca6c0fc9b94b9",
+        "bytes": 1365,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-32",
+        "request_sequence": 33,
+        "response_sequence": 151,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/nouislider.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/nouislider.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "884c82ac0fece23730b46c277c2624b4d098dd27b74e8ce66a171b82a6b298b6",
+        "bytes": 24747,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-33",
+        "request_sequence": 34,
+        "response_sequence": 153,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.taghandler.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.taghandler.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5988c90e26cdc4cccfff5feecd7045e1ae4df094d46bedd3097a6a2411023696",
+        "bytes": 29049,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-34",
+        "request_sequence": 35,
+        "response_sequence": 143,
+        "status": 200
+      },
+      "url": "https://infranodus.com/socket.io/socket.io.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/socket.io/socket.io.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6b0e1b2a58b31c81112c8312779f4543fa065c8fa004363db05e7a8d76f12673",
+        "bytes": 62783,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-35",
+        "request_sequence": 36,
+        "response_sequence": 155,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/moment.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/moment.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4b5dcd8c4de34bf3e2bbbb1499ef55172ca6a8c7124c5aaa04cc6ea48a084b8b",
+        "bytes": 34171,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-36",
+        "request_sequence": 37,
+        "response_sequence": 157,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jquery.tooltipster.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jquery.tooltipster.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "95e9e3ea5a0771d7eeead1503d41cde92d8eec6da0bfbc97fcff4e9d173c967a",
+        "bytes": 17523,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-37",
+        "request_sequence": 38,
+        "response_sequence": 184,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/cytoscape.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/cytoscape.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e85eb2c65dcb59a60a531d16e0190841ddbaeffc951900d6cbcf3431b81aa286",
+        "bytes": 333723,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-38",
+        "request_sequence": 39,
+        "response_sequence": 178,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jsnetworkx.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jsnetworkx.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "42d2da0c96a158016d5b62d75baf4ef9fdcf626aa03563ba5d5e32ee45c7a0ff",
+        "bytes": 247296,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-39",
+        "request_sequence": 40,
+        "response_sequence": 161,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/graphology.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/graphology.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "641ea047e2f414dead999769d62567ce3c6f1ddc334f1e728bd5edb19d337977",
+        "bytes": 74221,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-40",
+        "request_sequence": 41,
+        "response_sequence": 181,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/graphology-library.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/graphology-library.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c59e83c5d7f74fb30e1150082b049ce9f543075f99635cb3fb0e897b09958c61",
+        "bytes": 169858,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-41",
+        "request_sequence": 42,
+        "response_sequence": 168,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/excellentexport.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/excellentexport.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e8012a135d1cceb39b39df86f4f9fe18567313723ee7fd8a8ca2d8791aba1904",
+        "bytes": 2372,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-42",
+        "request_sequence": 43,
+        "response_sequence": 83,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jenks.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jenks.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8300bf839951d439e769cd72fe08f0d6691946edc497ba37159c1e7747834e33",
+        "bytes": 723,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-43",
+        "request_sequence": 44,
+        "response_sequence": 124,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/chart.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/chart.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "aa8374f27597b051fe4bd0ad22af7d7b9cb36078a8447b4d07db76ab2d4c4a67",
+        "bytes": 184059,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-44",
+        "request_sequence": 45,
+        "response_sequence": 175,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/jerzy.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/jerzy.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "221eb1d738804d9c03c633e6fe14353863511b6daf6c3f207a1162f851e17427",
+        "bytes": 8973,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-45",
+        "request_sequence": 46,
+        "response_sequence": 108,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/dfa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/dfa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "10648ed61c7951b4020ea453f99f61c38a92a8a11371fad3699e5a0996a8106f",
+        "bytes": 15621,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-46",
+        "request_sequence": 47,
+        "response_sequence": 237,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-V8SCV8RZT6",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-36-ab20efa9ccbdbdb2793986cef2c1322ee60fd93aefc3769af82141e81b8b1b30.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "5d4e564a46ed693518997f3ea8bdb54b4e80dc9809b91d8b211abf5be3946360",
+        "bytes": 611769,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-47",
+        "request_sequence": 48,
+        "response_sequence": 243,
+        "status": 200
+      },
+      "url": "https://infranodus.com/index.js?v=1795213605000",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-37-e15eb5b4e03065ff253cd0b9967cc35eb3dcbb70c6759edf90aec3e23ffad9e9.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "e0206da7eff89acfaf6606adaeca3ab6bcb26d182bdf80df1915118dd6b116a2",
+        "bytes": 3518964,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-48",
+        "request_sequence": 49,
+        "response_sequence": 171,
+        "status": 200
+      },
+      "url": "https://infranodus.com/javascripts/ui.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/javascripts/ui.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "04b43a0a9c492217e6f9867b43e85ca37ba60b6750da563b28943c56df20d3c4",
+        "bytes": 937,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-49",
+        "request_sequence": 187,
+        "response_sequence": 261,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NTJCSNB",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-39-906916fbe54c7ad8092676ee4a6037750282ad78bdf82dfd58d422e3c1bcdd97.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "6abcacb4af9d8cca63a2413000ca62901a70663d67f90b400410b6a92b036bc8",
+        "bytes": 552554,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-50",
+        "request_sequence": 188,
+        "response_sequence": 227,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/array.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/static/array.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "11be64d81566f3535c68ab2316078dc5a0ac491f76791179aba93692f7aa74eb",
+        "bytes": 386611,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-52",
+        "request_sequence": 190,
+        "response_sequence": 263,
+        "status": 200
+      },
+      "url": "https://static.hotjar.com/c/hotjar-956189.js?sv=6",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-41-e35e4ddb4e1653416675643a1cc704135897af97dd7138cdd5a2b507158dbd4b.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "ae42071f7903c481b3eb27054e7d462974e7326c25d6c61406034fadfb991656",
+        "bytes": 17141,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-59",
+        "request_sequence": 197,
+        "response_sequence": 222,
+        "status": 200
+      },
+      "url": "https://static.ads-twitter.com/uwt.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/c2718ed74b9ba1cd2f31a027962fc15aeb55750c1aac2b5f627cf971fd649365/uwt.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1086fa166d8726eabc6051cf089648038ecb7460282ceb8b11ce3fc4972d2d6b",
+        "bytes": 62052,
+        "media_type": "application/javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-69",
+        "request_sequence": 245,
+        "response_sequence": 275,
+        "status": 200
+      },
+      "url": "https://infranodus.com/667.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/667.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "43f0059c3311fb883dcaa9811ed529935a23b92e3b4295e5e1a6227ffc56a664",
+        "bytes": 129292,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-70",
+        "request_sequence": 246,
+        "response_sequence": 307,
+        "status": 200
+      },
+      "url": "https://infranodus.com/307.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/307.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b5f469152334fd26f69b98fa2b42cf658e16d2a7bb12b027c941e41dc5abd277",
+        "bytes": 380555,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-71",
+        "request_sequence": 247,
+        "response_sequence": 294,
+        "status": 200
+      },
+      "url": "https://infranodus.com/41.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/41.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4239e9c6f1220f633c56a12c4fa3c09869dd17e17e1543514a79d11dc7562228",
+        "bytes": 253326,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-72",
+        "request_sequence": 248,
+        "response_sequence": 279,
+        "status": 200
+      },
+      "url": "https://infranodus.com/148.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/148.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "196323f3fc2ea9052f52756dbec3f96499284db9fc80c9b7909f1c67d9faaebc",
+        "bytes": 1048,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-73",
+        "request_sequence": 249,
+        "response_sequence": 329,
+        "status": 200
+      },
+      "url": "https://infranodus.com/980.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9cf3a8c91f6b468dc068d6bdabc74c0b9623139cea2c5fe88125c351cb94bfc5/980.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cace19fafbf670040756bba2432d17fd947e280462796f17fa475a31f574bc07",
+        "bytes": 1867759,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-77",
+        "request_sequence": 281,
+        "response_sequence": 312,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/surveys.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/static/1.454.1/surveys.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6b9f77b8b618eeb8cd79c0ac73807d633d2e04c5d80f7fd0feae03f3c6baa19c",
+        "bytes": 148435,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-78",
+        "request_sequence": 282,
+        "response_sequence": 319,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/posthog-recorder.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/static/1.454.1/posthog-recorder.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2676b532336c22f0abe96a38ce164cf606316d26c258737b3e3c7a80ba3739ca",
+        "bytes": 236814,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-79",
+        "request_sequence": 283,
+        "response_sequence": 310,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/dead-clicks-autocapture.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/static/1.454.1/dead-clicks-autocapture.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ad5febbacdeb67d5d33d3f5a59e11f7eb3ff59d43be875b0bc2da3d10a9d320a",
+        "bytes": 24266,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-80",
+        "request_sequence": 284,
+        "response_sequence": 316,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/1.454.1/web-vitals-with-attribution.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/static/1.454.1/web-vitals-with-attribution.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "df8028288765a10318afacaff5a27f678394f74ce8354bab7ebbb318bc0463c8",
+        "bytes": 27027,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-81",
+        "request_sequence": 285,
+        "response_sequence": 338,
+        "status": 200
+      },
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-1072657518&cx=c&gtm=4e6bi0h2",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-52-9bd989c3aa7d72c7d1df3efe786e4b8617a291f22f112de6cb26fabc2c456208.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "a201f7e13a0ebc546fc75e34cc3ba67b2b9309fb77acf16e8cfab73136aee8f9",
+        "bytes": 496360,
+        "media_type": "application/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-82",
+        "request_sequence": 286,
+        "response_sequence": 374,
+        "status": 200
+      },
+      "url": "https://www.google-analytics.com/analytics.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/758eac82f5ed05a45e8d181700cbd90309fc2913ca60f7c960bbc3702220eaf4/analytics.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f1a61277e3f902f50ab42015d8b07218db9b7601bb0967e54a52bfdcb4fa7e81",
+        "bytes": 52310,
+        "media_type": "text/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-83",
+        "request_sequence": 287,
+        "response_sequence": 358,
+        "status": 200
+      },
+      "url": "https://www.redditstatic.com/ads/pixel.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/04160ccc630f6d73d5fc23d99acdcf644adae03c545217ba91bca87d77c6e25d/ads/pixel.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9ad0b3f97c93681c269f8b1a92a7cd99aea0d1c91cb3122b4d2b728adca00b0f",
+        "bytes": 96735,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-84",
+        "request_sequence": 288,
+        "response_sequence": 354,
+        "status": 200
+      },
+      "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/9d470368fa02a2aaeae643d001c79fea075016e42a9fe922abc362242af1a514/li.lms-analytics/insight.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "dc26ea975e277c2606a7862c5f86a856e99067f29f0ce7c6a6168d81aff57e1a",
+        "bytes": 62550,
+        "media_type": "application/javascript;charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-85",
+        "request_sequence": 289,
+        "response_sequence": 340,
+        "status": 200
+      },
+      "url": "https://cdn.mxpnl.com/libs/mixpanel-js-wrapper.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ddb53554892d579e8becd92f86e2844c1f819b2788685e37c83939bfc09ef062/libs/mixpanel-js-wrapper.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "27203fb4418395ad28363b655a6cdd06f89ad964b2fd847ea4ed650267c51e4c",
+        "bytes": 8752,
+        "media_type": "text/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-86",
+        "request_sequence": 290,
+        "response_sequence": 362,
+        "status": 200
+      },
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/a8bf90450f588e2dd2e093cebe54cceef13937aac3a771ffe20ef5c17de50b92/en_US/fbevents.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1e1d999e43ce05ab75c085c594948c2b457e9d7edf2ac5e11c5a5425d2b598ae",
+        "bytes": 433358,
+        "media_type": "application/x-javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-87",
+        "request_sequence": 291,
+        "response_sequence": 356,
+        "status": 200
+      },
+      "url": "https://public.profitwell.com/js/profitwell.js?auth=f5780883112de6722f6e14ba5ea5dc64",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-58-1611a7606135b0b15dedb337195524cc2e5ad20cfe35a0b41ee9846380789015.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "b88e2ac80695f7bdb37b9aa0ce4348b3f45e05e9b098b896d1819a35108387ff",
+        "bytes": 51238,
+        "media_type": "text/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-91",
+        "request_sequence": 321,
+        "response_sequence": 333,
+        "status": 200
+      },
+      "url": "blob:https://infranodus.com/82a91e10-b34f-4f8a-bfa7-8186c251b40c",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-59-1ccaad2d3eeafb2c7ddf7a5d49cdbd7c02fce4df709a002052ed140e4e6ad824.js",
+        "layout": "isolated",
+        "layout_reason": "Source URL scheme has no local module layout mapping.",
+        "sha256": "76315aa5568c0c5ee21030f060c3e2bc05e7f69d790d62698ee613d1b0a9e0bf",
+        "bytes": 4783,
+        "media_type": "text/javascript;charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-94",
+        "request_sequence": 336,
+        "response_sequence": 383,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/array/phc_Acy5Z9BZh1LPfoEwE8laOXb1T1CvEEte8AK9v4SSFlb/config.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ef1f054ce485e648a1fb080dbfd0463b8a9616ca6f8a86a65aec2e9fa1181cca/array/phc_Acy5Z9BZh1LPfoEwE8laOXb1T1CvEEte8AK9v4SSFlb/config.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1294bb129b97fffdd0a1c009c16245f5ef614e735a1e687d0842a17e12dfd2a1",
+        "bytes": 1252,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-95",
+        "request_sequence": 345,
+        "response_sequence": 409,
+        "status": 200
+      },
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1072657518/?random=1795470740696&cv=11&fst=1795470740696&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bi0h2v9201226952za20ozb812249721zd812249721xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~117776795~120213116~120385422~120469145~120469153~121246026~121246034~123322201~124411064&u_w=1528&u_h=800&url=https%3A%2F%2Finfranodus.com%2Fdemo%2Finfranodus_home_page%3Fbackground%3Ddark%26maxnodes%3D120%26demo%3D1%26showcategories%3D1%26showanalytics%3D1&rcb=14&frm=0&tiba=InfraNodus%20-%20infranodus_home_page%20by%20demo%20-%20Text%20Network%20Graph&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1550149854.1795470740&uaa=x86&uab=64&uafvl=Chromium%3B158.0.8127.36%7CNot.A%252FBrand%3B24.0.0.0%7CGoogle%2520Chrome%3B158.0.8127.36&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-61-bcca34bde464ef10f0e074e0cd9272985228bcaa042e2cd24a207cfa278aa53e.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "178114ccbdfa9eff679226fe50efb01523aea80f612ea6af3c00c9f3a8f04d0e",
+        "bytes": 8207,
+        "media_type": "text/javascript; charset=UTF-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-98",
+        "request_sequence": 348,
+        "response_sequence": 396,
+        "status": 200
+      },
+      "url": "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/ddb53554892d579e8becd92f86e2844c1f819b2788685e37c83939bfc09ef062/libs/mixpanel-2-latest.min.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "eb6c878abf88ed4545cdc858aaad3ec93f5c1b251fbc475eaef354582bbd2332",
+        "bytes": 128642,
+        "media_type": "text/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-103",
+        "request_sequence": 372,
+        "response_sequence": 417,
+        "status": 200
+      },
+      "url": "https://connect.facebook.net/signals/config/1312505288933523?v=2.9.441&r=c2&domain=infranodus.com&hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-63-b2340b8c078a9eef12d95f356b4ac96dbdaf54edc8b89f7c983d29c070b677c3.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "5c92ae36cbda82b5d66c13af1ffdcf8340ebf596aabce636926373bd72c6be1c",
+        "bytes": 516130,
+        "media_type": "application/x-javascript; charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-106",
+        "request_sequence": 390,
+        "response_sequence": 402,
+        "status": 200
+      },
+      "url": "blob:https://infranodus.com/eab5cb7a-b439-4a33-b231-5603d5805cfa",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-64-c0f4fc149aa206f3523ca138f3d46a1bb936f6953e260588e34bae92d639ed84.js",
+        "layout": "isolated",
+        "layout_reason": "Source URL scheme has no local module layout mapping.",
+        "sha256": "76315aa5568c0c5ee21030f060c3e2bc05e7f69d790d62698ee613d1b0a9e0bf",
+        "bytes": 4783,
+        "media_type": "text/javascript;charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-107",
+        "request_sequence": 391,
+        "response_sequence": 438,
+        "status": 200
+      },
+      "url": "https://eu-assets.i.posthog.com/static/dead-clicks-autocapture.js?v=1.372.5",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-65-c427b36d715836e714771079d4c6e3d15cd9c69c61671664676d57d969b72240.js",
+        "layout": "isolated",
+        "layout_reason": "URL query, fragment, or credentials cannot select a canonical local module.",
+        "sha256": "ad5febbacdeb67d5d33d3f5a59e11f7eb3ff59d43be875b0bc2da3d10a9d320a",
+        "bytes": 24266,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-114",
+        "request_sequence": 437,
+        "response_sequence": 462,
+        "status": 200
+      },
+      "url": "https://cdn.firstpromoter.com/fpr.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/bae85698f6ec9d35f4b5f25b494cdfee47b2276f26ba74a0b37c9005f725407d/fpr.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3a51d66999ae2e3c8d41d20ad1ae4005a485076eb4f1da0b1f723bdfd9bf8928",
+        "bytes": 5613,
+        "media_type": "application/javascript",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    },
+    {
+      "source": {
+        "kind": "scenario-response",
+        "transaction_id": "request-124",
+        "request_sequence": 493,
+        "response_sequence": 494,
+        "status": 200
+      },
+      "url": "blob:https://infranodus.com/32e7418d-1bcd-42ac-8359-c256788384cb",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-67-e47f873fc1e8dccf82bc860157969196ae989536f817ce49e58f8fc0bda132c3.js",
+        "layout": "isolated",
+        "layout_reason": "Source URL scheme has no local module layout mapping.",
+        "sha256": "76315aa5568c0c5ee21030f060c3e2bc05e7f69d790d62698ee613d1b0a9e0bf",
+        "bytes": 4783,
+        "media_type": "text/javascript;charset=utf-8",
+        "redacted": false,
+        "representation": "playwright-response-body-bytes"
+      }
+    }
+  ],
+  "limitations": [
+    "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+    "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+    "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+    "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+    "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+    "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+    "Storage values are hashed only after declared-secret redaction.",
+    "Some selected network content was unavailable; per-transaction content states retain the reason.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

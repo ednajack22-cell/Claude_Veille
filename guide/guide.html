@@ -1,0 +1,1153 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Guide d'utilisation - Claude_Veille</title><style>
+@page { size: A4; margin: 16mm 17mm 16mm 17mm; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10pt; line-height: 1.5; color: #1f2328; }
+h1 { color: #0b3d91; font-size: 30pt; text-align: center; margin: 70px 0 30px; }
+.cover .prod { text-align: center; font-weight: 700; font-size: 11pt; margin: 0 0 14px; }
+.cover .sub, .cover .date { text-align: center; color: #3b4a5f; font-size: 10.5pt; margin: 6px 0; }
+.cover ol { margin: 50px 0 0 40px; padding: 0; font-size: 9.5pt; line-height: 2.05; }
+.cover { break-after: page; }
+h2 { color: #0b3d91; font-size: 16pt; border-bottom: 2px solid #0b3d91; padding-bottom: 5px; margin: 0 0 16px; break-before: page; }
+h3 { font-size: 11pt; margin: 18px 0 6px; break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0 14px; font-size: 9pt; }
+th { background: #f0f3f7; text-align: left; font-weight: 700; }
+th, td { border: 1px solid #d5dbe3; padding: 6px 8px; vertical-align: top; }
+tr { break-inside: avoid; }
+code { font-family: Consolas, monospace; font-size: 8.8pt; background: #f0f2f5; border-radius: 3px; padding: 0 3px; }
+pre { background: #f6f8fa; border: 1px solid #d5dbe3; border-radius: 4px; padding: 8px 10px; break-inside: avoid; }
+pre code { background: none; padding: 0; }
+figure { margin: 14px 0 18px; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 190mm; border: 1px solid #c9d1db; }
+figcaption { font-style: italic; color: #5a6472; font-size: 8.5pt; margin-top: 6px; }
+blockquote { margin: 10px 0; padding: 6px 12px; border-left: 3px solid #0b3d91; background: #f5f8fc; }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0; font-size: 8.8pt; break-inside: avoid; }
+.flow span { border: 1.5px solid #0b3d91; border-radius: 6px; padding: 5px 8px; background: #f5f8fc; text-align: center; }
+.flow b { color: #0b3d91; }
+</style></head><body><div class="cover"><h1>Guide d'utilisation</h1><p class="prod">Claude_Veille</p><p class="sub">Veille scientifique et technologique : systèmes d'information × management × IA</p><p class="date">Décembre 2026 · 20 sections · 13 captures</p><ol style="list-style:none"><li>1. Ce qu'on cherche et l'objectif</li><li>2. Comment le système fonctionne, du début à la fin</li><li>3. Démarrage rapide</li><li>4. Le cycle de veille</li><li>5. Les flux RSS de 21h</li><li>6. Fichiers, identifiants et grille de tri</li><li>7. La carte d'idées : l'écran</li><li>8. Étape 1 : explorer les sujets</li><li>9. Étape 2 : repérer un trou</li><li>10. Étape 3 : vérifier une piste</li><li>11. Vue nœuds, 3D, fiches et groupes</li><li>12. Réglages et carte Graphify d'origine</li><li>13. Interroger le graphe sans token</li><li>14. Réutiliser la matière : watch-library</li><li>15. De la veille à l'article publié : le processus de A à Z</li><li>16. Suivi des skills d'agents et versions</li><li>17. Tokens, coûts et règles</li><li>18. Problèmes fréquents et reprise après une pause</li><li>19. Index des commandes de A à Z</li><li>20. Contrôle du guide</li></ol></div><h2>1. Ce qu'on cherche et l'objectif</h2>
+<p><strong>L'objectif</strong> : trouver des <strong>idées d'articles scientifiques nouvelles et publiables</strong>, visant les revues Q1 en systèmes d'information et en management. Une bonne piste naît souvent d'un <strong>lien que personne n'a encore fait</strong> entre trois choses : une nouveauté technologique, un changement dans les organisations et une théorie.</p>
+<p>La veille se lit sur deux axes, que le protocole (<code>notes/00_WATCH_PLAN.md</code>) distingue.</p>
+<p><strong>Les trois volets : le type d'information collectée</strong></p>
+<table>
+<thead>
+<tr>
+<th>Volet</th>
+<th>On y cherche</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Technologie</strong></td>
+<td>Les nouvelles capacités de l'IA : outils, versions, évaluations, limites, robotique, skills d'agents</td>
+</tr>
+<tr>
+<td><strong>Organisations</strong></td>
+<td>Les usages réels : adoption, travail, compétences, décisions, gouvernance, stratégie</td>
+</tr>
+<tr>
+<td><strong>Science</strong></td>
+<td>Les articles publiés : études empiriques, théories, résultats contradictoires</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Les trois disciplines : les communautés de recherche couvertes par le volet Science</strong></p>
+<table>
+<thead>
+<tr>
+<th>Discipline</th>
+<th>Exemples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Systèmes d'information</strong></td>
+<td>MISQ, ISR, JMIS, EJIS…</td>
+</tr>
+<tr>
+<td><strong>Management</strong> (toutes les sciences de gestion)</td>
+<td>Organisation, stratégie, RH, entrepreneuriat, finance, comptabilité, marketing, opérations</td>
+</tr>
+<tr>
+<td><strong>IA</strong></td>
+<td>Informatique, interaction humain–machine</td>
+</tr>
+</tbody>
+</table>
+<p>Le titre « SI × management × IA » nomme les <strong>disciplines</strong>. Dire « technologie, management et IA » est une autre lecture du même périmètre :</p>
+<ul>
+<li>la technologie est un <strong>volet</strong> : ce qui se passe côté outils ;</li>
+<li>le management est à la fois une <strong>discipline</strong> et, côté pratique, le volet <strong>organisations</strong> ;</li>
+<li>l'IA est le <strong>sujet commun</strong> à tout le reste.</li>
+</ul>
+<p>Concrètement, on suit les nouveautés technologiques de l'IA, ce que les organisations en font vraiment, et ce qu'en disent les chercheurs en SI et en management.</p>
+<p><strong>Ce que fait la veille, en quatre verbes</strong></p>
+<ol>
+<li><strong>Repérer</strong> les nouveautés technologiques et les changements dans les organisations.</li>
+<li><strong>Vérifier</strong> ce que la littérature en dit déjà.</li>
+<li><strong>Trouver les trous</strong> entre les deux, avec la carte d'idées.</li>
+<li><strong>Proposer des questions précises et faisables</strong> par un chercheur seul : les pistes LEAD, classées dans la synthèse.</li>
+</ol>
+<p>La veille explore large : elle n'est limitée ni au Maroc, ni à l'enseignement supérieur, ni à la thèse, ni aux seuls agents IA. Le chemin complet, de la veille à l'article publié, est décrit en section 15.</p>
+<h2>2. Comment le système fonctionne, du début à la fin</h2>
+<p><strong>En une phrase</strong> : chaque soir, un script récupère les nouveautés ; quand vous le décidez, Claude les trie, cherche ce que la littérature en dit, dessine la carte des liens entre sujets, puis classe et approfondit les meilleures pistes ; vous choisissez une piste, et Claude vous aide à passer à l'article.</p>
+<p><strong>L'explication animée</strong> : ouvrez <code>guide/systeme_anime.html</code> (double-clic, sans connexion Internet). Sept parcours au choix (vue d'ensemble, chaque soir, collect, ideas, synthesize, de la piste à l'article, reprise après une pause). Lecture et pause (Espace), étape précédente et suivante (flèches), vitesse, enchaînement automatique, « tout afficher » ; un clic sur une boîte dit ce qu'elle est, où elle se trouve et comment l'utiliser.</p>
+<figure><img src="captures/c13_animation.png"><figcaption>Capture 1 : l'explication animée. 1 le choix du parcours, 2 recommencer, précédent, lecture, suivant, 3 la vitesse, 4 le schéma : les points colorés circulent entre les boîtes de l'étape, 5 l'explication de l'étape et l'état de la veille, 6 la barre des étapes (un clic pour y aller).</figcaption></figure>
+<h3>2.1 Les acteurs</h3>
+<table>
+<thead>
+<tr>
+<th>Acteur</th>
+<th>Ce qu'il fait</th>
+<th>Coût</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vous</strong></td>
+<td>Lancez les commandes, lisez la synthèse, choisissez la piste, lisez les textes intégraux, signez l'article</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>La tâche Windows de 21h</strong></td>
+<td>Lance <code>tools/run_feeds.bat</code> → <code>fetch_feeds.py</code> : 85 flux lus, nouveautés écrites dans un digest</td>
+<td>0 token</td>
+</tr>
+<tr>
+<td><strong>Les scripts Python</strong> (<code>tools/</code>)</td>
+<td>Flux, suivi des skills (chaque semaine), carte 3D et trous, versions après chaque réponse</td>
+<td>0 token</td>
+</tr>
+<tr>
+<td><strong>Claude Code</strong> (la session)</td>
+<td>Applique le protocole avec les skills <code>/research-watch</code> et <code>/watch-library</code> ; seul à écrire dans les notes</td>
+<td>Tokens</td>
+</tr>
+<tr>
+<td><strong>Les sous-agents de Claude</strong></td>
+<td>Lisent les pages, PDF et longues listes de résultats, et renvoient un résumé court ; n'écrivent rien</td>
+<td>Tokens</td>
+</tr>
+<tr>
+<td><strong>Les sources externes</strong></td>
+<td>OpenAlex (tendances, citations), Crossref et DataCite (DOI), Consensus (forfait Pro), web et arXiv</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Les fichiers</strong></td>
+<td>La mémoire de la veille : chaque session repart d'eux, jamais de la conversation</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>2.2 Le parcours complet</h3>
+<div class="flow"><span>Flux RSS<br>21h, 0 token</span><b>→</b><span><b>collect</b><br>3 lots au plus</span><b>→</b><span><b>ideas</b><br>carte et trous</span><b>→</b><span><b>synthesize</b><br>pistes classées</span><b>→</b><span><b>Vous</b><br>choisissez</span><b>→</b><span><b>watch-library</b><br>vers l'article</span></div>
+
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Qui la lance</th>
+<th>Ce qu'elle lit</th>
+<th>Ce qu'elle écrit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flux du soir</td>
+<td>Tâche Windows</td>
+<td><code>tools/feeds.txt</code></td>
+<td><code>sources/feeds/AAAA-MM-JJ.md</code>, <code>tools/feeds_runs.log</code></td>
+</tr>
+<tr>
+<td>Suivi des skills</td>
+<td>Script, chaque semaine</td>
+<td>GitHub, Google News, OpenAlex</td>
+<td><code>sources/trends/SKILLS_TRACKER.md</code></td>
+</tr>
+<tr>
+<td><code>/research-watch collect</code></td>
+<td>Vous</td>
+<td>État, digests en attente, suivi des skills, sources externes</td>
+<td>Fiches <code>SIG</code> et <code>ART</code>, matrice des pistes, journal <code>QRY</code>, état ; digests rangés dans <code>screened/</code></td>
+</tr>
+<tr>
+<td><code>/research-watch ideas</code></td>
+<td>Vous</td>
+<td>Fiches SIG, ART, matrice</td>
+<td>Graphe <code>graphify-out/</code>, carte <code>graph3d.html</code>, <code>notes/05_IDEA_MAP.md</code>, nouvelles pistes</td>
+</tr>
+<tr>
+<td><code>/research-watch synthesize</code></td>
+<td>Vous (nouvelle session)</td>
+<td>Pistes, carte d'idées, voisinage de citations, contre-preuves</td>
+<td><code>notes/03_SYNTHESIS_AND_LEADS.md</code>, <code>sources/leads/LEAD-nnn.bib</code>, nouvelles fiches ART</td>
+</tr>
+<tr>
+<td>Choix d'une piste</td>
+<td><strong>Vous</strong></td>
+<td>Synthèse sections 3 et 4, carte 3D</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>/watch-library export</code> puis <code>review</code></td>
+<td>Vous</td>
+<td>Fiches de la piste, BibTeX, journal</td>
+<td>Dossier d'écriture, brouillon de revue de littérature</td>
+</tr>
+<tr>
+<td>Versions</td>
+<td>Automatique, après chaque réponse</td>
+<td>Tout le dossier</td>
+<td><code>.versions/</code></td>
+</tr>
+</tbody>
+</table>
+<h3>2.3 Où en est la veille (4 décembre 2026)</h3>
+<ul>
+<li><strong>Cycle 2 terminé</strong> : trois lots de collecte, la mise à jour de la carte d'idées et la synthèse.</li>
+<li><strong>Le corpus</strong> : 87 signaux, 403 articles, 186 requêtes, 21 pistes dont 15 actives ; la carte compte 1 568 nœuds et 119 sujets.</li>
+<li><strong>Pistes approfondies au cycle 2</strong> : LEAD-020 (les skills d'agents, savoir codifié), LEAD-016 (les traces que les agents produisent sur eux-mêmes), LEAD-018 (l'IA comme justification des suppressions d'emplois : régulateurs et investisseurs), LEAD-017 (le contrôle entre organisations).</li>
+<li><strong>La prochaine étape est la vôtre</strong> : choisir une piste (synthèse, sections 3 et 4), puis <code>/watch-library export LEAD-nnn</code>. Sinon, lancer le cycle 3 avec <code>/research-watch collect</code>.</li>
+</ul>
+<h3>2.4 L'écran de l'application</h3>
+<p>Claude_Veille repère les nouveautés technologiques, organisationnelles et scientifiques sur <strong>les systèmes d'information, le management et l'IA</strong>, mesure les tendances, puis transforme les liens entre ces trois mondes en <strong>idées d'articles</strong> publiables. Tout se passe dans le dossier <code>D:\Claude_Veille</code>, sur votre ordinateur.</p>
+<p><strong>Ouvrir l'application</strong> : lancez <strong>Claude Code</strong> (application de bureau, onglet Code) sur le dossier <code>D:\Claude_Veille</code>. Les commandes <code>/…</code> se tapent dans la conversation ; les commandes <code>python …</code> et <code>graphify …</code> dans un terminal ouvert dans le même dossier (elles ne consomment aucun token).</p>
+<p>L'application a cinq parties :</p>
+<table>
+<thead>
+<tr>
+<th>Partie</th>
+<th>Où</th>
+<th>À quoi elle sert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code</td>
+<td>Application de bureau, dossier <code>D:\Claude_Veille</code></td>
+<td>Lancer la veille (<code>/research-watch</code>) et réutiliser la matière (<code>/watch-library</code>)</td>
+</tr>
+<tr>
+<td>Flux RSS</td>
+<td>Tâche Windows de 21h, <code>tools/fetch_feeds.py</code></td>
+<td>Récupérer chaque soir les nouveautés de 85 flux, sans IA, 0 token</td>
+</tr>
+<tr>
+<td>Les notes</td>
+<td>Dossier <code>notes/</code> (fichiers Markdown)</td>
+<td>Les résultats : signaux, articles, pistes, journal, synthèse</td>
+</tr>
+<tr>
+<td>Carte d'idées</td>
+<td><code>graphify-out\graph3d.html</code> (double-clic)</td>
+<td>Voir les sujets, les trous et les pistes ; trouver un lien nouveau</td>
+</tr>
+<tr>
+<td>Obsidian</td>
+<td>Coffre <code>D:\Claude_Veille</code></td>
+<td>Lire les notes et suivre les liens <code>[[ART-nnn]]</code>, <code>[[LEAD-nnn]]</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Astuce</strong> : le fichier à lire en premier est <code>notes/03_SYNTHESIS_AND_LEADS.md</code> : ce sont les idées d'articles retenues, classées. Il est tenu à jour automatiquement.</p>
+<figure><img src="captures/c01_ecran.png"><figcaption>Capture 2 : 1 les trois étapes, 2 vue sujets / vue nœuds, 3 2D / 3D, 4 la carte, 5 le panneau de droite, 6 la recherche, 7 les réglages, 8 la légende.</figcaption></figure>
+<h2>3. Démarrage rapide</h2>
+<p><strong>Lire les idées d'articles</strong> (aucune commande) :</p>
+<ol>
+<li>Ouvrez <code>notes/03_SYNTHESIS_AND_LEADS.md</code> dans Obsidian.</li>
+<li>Section 3 : le classement des pistes, critère par critère.</li>
+<li>Section 4 : les pistes approfondies (question, mécanisme, données, risques).</li>
+<li>Section 7 : les ajouts datés depuis la dernière synthèse.</li>
+</ol>
+<p><strong>Lancer un cycle de veille</strong> (trois commandes, une session par commande) :</p>
+<ol>
+<li>Ouvrez Claude Code dans <code>D:\Claude_Veille</code>.</li>
+<li>Tapez <code>/research-watch collect</code> (effort <em>medium</em>). Claude trie les flux en attente et cherche les publications.</li>
+<li>Tapez <code>/research-watch ideas</code> (effort <em>high</em>). Claude reconstruit la carte d'idées et propose de nouvelles pistes.</li>
+<li>Ouvrez une <strong>nouvelle session</strong>, puis tapez <code>/research-watch synthesize</code> (effort <em>high</em>). Claude approfondit 3 à 5 pistes.</li>
+<li>Lisez la synthèse mise à jour.</li>
+</ol>
+<p><strong>Ouvrir la carte d'idées</strong> : double-cliquez sur <code>graphify-out\graph3d.html</code>. Elle marche sans connexion Internet.</p>
+<p><strong>Astuce</strong> : en cas de doute, <code>/research-watch status</code> dit où en est la veille et quelle est la prochaine étape. Cette commande ne modifie rien.</p>
+<h2>4. Le cycle de veille</h2>
+<div class="flow"><span>Flux RSS<br>chaque soir</span><b>→</b><span><b>1. collect</b><br>effort medium</span><b>→</b><span><b>2. ideas</b><br>effort high</span><b>→</b><span><b>3. synthesize</b><br>nouvelle session</span><b>→</b><span>3 à 5 pistes<br>approfondies</span></div>
+
+<h3>Phase 1 : <code>/research-watch collect</code></h3>
+<ol>
+<li>Lance le script RSS pour récupérer les dernières nouveautés.</li>
+<li>Trie tous les digests en attente, du plus ancien au plus récent : fusionne les doublons, note chaque élément de 0 à 10 (grille, section 6), garde ceux à 7 ou plus (environ 10 au plus par volet), range les digests traités dans <code>sources/feeds/screened/</code>.</li>
+<li>Fait des recherches ciblées (OpenAlex, Crossref, Consensus, web) avec un budget de 24 requêtes et 60 références par lot, puis s'arrête et demande avant un autre lot.</li>
+<li>Mesure les tendances (nombre de publications par an sur un concept).</li>
+<li>Enregistre les signaux (<code>SIG</code>), les articles (<code>ART</code>), les pistes provisoires (<code>LEAD</code>) et chaque requête (<code>QRY</code>).</li>
+</ol>
+<h3>Carte d'idées : <code>/research-watch ideas</code></h3>
+<ol>
+<li>Construit ou met à jour le graphe Graphify à partir des fiches SIG et ART.</li>
+<li>Lit les communautés de concepts, les connexions surprenantes et les <strong>trous</strong> (deux sujets influents presque sans lien).</li>
+<li>Vérifie chaque idée par 2 ou 3 recherches, écrit <code>notes/05_IDEA_MAP.md</code> et ajoute les nouvelles pistes.</li>
+<li>Régénère la carte <code>graph3d.html</code> (<code>python tools/viz/make_graph3d.py</code>).</li>
+</ol>
+<h3>Phase 2 : <code>/research-watch synthesize</code></h3>
+<ol>
+<li>Réévalue toutes les pistes, fusionne les reformulations, puis choisit les 3 à 5 plus prometteuses (cycle 2 : 4 pistes, 3 fusions).</li>
+<li>Explore leur voisinage de citations (qui cite les articles clés, ce qu'ils citent).</li>
+<li>Cherche les contre-preuves (au moins une recherche Consensus par piste), l'apport théorique et la faisabilité.</li>
+<li>Écrit <code>notes/03_SYNTHESIS_AND_LEADS.md</code> et un fichier <code>sources/leads/LEAD-nnn.bib</code> par piste, puis marque le cycle « complete » dans <code>notes/04_WATCH_STATE.md</code>.</li>
+<li>La suite est la vôtre : choisir une piste, puis <code>/watch-library export LEAD-nnn</code> (section 15).</li>
+</ol>
+<p><strong>Astuce</strong> : une phase = une session. Si la conversation devient longue, tapez <code>/compact</code>, ou ouvrez une nouvelle session et retapez la même commande : la veille reprend depuis les fichiers.</p>
+<h2>5. Les flux RSS de 21h</h2>
+<p>Chaque soir à 21h, la tâche Windows <code>Claude_Veille_RSS</code> lance <code>tools/run_feeds.bat</code>, qui télécharge les 85 flux et écrit les nouveautés dans <code>sources/feeds/AAAA-MM-JJ.md</code>. Aucune IA n'est utilisée. Si le PC est éteint à 21h, la tâche se lance au démarrage suivant.</p>
+<p><strong>Vérifier que ça a tourné</strong> : ouvrez <code>tools/feeds_runs.log</code>, une ligne par lancement.</p>
+<table>
+<thead>
+<tr>
+<th>Ligne du journal</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OK</code></td>
+<td>Tout va bien</td>
+</tr>
+<tr>
+<td><code>OK, 2 feed(s) in error</code></td>
+<td>Digest créé, mais 2 flux n'ont pas répondu (noms sur la ligne) ; souvent passager</td>
+</tr>
+<tr>
+<td><code>PERSISTENT: …</code></td>
+<td>Un flux en erreur 3 relevés de suite : vérifier son adresse dans <code>tools/feeds.txt</code></td>
+</tr>
+<tr>
+<td><code>FAILED</code></td>
+<td>Le script a planté ; détail dans <code>tools/feeds_last_run.txt</code></td>
+</tr>
+<tr>
+<td>Pas de ligne ce jour-là</td>
+<td>La tâche ne s'est pas lancée</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Lancer à la main</strong> :</p>
+<table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python tools/fetch_feeds.py</code></td>
+<td>Nouveautés des 30 derniers jours</td>
+</tr>
+<tr>
+<td><code>python tools/fetch_feeds.py --days 7</code></td>
+<td>Nouveautés des 7 derniers jours</td>
+</tr>
+<tr>
+<td><code>python tools/fetch_feeds.py --max-per-feed 10</code></td>
+<td>Au plus 10 éléments par flux</td>
+</tr>
+<tr>
+<td><code>python tools/fetch_feeds.py --dry-run</code></td>
+<td>Test : affiche le résultat sans rien enregistrer</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ajouter un flux</strong> : une ligne dans <code>tools/feeds.txt</code>, au format <code>volet | nom | url | mots-clés</code>. Les mots-clés sont cherchés en début de mot (« work » trouve « workers ») ; ceux de 3 lettres ou moins doivent être des mots entiers.</p>
+<p>À savoir :</p>
+<ul>
+<li>Un élément n'apparaît qu'une fois, même si vous lancez le script plusieurs fois (mémoire dans <code>tools/.feeds_state.json</code>, à ne pas toucher).</li>
+<li>Plusieurs lancements le même jour donnent <code>AAAA-MM-JJ.md</code>, <code>AAAA-MM-JJ-2.md</code>… Rien n'est écrasé.</li>
+<li>Lancer le script ne lance pas la veille : les digests attendent le prochain <code>collect</code>.</li>
+<li>Un post Hacker News ou Reddit n'est jamais une preuve : il mène à la source primaire.</li>
+</ul>
+<h2>6. Fichiers, identifiants et grille de tri</h2>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>notes/00_WATCH_PLAN.md</code></td>
+<td>Le protocole ; il prime sur tout le reste</td>
+</tr>
+<tr>
+<td><code>notes/01_LEADS_MATRIX.md</code></td>
+<td>Signaux (SIG), pistes (LEAD), vérifications</td>
+</tr>
+<tr>
+<td><code>notes/01_PUBLICATIONS_MATRIX.md</code></td>
+<td>Une ligne par article scientifique (ART)</td>
+</tr>
+<tr>
+<td><code>notes/02_SEARCH_LOG.md</code></td>
+<td>Chaque requête (QRY), tendances, bilan par cycle</td>
+</tr>
+<tr>
+<td><code>notes/03_SYNTHESIS_AND_LEADS.md</code></td>
+<td><strong>Les idées retenues</strong> : classement, pistes approfondies, ajouts datés</td>
+</tr>
+<tr>
+<td><code>notes/04_WATCH_STATE.md</code></td>
+<td>Où en est la veille ; ligne <strong>Next action</strong></td>
+</tr>
+<tr>
+<td><code>notes/05_IDEA_MAP.md</code></td>
+<td>Carte d'idées : candidats issus du graphe, trous vérifiés (sections 10 et 11)</td>
+</tr>
+<tr>
+<td><code>notes/papers/ART-nnn.md</code></td>
+<td>Une fiche par article</td>
+</tr>
+<tr>
+<td><code>sources/web/SIG-nnn.md</code></td>
+<td>Une fiche par signal</td>
+</tr>
+<tr>
+<td><code>sources/leads/LEAD-nnn.bib</code></td>
+<td>Références vérifiées d'une piste</td>
+</tr>
+<tr>
+<td><code>library/</code></td>
+<td>Productions de <code>/watch-library</code> (rapports, brouillons de revue)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Identifiant</th>
+<th>Ce que c'est</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SIG-nnn</code></td>
+<td><strong>Signal</strong> : une nouveauté technologique ou organisationnelle</td>
+</tr>
+<tr>
+<td><code>ART-nnn</code></td>
+<td><strong>Article</strong> scientifique dont le DOI a été vérifié</td>
+</tr>
+<tr>
+<td><code>LEAD-nnn</code></td>
+<td><strong>Piste d'article</strong></td>
+</tr>
+<tr>
+<td><code>QRY-nnn</code></td>
+<td><strong>Requête</strong> effectuée (traçabilité)</td>
+</tr>
+</tbody>
+</table>
+<div class="flow"><span>QRY<br>requête</span><b>→ trouve →</b><span>SIG / ART</span><b>→ inspire, appuie ou contredit →</b><span>LEAD<br>piste</span><b>→</b><span>.bib<br>Zotero, Research Rabbit</span></div>
+
+<p><strong>La grille de tri (0 à 10)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Technologie</th>
+<th>Organisations</th>
+<th>Science</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9-10</td>
+<td>Capacité qui change le travail, évaluée de façon indépendante</td>
+<td>Usage documenté à grande échelle, régulation contraignante</td>
+<td>Revue Q1, théorie nouvelle, en plein dans un axe</td>
+</tr>
+<tr>
+<td>7-8</td>
+<td>Version notable, projet open source adopté</td>
+<td>Enquête ou cas avec méthode décrite</td>
+<td>Bonne revue ou prépublication utile</td>
+</tr>
+<tr>
+<td>5-6</td>
+<td>Amélioration mineure, démo sans évaluation</td>
+<td>Cas d'éditeur, chiffres auto-déclarés</td>
+<td>Sujet voisin</td>
+</tr>
+<tr>
+<td>0-4</td>
+<td>Correctif, rumeur, marketing</td>
+<td>Communiqué, article générique</td>
+<td>Hors sujet</td>
+</tr>
+</tbody>
+</table>
+<p>7 ou plus : candidat vérifié ; 5 à 6 : listé seulement ; moins de 5 : écarté.</p>
+<p><strong>Niveaux de preuve d'un signal</strong>, du plus faible au plus fort : annonce, démonstration, évaluation indépendante, usage documenté. Une annonce d'éditeur prouve ce que l'éditeur affirme, pas un bénéfice pour l'organisation. Dans les matrices : <strong>NR</strong> = non rapporté, <strong>NE</strong> = non évaluable, <strong>NA</strong> = non applicable.</p>
+<p><strong>Les six axes</strong> : décision et collaboration humain–IA ; autonomie, agents et coordination des processus ; gouvernance, contrôle, confiance et responsabilité ; travail, compétences et apprentissage ; stratégie, innovation et création de valeur ; adoption, intégration et transformation des SI.</p>
+<h2>7. La carte d'idées : l'écran</h2>
+<p>La carte transforme les fiches (SIG, ART, LEAD) en réseau de concepts. Elle sert à repérer un <strong>lien que personne n'a encore fait</strong> entre une nouveauté technologique, un changement dans les organisations et une théorie.</p>
+<p><strong>Ouvrir</strong> : double-clic sur <code>graphify-out\graph3d.html</code>. Après chaque <code>/research-watch ideas</code>, la carte est régénérée (sinon : <code>python tools/viz/make_graph3d.py</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Où</th>
+<th>À quoi elle sert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les trois étapes</td>
+<td>En haut au centre</td>
+<td><strong>1 Explorer les sujets → 2 Repérer un trou → 3 Vérifier une piste</strong> : le chemin vers un article</td>
+</tr>
+<tr>
+<td>Vues</td>
+<td>En haut à gauche</td>
+<td><strong>Vue sujets</strong> (une bulle par sujet) ou <strong>Vue nœuds</strong> (fiches et concepts) ; <strong>2D</strong> ou <strong>3D</strong></td>
+</tr>
+<tr>
+<td>La carte</td>
+<td>Au centre</td>
+<td>Clic = choisir ; double-clic sur un sujet = voir ses nœuds ; clic dans le vide = tout réafficher</td>
+</tr>
+<tr>
+<td>Le panneau</td>
+<td>À droite</td>
+<td>La liste de l'étape en cours, ou le détail de ce qui est choisi ; tout y est cliquable</td>
+</tr>
+<tr>
+<td>Recherche</td>
+<td>En haut à droite</td>
+<td>Un sujet, une fiche (<code>ART-165</code>) ou une piste (<code>LEAD-004</code>)</td>
+</tr>
+<tr>
+<td>Réglages</td>
+<td>En haut à droite</td>
+<td>Noms, nombre de nœuds, liens devinés, triangles bleus, taille, couleur, disposition</td>
+</tr>
+</tbody>
+</table>
+<p>Une seule sélection pilote tout : choisir un élément dans la liste, sur la carte ou par la recherche allume la carte, éteint le reste et remplit le panneau.</p>
+<p><strong>Vue sujets</strong> (à l'ouverture) : une bulle par sujet (communauté de nœuds très liés, 119 en décembre 2026). Taille = <strong>influence</strong> (part du rôle de passerelle tenue par le sujet). Trait = liens entre sujets. <strong>Pointillé orange = un trou.</strong></p>
+<h2>8. Étape 1 : explorer les sujets</h2>
+<p>Le panneau liste les 4 sujets principaux, puis les autres, avec leur influence. Plus bas : les <strong>groupes de fiches</strong> (section 11).</p>
+<p>Cliquez un sujet dans la liste ou sur la carte. Le panneau montre :</p>
+<figure><img src="captures/c02_sujet.png"><figcaption>Capture 3 : le détail d'un sujet. 1 retour à la liste, 2 voir ses nœuds (vue nœuds), 3 les pistes qui s'appuient sur ce sujet, 4 les trous qui le touchent ; plus bas, ses fiches et ses concepts principaux.</figcaption></figure>
+<p><strong>Astuce</strong> : un sujet qui porte déjà beaucoup de pistes est bien couvert ; un sujet influent avec peu de pistes est une zone à creuser.</p>
+<h2>9. Étape 2 : repérer un trou</h2>
+<p>Un <strong>trou</strong> = deux sujets influents presque sans lien direct (les pistes de la veille ne comptent pas). C'est là qu'une question d'article peut naître.</p>
+<figure><img src="captures/c03_trous.png"><figcaption>Capture 4 : l'étape 2. 1 l'étape « Repérer un trou » et le nombre de trous, 2 un trou : les deux sujets, le nombre de liens et son statut.</figcaption></figure>
+<p>Chaque trou porte un statut :</p>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>déjà traité</strong></td>
+<td>Vérifié par la veille (<code>notes/05_IDEA_MAP.md</code>, sections 10 et 11) ; le panneau dit quand, le verdict et la piste qui l'a repris</td>
+</tr>
+<tr>
+<td><strong>à examiner</strong></td>
+<td>Nouveau, à vérifier au prochain <code>/research-watch ideas</code></td>
+</tr>
+</tbody>
+</table>
+<p>Cliquez un trou. Sur la carte : le sujet A en orange, le sujet B en bleu, le <strong>sujet pont</strong> en blanc.</p>
+<figure><img src="captures/c04_trou.png"><figcaption>Capture 5 : un trou choisi. 1 le numéro du trou, les deux sujets et le verdict de la veille, 2 le sujet pont, 3 les fiches passerelles avec leur chemin A → passerelle → B, 4 les fiches du sujet A (puis celles de B).</figcaption></figure>
+<p>Les <strong>fiches passerelles</strong> touchent déjà les deux sujets : ce sont les lectures qui permettent de construire le pont. Une flèche rouge dans un chemin est un lien deviné, à vérifier. Le bouton <strong>Trou suivant</strong> passe au trou d'après.</p>
+<p><strong>Attention</strong> : un trou dans la carte ne prouve pas un vide dans la littérature. Il peut venir de ce que la veille n'a pas encore collecté. Chaque question se vérifie par des recherches avant de devenir une piste.</p>
+<h2>10. Étape 3 : vérifier une piste</h2>
+<p>La liste montre les 21 pistes de la matrice (<code>notes/01_LEADS_MATRIX.md</code>, section B) avec leur statut.</p>
+<figure><img src="captures/c05_pistes.png"><figcaption>Capture 6 : les 21 pistes. 1 l'étape « Vérifier une piste », 2 une piste : identifiant, titre et statut.</figcaption></figure>
+<p>Cliquez une piste. Ses fiches s'allument sur la carte et le panneau donne :</p>
+<figure><img src="captures/c06_piste.png"><figcaption>Capture 7 : une piste choisie (LEAD-004). 1 titre et statut complet, 2 les sujets concernés, 3 les fiches de la piste ; tout en bas, les liens vers la matrice et la synthèse dans Obsidian.</figcaption></figure>
+<p>Les fiches ajoutées après la dernière construction de la carte sont signalées « pas encore sur la carte ».</p>
+<h2>11. Vue nœuds, 3D, fiches et groupes</h2>
+<p><strong>Vue nœuds</strong> : chaque point est une fiche (SIG, ART, LEAD), un concept ou un résultat tiré d'une fiche.</p>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Couleur</td>
+<td>Le sujet du nœud ; <strong>or = piste LEAD</strong></td>
+</tr>
+<tr>
+<td>Taille</td>
+<td>Nombre de liens (ou rôle de passerelle, dans Réglages)</td>
+</tr>
+<tr>
+<td>Trait gris</td>
+<td>Lien écrit dans les fichiers</td>
+</tr>
+<tr>
+<td><strong>Trait rouge</strong></td>
+<td>Lien deviné (INFERRED ou AMBIGUOUS) : une hypothèse, jamais une preuve</td>
+</tr>
+<tr>
+<td>Surface bleue</td>
+<td>Un groupe de fiches (voir plus bas)</td>
+</tr>
+</tbody>
+</table>
+<p>Par défaut, seuls les 150 nœuds les plus reliés sont affichés (Réglages : 100 à tous) ; les nœuds de la sélection, les pistes et les membres des groupes restent toujours visibles.</p>
+<figure><img src="captures/c07_noeuds2d.png"><figcaption>Capture 8 : la vue nœuds en 2D. 1 le bouton Vue nœuds, 2 la légende, 3 le panneau de l'étape en cours.</figcaption></figure>
+<p><strong>3D</strong> : cliquez <strong>3D</strong>. Glissez pour tourner, molette pour zoomer, clic droit pour déplacer.</p>
+<figure><img src="captures/c08_noeuds3d.png"><figcaption>Capture 9 : la vue nœuds en 3D. 1 le bouton 3D, 2 la carte en 3D (glisser pour tourner).</figcaption></figure>
+<p><strong>Une fiche</strong> : cliquez un nœud, ou tapez son identifiant dans la recherche. Le panneau donne le titre, le type, le sujet, les <strong>pistes qui utilisent cette fiche</strong>, le lien <strong>Ouvrir dans Obsidian</strong>, le chemin du fichier, les fiches et concepts liés.</p>
+<figure><img src="captures/c09_fiche.png"><figcaption>Capture 10 : une fiche trouvée par la recherche. 1 la recherche (ART-165), 2 la fiche : type, nombre de liens, rang de passerelle, 3 les pistes qui l'utilisent, 4 le fichier (Ouvrir dans Obsidian), 5 les fiches liées, 6 les concepts liés.</figcaption></figure>
+<p><strong>Groupes de fiches (triangles bleus)</strong> : 3 à 8 nœuds que les sous-agents ont réunis parce qu'ils défendent ensemble une même idée, sans forcément se citer (33 groupes). Choisissez-en un dans l'étape 1, liste « Groupes de fiches » : il s'affiche en bleu franc avec ses fiches dans le panneau. Utile pour ébaucher une section de revue de littérature ou voir les preuves d'une piste.</p>
+<figure><img src="captures/c11_groupes.png"><figcaption>Capture 11 : un groupe de fiches choisi. 1 le nom du groupe, 2 ses fiches (un clic ouvre la fiche).</figcaption></figure>
+<h2>12. Réglages et carte Graphify d'origine</h2>
+<figure><img src="captures/c10_reglages.png"><figcaption>Capture 12 : les réglages. 1 le bouton Réglages, 2 les réglages d'affichage.</figcaption></figure>
+<table>
+<thead>
+<tr>
+<th>Réglage</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noms sur le graphe</td>
+<td>Affiche ou masque les étiquettes</td>
+</tr>
+<tr>
+<td>Nœuds affichés (vue nœuds)</td>
+<td>100, 150… ou tous</td>
+</tr>
+<tr>
+<td>Liens devinés par graphify</td>
+<td>Affiche ou masque les traits rouges</td>
+</tr>
+<tr>
+<td>Triangles bleus</td>
+<td>Affiche ou masque les groupes de fiches</td>
+</tr>
+<tr>
+<td>Taille des nœuds</td>
+<td>Nombre de liens ou rôle de passerelle</td>
+</tr>
+<tr>
+<td>Couleur des nœuds</td>
+<td>Par sujet, par volet ou par type de fiche</td>
+</tr>
+<tr>
+<td>Disposition</td>
+<td>Libre, grands nœuds au centre ou à l'extérieur</td>
+</tr>
+</tbody>
+</table>
+<p>Les réglages sont gardés pour la prochaine ouverture. Le lien <code>graph.html</code> en bas ouvre la <strong>carte Graphify d'origine</strong> (copie de travail : <code>graphify-out\graph2d.html</code>).</p>
+<figure><img src="captures/c12_graphify.png"><figcaption>Capture 13 : la carte Graphify d'origine. 1 la carte de tous les nœuds, 2 la recherche, 3 le détail du nœud cliqué, 4 la liste des communautés (cocher pour filtrer).</figcaption></figure>
+<p>On peut aussi ouvrir <code>graph\graph.canvas</code> dans Obsidian, ou lire le rapport écrit <code>graphify-out\GRAPH_REPORT.md</code>.</p>
+<h2>13. Interroger le graphe sans token</h2>
+<p>Dans un terminal ouvert dans <code>D:\Claude_Veille</code> (0 token) :</p>
+<table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>graphify query "agent skills and expertise"</code></td>
+<td>Répond à une question à partir du graphe</td>
+</tr>
+<tr>
+<td><code>graphify explain "Expertise bypass"</code></td>
+<td>Explique un concept et ses liens principaux (<code>--all</code> pour tous)</td>
+</tr>
+<tr>
+<td><code>graphify path "delegation" "managerial authority"</code></td>
+<td>Chemin entre deux concepts</td>
+</tr>
+<tr>
+<td><code>python tools/viz/gaps.py</code></td>
+<td>Influence des sujets, trous structurels, sujet pont et fiches passerelles</td>
+</tr>
+</tbody>
+</table>
+<p><code>explain</code> et <code>path</code> attendent des noms proches de ceux du graphe : cherchez-les d'abord dans la carte ou dans <code>GRAPH_REPORT.md</code>. Si le nom n'existe pas, la commande répond « No node matching ».</p>
+<p><strong>Ne jamais utiliser</strong> : <code>graphify label</code>, <code>graphify cluster-only</code> sans <code>--no-label</code>, ni aucune option <code>--backend</code> ou <code>--model</code>. Ces commandes enverraient vos notes à un autre modèle que Claude.</p>
+<h2>14. Réutiliser la matière : watch-library</h2>
+<p>Dans Claude Code :</p>
+<table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Ce qu'elle fait</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/watch-library ask "question"</code></td>
+<td>Répond à partir du corpus, chaque affirmation citée avec son identifiant</td>
+<td>Réponse dans la conversation</td>
+</tr>
+<tr>
+<td><code>/watch-library refresh</code></td>
+<td>Liste ce qui a vieilli, cherche si les prépublications sont publiées ; ne modifie rien sans accord</td>
+<td><code>library/REFRESH_&lt;date&gt;.md</code></td>
+</tr>
+<tr>
+<td><code>/watch-library export LEAD-nnn</code></td>
+<td>Dossier d'écriture d'une piste et sa bibliographie vérifiée</td>
+<td><code>sources/leads/LEAD-nnn_pack.md</code> et <code>.bib</code></td>
+</tr>
+<tr>
+<td><code>/watch-library review "thème"</code></td>
+<td>Brouillon de revue de littérature, organisé par mécanisme</td>
+<td><code>library/REVIEW_&lt;thème&gt;.md</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Comment lire une piste</strong> : phénomène, mécanisme proposé, niveau d'analyse, question précise, études proches, apport théorique, données accessibles, risques, ce qui l'invaliderait. Trois mentions à ne pas confondre : <em>evidence</em> (ce que dit la source), <em>authors' interpretation</em> (ce qu'en concluent ses auteurs), <em>own inference</em> (hypothèse de la veille, à tester). « Not found » veut dire « non trouvé dans le périmètre exploré ».</p>
+<h2>15. De la veille à l'article publié : le processus de A à Z</h2>
+<p>La veille trouve et vérifie l'idée ; Claude aide à chaque étape ; c'est vous qui décidez du contenu et qui signez l'article. Le chemin complet compte trois parties et seize étapes.</p>
+<div class="flow"><span><b>A</b><br>La veille trouve l'idée<br>étapes 1 à 4</span><b>→</b><span><b>B</b><br>De la piste au protocole<br>étapes 5 à 11</span><b>→</b><span><b>C</b><br>De l'étude à l'article publié<br>étapes 12 à 16</span></div>
+
+<h3>Partie A : la veille trouve l'idée</h3>
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Qui</th>
+<th>Quoi faire</th>
+<th>Ce que vous obtenez</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Surveiller</td>
+<td>Automatique</td>
+<td>Flux RSS chaque soir à 21h (section 5)</td>
+<td>Digests des nouveautés dans <code>sources/feeds/</code></td>
+</tr>
+<tr>
+<td>2. Collecter</td>
+<td>Claude</td>
+<td><code>/research-watch collect</code> : tri des flux, recherches ciblées, tendances</td>
+<td>Signaux (SIG), articles (ART), pistes provisoires (LEAD)</td>
+</tr>
+<tr>
+<td>3. Croiser</td>
+<td>Claude</td>
+<td><code>/research-watch ideas</code> : carte d'idées, trous entre sujets, vérification rapide</td>
+<td>Nouvelles pistes, <code>notes/05_IDEA_MAP.md</code></td>
+</tr>
+<tr>
+<td>4. Approfondir</td>
+<td>Claude</td>
+<td><code>/research-watch synthesize</code> (nouvelle session) : citations, contre-preuves, faisabilité</td>
+<td>3 à 5 pistes approfondies et classées, un <code>.bib</code> par piste</td>
+</tr>
+</tbody>
+</table>
+<h3>Partie B : de la piste au protocole d'étude</h3>
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Qui</th>
+<th>Quoi faire</th>
+<th>Ce que vous obtenez</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5. Choisir la piste</td>
+<td>Vous</td>
+<td>Synthèse, sections 3 et 4 : écart avec la littérature, apport théorique, <strong>données que vous pouvez réellement obtenir</strong>, risque d'être devancé</td>
+<td>Une piste et sa question</td>
+</tr>
+<tr>
+<td>6. Vérifier qu'elle tient</td>
+<td>Claude</td>
+<td>« Cherche des contre-preuves pour LEAD-nnn » ; <code>/watch-library refresh</code> pour savoir si des prépublications clés sont parues</td>
+<td>Écart confirmé ou piste à reformuler</td>
+</tr>
+<tr>
+<td>7. Dossier d'écriture</td>
+<td>Claude</td>
+<td><code>/watch-library export LEAD-nnn</code></td>
+<td><code>sources/leads/LEAD-nnn_pack.md</code> : sources clés, convergences, contradictions ; <code>.bib</code> vérifié</td>
+</tr>
+<tr>
+<td>8. Carte des citations</td>
+<td>Vous</td>
+<td>Importer le <code>.bib</code> dans Zotero, puis Research Rabbit ou Litmaps ; déposer les articles trouvés dans <code>sources/</code></td>
+<td>Les articles manquants autour de la piste</td>
+</tr>
+<tr>
+<td>9. Lire les textes intégraux</td>
+<td>Vous + Claude</td>
+<td>PDF des 5 à 8 articles clés dans <code>sources/</code>, puis « lis ART-nnn et complète sa fiche »</td>
+<td>Fiches fondées sur le texte, avec page, section ou tableau</td>
+</tr>
+<tr>
+<td>10. Revue de littérature</td>
+<td>Claude, relu par vous</td>
+<td><code>/watch-library review "thème de la piste"</code></td>
+<td><code>library/REVIEW_&lt;thème&gt;.md</code> : brouillon organisé par mécanisme, chaque phrase citée, paragraphe « Méthode » tiré du journal des requêtes</td>
+</tr>
+<tr>
+<td>11. Concevoir l'étude</td>
+<td>Vous + Claude</td>
+<td>Repartir de la section 4 de la synthèse : mécanisme, niveau d'analyse, ancrage en management et en SI, puis préciser le terrain, l'échantillon, les variables ou les thèmes, la méthode d'analyse et les limites</td>
+<td>Un protocole d'étude</td>
+</tr>
+</tbody>
+</table>
+<h3>Partie C : de l'étude à l'article publié</h3>
+<table>
+<thead>
+<tr>
+<th>Étape</th>
+<th>Qui</th>
+<th>Quoi faire</th>
+<th>Ce que vous obtenez</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12. Collecter et analyser les données</td>
+<td>Vous + Claude</td>
+<td>Enquête, entretiens, cas, données d'archives ou expérience, selon le protocole ; demandes d'accord (consentement, comité d'éthique de votre établissement) si des personnes sont interrogées. Claude peut aider à préparer les outils et l'analyse</td>
+<td>Les résultats</td>
+</tr>
+<tr>
+<td>13. Rédiger</td>
+<td>Vous + Claude</td>
+<td>Plan classique : introduction (problème et écart), cadre théorique, méthode, résultats, discussion (apport, limites, implications), conclusion. Claude rédige une section à partir des fiches, toujours avec les identifiants</td>
+<td>Le manuscrit</td>
+</tr>
+<tr>
+<td>14. Choisir la revue</td>
+<td>Vous</td>
+<td><strong>À la fin</strong>, une fois l'apport précis : la revue dont les articles récents dialoguent avec le vôtre (les matrices de la veille montrent où paraissent les travaux proches)</td>
+<td>La revue cible</td>
+</tr>
+<tr>
+<td>15. Soumettre</td>
+<td>Vous</td>
+<td>Mettre aux normes de la revue, vérifier chaque référence et chaque DOI, écrire la lettre à l'éditeur</td>
+<td>Article soumis</td>
+</tr>
+<tr>
+<td>16. Réviser et publier</td>
+<td>Vous + Claude</td>
+<td>Répondre point par point aux évaluateurs ; relancer une recherche sur la piste pour intégrer les travaux parus entre-temps</td>
+<td>Article accepté</td>
+</tr>
+</tbody>
+</table>
+<p>Après la soumission, demandez à Claude de mettre à jour le statut de la piste : la matrice et la section 7 de la synthèse le notent, et le cycle suivant de la veille en tient compte.</p>
+<p><strong>Plusieurs articles à partir de la même veille</strong></p>
+<ul>
+<li><strong>Un article empirique par piste approfondie</strong> : chacune a sa question, ses données et sa méthode (section 4 de la synthèse).</li>
+<li><strong>Une piste et son cas de contraste</strong> : LEAD-004 (artefacts de gouvernance) et LEAD-016 (registres produits par l'agent) peuvent faire deux articles, ou un article avec un cas de contraste.</li>
+<li><strong>Un article conceptuel</strong> : les mécanismes communs à plusieurs pistes (section 2 de la synthèse), à condition de les vérifier d'abord, car ce sont des hypothèses de la veille.</li>
+<li><strong>Un article de revue de littérature</strong> : le journal des requêtes documente déjà la méthode de recherche (sources, requêtes, dates, nombres).</li>
+</ul>
+<p><strong>Règles en écrivant</strong> : ne jamais citer un article au-delà de ce que sa fiche dit avoir lu ; ne jamais inventer une référence, un DOI ou un résultat ; écrire « peu étudié dans le périmètre exploré », jamais « aucune étude n'existe » ; distinguer ce que dit la source, ce qu'en concluent ses auteurs et votre propre interprétation.</p>
+<h2>16. Suivi des skills d'agents et versions</h2>
+<p><strong>Suivi des skills d'agents par domaine</strong> : une fois par semaine, à la suite des flux de 21h, <code>tools/skills_tracker.py</code> mesure l'usage des skills d'agents par domaine (dépôts GitHub, presse, publications) et écrit <code>sources/trends/SKILLS_TRACKER.md</code>, avec l'évolution depuis la semaine d'avant. Pour le refaire tout de suite : <code>python tools/skills_tracker.py --force</code> (environ 3 minutes).</p>
+<p><strong>Versions et sauvegardes</strong> : une version de tout le dossier est enregistrée automatiquement à la fin de chaque réponse de Claude (dans <code>.versions/</code>, un historique local ; rien n'est envoyé sur Internet). Si rien n'a changé, aucune version n'est créée.</p>
+<table>
+<thead>
+<tr>
+<th>Je veux…</th>
+<th>Commande</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voir les versions</td>
+<td><code>python tools/versions.py list</code></td>
+</tr>
+<tr>
+<td>Marquer une étape</td>
+<td><code>python tools/versions.py save "avant de changer de piste"</code></td>
+</tr>
+<tr>
+<td>Savoir ce qu'une version a changé</td>
+<td><code>python tools/versions.py show 12</code></td>
+</tr>
+<tr>
+<td>Regarder une version sans rien toucher</td>
+<td><code>python tools/versions.py export 12</code> → <code>versions_export/</code></td>
+</tr>
+<tr>
+<td>Remettre un seul fichier</td>
+<td><code>python tools/versions.py restore 12 notes/03_SYNTHESIS_AND_LEADS.md</code></td>
+</tr>
+<tr>
+<td>Remettre tout le dossier</td>
+<td><code>python tools/versions.py restore 12</code></td>
+</tr>
+</tbody>
+</table>
+<p>Une restauration ne détruit rien : l'état d'avant est d'abord enregistré comme nouvelle version. Vous pouvez aussi demander à Claude : « remets la synthèse comme ce matin ». Ne supprimez jamais <code>.versions/</code>.</p>
+<p><strong>Attention</strong> : ces copies sont sur le même disque <code>D:</code>. Copiez de temps en temps un <code>export</code> sur une clé USB ou un cloud.</p>
+<h2>17. Tokens, coûts et règles</h2>
+<table>
+<thead>
+<tr>
+<th>Élément</th>
+<th>Coût</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flux RSS (21h), <code>graphify query / explain / path</code>, <code>gaps.py</code>, <code>versions.py</code></td>
+<td><strong>0 token</strong></td>
+</tr>
+<tr>
+<td><code>/research-watch status</code></td>
+<td>Très faible</td>
+</tr>
+<tr>
+<td><code>/research-watch collect</code> (1 lot)</td>
+<td>Moyen, effort <em>medium</em></td>
+</tr>
+<tr>
+<td><code>/research-watch ideas</code></td>
+<td>Élevé la première fois, puis faible : seuls les fichiers nouveaux sont réanalysés</td>
+</tr>
+<tr>
+<td><code>/research-watch synthesize</code></td>
+<td>Élevé, effort <em>high</em></td>
+</tr>
+</tbody>
+</table>
+<p>Tout passe par l'abonnement Claude Code : pas de facture à l'usage, mais un quota. Les fichiers sont la mémoire, pas la conversation : Claude commence toujours par <code>notes/04_WATCH_STATE.md</code>.</p>
+<p><strong>Les règles à ne pas oublier</strong></p>
+<ol>
+<li><strong>Claude uniquement</strong> : aucun autre modèle, aucune API d'IA externe.</li>
+<li>Le protocole <code>notes/00_WATCH_PLAN.md</code> prime sur tout le reste.</li>
+<li>Rien sans source vérifiée : un article sans DOI vérifié n'entre pas ; un élément de flux n'est jamais une preuve.</li>
+<li>Observé ≠ interprété ≠ supposé. On ne déduit pas l'adoption de la seule existence d'un outil.</li>
+<li>Les fichiers sont écrits en anglais ; Claude répond en français.</li>
+<li>Garder les trois disciplines en vue : systèmes d'information, management, IA.</li>
+</ol>
+<h2>18. Problèmes fréquents et reprise après une pause</h2>
+<p><strong>Je reviens après une pause</strong></p>
+<ol>
+<li>Lisez la synthèse (<code>notes/03_SYNTHESIS_AND_LEADS.md</code>, sections 3, 4 et 7).</li>
+<li>Ouvrez <code>tools/feeds_runs.log</code> : les dernières lignes doivent dire <code>OK</code>.</li>
+<li>Ouvrez <code>notes/04_WATCH_STATE.md</code> : la ligne <strong>Next action</strong> dit quoi faire.</li>
+<li>Ouvrez Claude Code dans <code>D:\Claude_Veille</code> et tapez la commande indiquée.</li>
+<li>En cas de doute : <code>/research-watch status</code>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Problème</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aucune ligne récente dans <code>feeds_runs.log</code></td>
+<td>PowerShell : <code>Get-ScheduledTaskInfo -TaskName Claude_Veille_RSS</code>, puis <code>Start-ScheduledTask -TaskName Claude_Veille_RSS</code></td>
+</tr>
+<tr>
+<td>Un flux <code>PERSISTENT</code> plusieurs jours</td>
+<td>Son adresse a peut-être changé : corriger ou commenter (<code>#</code>) la ligne dans <code>tools/feeds.txt</code></td>
+</tr>
+<tr>
+<td>Reddit en erreur 429</td>
+<td>Trop de requêtes ; repris le lendemain. Erreur durable depuis le 21 novembre 2026 : à revoir</td>
+</tr>
+<tr>
+<td>arXiv vide le week-end</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td><code>/research-watch</code> inconnu</td>
+<td>Claude Code n'est pas ouvert dans <code>D:\Claude_Veille</code></td>
+</tr>
+<tr>
+<td>Conversation trop longue</td>
+<td><code>/compact</code>, ou nouvelle session et même commande</td>
+</tr>
+<tr>
+<td>La carte ne montre pas les dernières fiches</td>
+<td><code>python tools/viz/make_graph3d.py</code> (ou relancer <code>/research-watch ideas</code>)</td>
+</tr>
+<tr>
+<td><code>graphify explain</code> répond « No node matching »</td>
+<td>Le nom n'est pas dans le graphe : prendre un nom vu sur la carte</td>
+</tr>
+<tr>
+<td>Consensus ne répond plus</td>
+<td>Forfait Pro actif : le connecteur est sans doute déconnecté ; le reconnecter dans l'application. En attendant, la veille passe par OpenAlex et le note dans le journal</td>
+</tr>
+<tr>
+<td>Une modification a tout cassé</td>
+<td><code>python tools/versions.py list</code>, puis <code>restore N</code> vers la dernière version saine</td>
+</tr>
+</tbody>
+</table>
+<h2>19. Index des commandes de A à Z</h2>
+<table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Où</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/clear</code></td>
+<td>Claude Code</td>
+<td>Repart à zéro ; la veille reprend depuis les fichiers</td>
+</tr>
+<tr>
+<td><code>/compact</code></td>
+<td>Claude Code</td>
+<td>Résume une conversation longue</td>
+</tr>
+<tr>
+<td><code>/graphify . --update --mode deep</code></td>
+<td>Claude Code</td>
+<td>Réanalyse seulement les fichiers nouveaux (normalement fait par <code>ideas</code>)</td>
+</tr>
+<tr>
+<td><code>/research-watch collect</code></td>
+<td>Claude Code</td>
+<td>Phase 1 : tri des flux, recherches, signaux, articles, pistes</td>
+</tr>
+<tr>
+<td><code>/research-watch ideas</code></td>
+<td>Claude Code</td>
+<td>Carte d'idées et nouvelles pistes</td>
+</tr>
+<tr>
+<td><code>/research-watch status</code></td>
+<td>Claude Code</td>
+<td>Où en est la veille (ne modifie rien)</td>
+</tr>
+<tr>
+<td><code>/research-watch synthesize</code></td>
+<td>Claude Code</td>
+<td>Phase 2 : 3 à 5 pistes approfondies</td>
+</tr>
+<tr>
+<td><code>/watch-library ask "…"</code></td>
+<td>Claude Code</td>
+<td>Réponse citée à partir du corpus</td>
+</tr>
+<tr>
+<td><code>/watch-library export LEAD-nnn</code></td>
+<td>Claude Code</td>
+<td>Dossier d'écriture et <code>.bib</code></td>
+</tr>
+<tr>
+<td><code>/watch-library refresh</code></td>
+<td>Claude Code</td>
+<td>Ce qui a vieilli, prépublications publiées</td>
+</tr>
+<tr>
+<td><code>/watch-library review "…"</code></td>
+<td>Claude Code</td>
+<td>Brouillon de revue de littérature</td>
+</tr>
+<tr>
+<td><code>graphify explain "…"</code></td>
+<td>Terminal</td>
+<td>Un concept et ses liens</td>
+</tr>
+<tr>
+<td><code>graphify path "A" "B"</code></td>
+<td>Terminal</td>
+<td>Chemin entre deux concepts</td>
+</tr>
+<tr>
+<td><code>graphify query "…"</code></td>
+<td>Terminal</td>
+<td>Question au graphe</td>
+</tr>
+<tr>
+<td><code>python guide/build_guide.py</code></td>
+<td>Terminal</td>
+<td>Refait les captures et ce guide PDF (serveur local du port 8765 lancé)</td>
+</tr>
+<tr>
+<td><code>python tools/fetch_feeds.py</code></td>
+<td>Terminal</td>
+<td>Flux RSS à la main (<code>--days</code>, <code>--max-per-feed</code>, <code>--dry-run</code>)</td>
+</tr>
+<tr>
+<td><code>python tools/skills_tracker.py --force</code></td>
+<td>Terminal</td>
+<td>Relevé des skills d'agents tout de suite</td>
+</tr>
+<tr>
+<td><code>python tools/versions.py list / save / show / export / restore</code></td>
+<td>Terminal</td>
+<td>Versions du dossier</td>
+</tr>
+<tr>
+<td><code>python tools/viz/gaps.py</code></td>
+<td>Terminal</td>
+<td>Trous structurels et sujets ponts</td>
+</tr>
+<tr>
+<td><code>python tools/viz/make_graph3d.py</code></td>
+<td>Terminal</td>
+<td>Régénère la carte d'idées</td>
+</tr>
+</tbody>
+</table>
+<h2>20. Contrôle du guide</h2>
+<p>Le guide a été mis à jour le 4 décembre 2026, à la fin du cycle 2 ; les captures ont été reprises automatiquement dans Chrome sur la veille réelle.</p>
+<table>
+<thead>
+<tr>
+<th>Partie testée</th>
+<th>Résultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carte d'idées : 3 étapes, vue sujets, vue nœuds 2D et 3D, sujet, trou, piste, fiche par la recherche, groupe de fiches, réglages</td>
+<td>Tout s'affiche (captures 1 à 12)</td>
+</tr>
+<tr>
+<td>Carte Graphify d'origine (<code>graph2d.html</code>)</td>
+<td>S'affiche : 1 568 nœuds, 4 142 liens, 119 communautés</td>
+</tr>
+<tr>
+<td>Explication animée (<code>guide/systeme_anime.html</code>)</td>
+<td>Les 7 parcours se chargent, aucune erreur ; capture 13 prise sur l'étape 6 de la vue d'ensemble</td>
+</tr>
+<tr>
+<td><code>python tools/versions.py list</code></td>
+<td>58 versions listées</td>
+</tr>
+<tr>
+<td>Cycle 2 complet : <code>/research-watch collect</code> (3 lots), <code>ideas</code>, <code>synthesize</code></td>
+<td>Faits du 28 novembre au 4 décembre 2026 ; résultats dans les notes</td>
+</tr>
+</tbody>
+</table>
+<p>À savoir :</p>
+<ul>
+<li>Les deux flux Reddit sont en erreur depuis le 21 novembre 2026 (<code>PERSISTENT</code> dans le journal).</li>
+<li>Pas encore testées sur la veille réelle : les commandes <code>/watch-library</code> (export, review), qui serviront au passage à l'article.</li>
+</ul></body></html>
